@@ -6,6 +6,21 @@ MECFS-KG integrates longitudinal data on **1,132 patients** from the German ME/C
 
 > **Patient data is not included.** The registry data is confidential, so this repository contains no patient records and no generated knowledge graph. To run the pipeline you need either authorised access to the registry export or the openly available synthetic dataset (see [Data availability](#data-availability)).
 
+
+## Overview
+
+<p align="center">
+  <a href="docs/images/graphical_abstract.pdf"><img src="docs/images/graphical_abstract.png" alt="MECFS-KG workflow" width="100%"></a>
+</p>
+
+**Figure 1. MECFS-KG workflow.** Heterogeneous registry data are cleaned, annotated with standard vocabularies (UMLS, DrugBank, ICD-10) and transformed into a longitudinal knowledge graph. Knowledge graph analytics then identify drug–drug interactions and potential symptom-worsening risks.
+
+<p align="center">
+  <a href="docs/images/ontology_classes.pdf"><img src="docs/images/ontology_classes.png" alt="MECFS-KG ontology classes" width="100%"></a>
+</p>
+
+**Figure 2. Core ontology classes and relationships.** `lc:Patient` is the central class and is linked to visits, questionnaire answers, symptoms, diagnoses and medications. Symptoms and diagnoses are grounded in UMLS concepts, and drugs and drug–drug interactions are aligned with DBpedia, Wikidata and Bio2RDF.
+
 ---
 
 ## Repository structure
@@ -129,7 +144,6 @@ The notebook `KGAnalytics/notebooks/competency_question_validation.ipynb` runs e
 
 ## Citation
 
-If you use MECFS-KG, please cite:
 
 ```bibtex
 @article{mecfskg2026,
@@ -153,3 +167,4 @@ If you use MECFS-KG, please cite:
 | Source code (`preprocessing/`, `*.py`, `KGAnalytics/notebooks/`) | [MIT License](LICENSE) |
 | Ontology, RML mappings, SHACL shapes, SPARQL queries, registry metadata (`KGCreation/`, `SHACL_SHAPE/`, `KGAnalytics/queries/`, `data/consolidated_metadata.xlsx`) | [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) |
 | Synthetic patient data (LDM) | CC BY 4.0 |
+
