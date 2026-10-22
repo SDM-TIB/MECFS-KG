@@ -1,0 +1,19 @@
+PREFIX lc:   <http://long-covid.eu/vocab/>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+
+# Q3 — Treatment analysis
+# Which medications were prescribed during each clinical visit?
+
+SELECT DISTINCT ?patient ?visit ?visitDate ?medication ?treatment
+WHERE {
+    ?indication a lc:Indication .
+    ?indication lc:hasPatient  ?patient .
+    ?indication lc:hasVisit    ?visit .
+    ?indication lc:isIndicated ?med .
+    ?indication lc:hasTreatment ?treatment .
+    ?med lc:drugLabel    ?medication .
+    ?visit lc:visitDate ?visitDate
+}
+ORDER BY ?patient ?visitDate ?medication

@@ -1,0 +1,56 @@
+@prefix lc:       <http://long-covid.eu/entity/> .
+@prefix lc-vocab: <http://long-covid.eu/vocab/> .
+@prefix lcS:      <http://long-covid.eu/shapes/> .
+@prefix sh:       <http://www.w3.org/ns/shacl#> .
+@prefix rdfs:     <http://www.w3.org/2000/01/rdf-schema#> .
+
+
+lcS:AgeConstraint_C1_Melatonin a sh:NodeShape ;
+    sh:sparql [
+        a sh:SPARQLConstraint ;
+        sh:message "C1 violation: patient prescribed Melatonin but is under age 55." ;
+        sh:select """
+            SELECT ?this WHERE {
+                $this <http://long-covid.eu/vocab/age> ?age .
+                $this <http://long-covid.eu/vocab/hasVisit> ?visit .
+                ?visit <http://long-covid.eu/vocab/hasTreatment> ?treatment .
+                ?treatment <http://long-covid.eu/vocab/drugLabel> <http://long-covid.eu/entity/Melatonin> .
+                FILTER (?age < 55)
+            }
+        """ ;
+    ] ;
+    sh:targetClass lc-vocab:Patient .
+
+
+lcS:AgeConstraint_C2_FluticasoneVilanterol a sh:NodeShape ;
+    sh:sparql [
+        a sh:SPARQLConstraint ;
+        sh:message "C2 violation: patient prescribed Fluticasone or Vilanterol but is under age 12." ;
+        sh:select """
+            SELECT ?this WHERE {
+                $this <http://long-covid.eu/vocab/age> ?age .
+                $this <http://long-covid.eu/vocab/hasVisit> ?visit .
+                ?visit <http://long-covid.eu/vocab/hasTreatment> ?treatment .
+                ?treatment <http://long-covid.eu/vocab/drugLabel> <http://long-covid.eu/entity/Vilanterol> .
+                FILTER (?age < 12)
+            }
+        """ ;
+    ] ;
+    sh:targetClass lc-vocab:Patient .
+
+
+lcS:AgeConstraint_C3_Vortioxetine a sh:NodeShape ;
+    sh:sparql [
+        a sh:SPARQLConstraint ;
+        sh:message "C3 violation: patient prescribed Vortioxetine but is age 65 or under." ;
+        sh:select """
+            SELECT ?this WHERE {
+                $this <http://long-covid.eu/vocab/age> ?age .
+                $this <http://long-covid.eu/vocab/hasVisit> ?visit .
+                ?visit <http://long-covid.eu/vocab/hasTreatment> ?treatment .
+                ?treatment <http://long-covid.eu/vocab/drugLabel> <http://long-covid.eu/entity/Vortioxetine> .
+                FILTER (?age <= 65)
+            }
+        """ ;
+    ] ;
+    sh:targetClass lc-vocab:Patient .

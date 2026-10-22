@@ -1,0 +1,39 @@
+PREFIX lc:   <http://long-covid.eu/vocab/>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+
+# Q2 — Patient characterization
+# What symptoms, diagnoses, and medications are associated with a given patient?
+
+SELECT DISTINCT ?patient ?category ?label ?visitDate
+WHERE {
+    ?patient a lc:Patient .
+
+    {  # Onset symptoms (direct link, no visit)
+        ?patient lc:hasOnSetSymptom ?sym .
+        ?sym lc:symptomLabel ?label .
+        BIND("Symptom" AS ?category)
+    }
+    UNION
+    {  # Diagnoses (n-ary: lc:IsDiagnosed)
+        ?ev a lc:IsDiagnosed ;
+            lc:hasPatient  ?patient ;
+            lc:isDiagnosed ?diag ;
+            lc:hasVisit    ?v .
+        ?diag lc:umlsLabel ?label .
+        ?v lc:visitDate ?visitDate
+        BIND("Diagnosis" AS ?category)
+    }
+    UNION
+    {  # Medications (n-ary: lc:Indication)
+        ?ev a lc:Indication ;
+            lc:hasPatient  ?patient ;
+            lc:isIndicated ?med ;
+            lc:hasVisit    ?v .
+        ?med lc:drugLabel ?label .
+        ?v lc:visitDate ?visitDate
+        BIND("Medication" AS ?category)
+    }
+}
+ORDER BY ?patient ?visitDate ?category ?label

@@ -1,0 +1,92 @@
+# =============================================================================
+# RML Mapping — UMLS MRCONSO (mrconso.csv)
+# Source: UMLS 2025AB Metathesaurus, MRCONSO table
+#
+# NAMESPACES
+# ----------
+# skos:     W3C SKOS — standard for thesaurus/terminology data
+# dcterms:  Dublin Core Terms — language, source, identifier metadata
+# umls:     BioPortal UMLS namespace — UMLS-specific properties
+#           http://bioportal.bioontology.org/ontologies/umls/
+# Subject URIs use identifiers.org: https://identifiers.org/umls:{CUI}
+# =============================================================================
+
+@prefix rr:      <http://www.w3.org/ns/r2rml#> .
+@prefix rml:     <http://semweb.mmlab.be/ns/rml#> .
+@prefix ql:      <http://semweb.mmlab.be/ns/ql#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix rdf:     <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix umls:    <http://bioportal.bioontology.org/ontologies/umls/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+
+<TM_UMLS_MRCONSO>
+    a rr:TriplesMap ;
+    rml:logicalSource [
+        rml:source "../Metadata/mrconso.csv" ;
+        rml:referenceFormulation ql:CSV
+    ] ;
+
+    rr:subjectMap [
+        # CUI — Concept Unique Identifier
+        rr:template "http://long-covid.eu/entity/{CUI}" ;
+        rr:class skos:Concept
+    ] ;
+
+    # LAT — Language of Term
+    # ISO 3-letter code for the language of the term string (e.g. ENG, FRE, SWE, CZE).
+    rr:predicateObjectMap [
+        rr:predicate dcterms:language ;
+        rr:objectMap [ rml:reference "LAT" ; rr:datatype xsd:string ]
+    ] ;
+
+    # TS — Term Status
+    # Whether this atom is the preferred term for the concept: P = preferred, S = synonym.
+    rr:predicateObjectMap [
+        rr:predicate umls:termStatus ;
+        rr:objectMap [ rml:reference "TS" ; rr:datatype xsd:string ]
+    ] ;
+
+    # SAB — Source Abbreviation
+    # (e.g. MSH = MeSH, SNOMEDCT_US = SNOMED CT US Edition, ICD10CM = ICD-10-CM).
+    rr:predicateObjectMap [
+        rr:predicate dcterms:source ;
+        rr:objectMap [ rml:reference "SAB" ; rr:datatype xsd:string ]
+    ] ;
+
+    # TTY — Term Type in Source
+    # (e.g. PT = Preferred Term, SY = Synonym, MH = Main Heading, HT = Hierarchical Term).
+    rr:predicateObjectMap [
+        rr:predicate umls:termTypeInSource ;
+        rr:objectMap [ rml:reference "TTY" ; rr:datatype xsd:string ]
+    ] ;
+
+    # CODE — Source-Asserted Code
+    # (e.g. ICD-10 code F70, MeSH code D012711). Used by practitioners in that source.
+    rr:predicateObjectMap [
+        rr:predicate skos:notation ;
+        rr:objectMap [ rml:reference "CODE" ; rr:datatype xsd:string ]
+    ] ;
+
+    # STR — String
+    # The actual term/name string for this atom. The human-readable label.
+    rr:predicateObjectMap [
+        rr:predicate skos:prefLabel ;
+        rr:objectMap [ rml:reference "STR" ; rr:datatype xsd:string ]
+    ] ;
+
+    # SUPPRESS — Suppressible Flag
+    # O = not suppressible; E = suppressed by NLM editor; Y = suppressible by default.
+    rr:predicateObjectMap [
+        rr:predicate umls:suppress ;
+        rr:objectMap [ rml:reference "SUPPRESS" ; rr:datatype xsd:string ]
+    ] ;
+
+    rr:predicateObjectMap [
+        rr:predicate owl:sameAs ;
+        rr:objectMap [ 
+            rr:template "https://identifiers.org/umls:{CUI}";
+        ]
+    ] .

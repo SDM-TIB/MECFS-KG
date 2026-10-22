@@ -1,0 +1,79 @@
+PREFIX lc: <http://long-covid.eu/vocab/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+# CQ4 - Which patients exhibit similar clinical trajectories?
+#
+# The original query fetched patient1's and patient2's symptom/diagnosis/medication
+# independently with no filter connecting them at all -- an unfiltered cross-product,
+# not a similarity computation. This version fixes the reified diagnosis/medication
+# direction (lc:IsDiagnosed / lc:Indication joined via lc:hasPatient, not a two-hop
+# chain hanging off Patient) and only returns a pair when the two patients actually
+# share a concrete symptom, diagnosis, or medication -- three UNION branches, with
+# ?matchType naming which. FILTER(STR(?patient1) < STR(?patient2)) keeps each unordered pair
+# once (no self-pairs, no A-B/B-A duplicates).
+#
+# A handful of symptoms/diagnoses/medications (e.g. "fatigue") are shared by 500+
+# patients, so a naive self-join through them is combinatorially explosive (500+
+# choose 2 pairs) and does not run to completion. Since sharing a near-universal
+# attribute is not a meaningful similarity signal anyway, each branch is restricted
+# via a HAVING clause to attributes shared by a SMALL number of patients (2-8) --
+# this is both what makes the match informative and what keeps the query tractable.
+#
+# Each result row is a distinct (patient pair, matchType, sharedLabel) combination: a
+# pair sharing several uncommon attributes is listed once per shared attribute label,
+# so the row count is a count of matches, not of distinct patient pairs.
+SELECT DISTINCT ?patient1 ?patient2 ?matchType ?sharedLabel
+WHERE {
+  {
+    {
+      SELECT ?symptom WHERE {
+        SELECT ?symptom (COUNT(DISTINCT ?p) AS ?n) WHERE {
+          ?p lc:hasOnSetSymptom ?symptom .
+        }
+        GROUP BY ?symptom
+        HAVING (?n >= 2 && ?n <= 8)
+      }
+    }
+    ?patient1 lc:hasOnSetSymptom ?symptom .
+    ?patient2 lc:hasOnSetSymptom ?symptom .
+    ?symptom lc:symptomLabel ?sharedLabel .
+    FILTER(LANG(?sharedLabel) = "en")
+    FILTER(STR(?patient1) < STR(?patient2))
+    BIND("symptom" AS ?matchType)
+  }
+  UNION
+  {
+    {
+      SELECT ?diagnosis WHERE {
+        SELECT ?diagnosis (COUNT(DISTINCT ?p) AS ?n) WHERE {
+          ?ev a lc:IsDiagnosed ; lc:hasPatient ?p ; lc:isDiagnosed ?diagnosis .
+        }
+        GROUP BY ?diagnosis
+        HAVING (?n >= 2 && ?n <= 8)
+      }
+    }
+    ?ev1 a lc:IsDiagnosed ; lc:hasPatient ?patient1 ; lc:isDiagnosed ?diagnosis .
+    ?ev2 a lc:IsDiagnosed ; lc:hasPatient ?patient2 ; lc:isDiagnosed ?diagnosis .
+    ?diagnosis lc:umlsLabel ?sharedLabel .
+    FILTER(STR(?patient1) < STR(?patient2))
+    BIND("diagnosis" AS ?matchType)
+  }
+  UNION
+  {
+    {
+      SELECT ?medication WHERE {
+        SELECT ?medication (COUNT(DISTINCT ?p) AS ?n) WHERE {
+          ?ev a lc:Indication ; lc:hasPatient ?p ; lc:isIndicated ?medication .
+        }
+        GROUP BY ?medication
+        HAVING (?n >= 2 && ?n <= 8)
+      }
+    }
+    ?ind1 a lc:Indication ; lc:hasPatient ?patient1 ; lc:isIndicated ?medication .
+    ?ind2 a lc:Indication ; lc:hasPatient ?patient2 ; lc:isIndicated ?medication .
+    ?medication lc:drugLabel ?sharedLabel .
+    FILTER(STR(?patient1) < STR(?patient2))
+    BIND("medication" AS ?matchType)
+  }
+}

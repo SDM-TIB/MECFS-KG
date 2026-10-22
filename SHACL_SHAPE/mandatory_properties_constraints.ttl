@@ -1,0 +1,97 @@
+@prefix sh:       <http://www.w3.org/ns/shacl#> .
+@prefix rdf:      <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:     <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:      <http://www.w3.org/2001/XMLSchema#> .
+@prefix owl:      <http://www.w3.org/2002/07/owl#> .
+@prefix lc:       <http://long-covid.eu/vocab/> .
+@prefix ent:      <http://long-covid.eu/entity/> .
+@prefix lcS:      <http://long-covid.eu/shacl/> .
+@prefix prov:     <http://www.w3.org/ns/prov#> .
+
+#  Mandatory property constraints on lc:Patient
+
+lcS:PatientMandatoryPropertiesShape
+    a sh:NodeShape ;
+    sh:targetClass lc:Patient ;
+
+    sh:property [
+        sh:path lc:gender ;
+        sh:minCount 1 ;
+        sh:datatype xsd:string ;
+        sh:message "Patient must have exactly one lc:gender value." ;
+    ] ;
+
+    sh:property [
+        sh:path lc:ageCategory ;
+        sh:minCount 1 ;
+        sh:datatype xsd:string ;
+        sh:message "Patient must have an lc:ageCategory value." ;
+    ] ;
+
+    sh:property [
+        sh:path prov:wasAttributedTo ;
+        sh:minCount 1 ;
+        sh:datatype xsd:string ;
+        sh:message "Patient must be attributed to a clinical site via prov:wasAttributedTo." ;
+    ] ;
+
+    sh:property [
+        sh:path lc:register ;
+        sh:minCount 1 ;
+        sh:datatype xsd:string ;
+        sh:message "Patient must have an lc:register value (e.g. MECFS-R or MLC-R)." ;
+    ] ;
+
+    sh:property [
+        sh:path lc:registrationDate ;
+        sh:minCount 1 ;
+        sh:datatype xsd:dateTime ;
+        sh:message "Patient must have an lc:registrationDate value." ;
+    ] ;
+
+        sh:property [
+        sh:path lc:birthDate ;
+        sh:minCount 1 ;
+        sh:message "Patient must have an lc:birthDate value." ;
+    ] ;
+
+    sh:property [
+        sh:path lc:ageAtFirstVisit ;
+        sh:minCount 1 ;
+        sh:message "Patient must have an lc:ageAtFirstVisit value." ;
+    ] ;
+
+    sh:property [
+        sh:path lc:hasTrigger ;
+        sh:minCount 1 ;
+        sh:message "Patient must have an lc:hasTrigger value." ;
+    ] ;
+
+    sh:property [
+        sh:path lc:hasOnSetSymptom ;
+        sh:minCount 1 ;
+        sh:message "Patient must have an lc:hasOnSetSymptom value." ;
+    ] .
+
+
+#  Mandatory property constraints for lc:Drug
+
+lcS:DrugMandatoryPropertiesShape
+    a sh:NodeShape ;
+    sh:targetClass lc:Drug ;
+    sh:name        "Drug mandatory properties" ;
+    sh:description "Each lc:Drug instance must have at least one lc:drugLabel and at least one lc:drugBankID." ;
+
+    sh:property [
+        sh:path        lc:drugLabel ;
+        sh:minCount    1 ;
+        sh:datatype    xsd:string ;
+        sh:message     "A Drug must have exactly one lc:drugLabel." ;
+    ] ;
+
+    sh:property [
+        sh:path        lc:drugBankID ;
+        sh:minCount    1 ;
+        sh:datatype    xsd:string ;
+        sh:message     "A Drug must have at least one lc:drugBankID." ;
+    ] .

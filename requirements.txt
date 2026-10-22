@@ -1,0 +1,13 @@
+# KG construction (preprocessing/ + KGCreation/)
+pandas
+numpy
+openpyxl
+pyDatalog
+rdfizer
+
+# KG analytics (KGAnalytics/notebooks)
+rdflib
+requests
+matplotlib
+seaborn
+jupyter

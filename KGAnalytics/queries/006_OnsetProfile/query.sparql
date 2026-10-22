@@ -1,0 +1,17 @@
+PREFIX lc: <http://long-covid.eu/vocab/>
+
+# Onset trigger, symptoms, age category, and treatment by patient and visit date
+SELECT DISTINCT ?patient ?ageCategory ?triggerType ?symptomLabel ?treatment ?data
+    WHERE {
+        ?patient    a                   lc:Patient .
+        ?patient    lc:hasTrigger       ?triggerType .
+        ?patient    lc:hasOnSetSymptom  ?sym .
+        ?patient    lc:ageCategory      ?ageCategory .
+        ?sym        lc:symptomLabel     ?symptomLabel .
+        ?indication lc:hasPatient       ?patient .
+        ?indication lc:hasTreatment     ?treatment .
+        ?indication lc:hasVisit         ?visit .
+        ?visit      lc:visitDate        ?data .
+        FILTER(LANG(?symptomLabel)="en")
+    }
+    ORDER BY ?patient ?data

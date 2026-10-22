@@ -1,0 +1,45 @@
+PREFIX lc: <http://long-covid.eu/vocab/>
+PREFIX ent: <http://long-covid.eu/entity/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+# Bell Score assessment for G93.3 patients
+# Questions: 
+#   - Current Bell (sonstFraBoBellAktuell_Question) - current symptom level
+#   - Lowest Bell (sonstFraBoBellScoreNiedrig_Question) - lowest symptom level
+#   - Highest Bell (sonstFraBoBellScoreHoch_Question) - highest symptom level
+# Answer codes: 0-10 (higher = more severe symptoms)
+# Mapped from questionnaire values: 0,10,20,...,100 -> 0,1,2,...,10
+
+SELECT ?patient ?question ?questionLabel ?answerLabel ?answerValue ?visit ?visitDate ?diagnosisStatus WHERE { 
+    ?answered_visits a lc:Answered .
+    ?answered_visits lc:hasQuestionnaire <http://long-covid.eu/entity/q59_Questionnaire> .
+    
+    ?answered_visits lc:hasQuestion ?question .
+    ?answered_visits lc:hasAnswerCode ?answerValue .
+    ?answered_visits lc:hasPatient ?patient .
+    ?answered_visits lc:hasVisit ?visit .
+
+    # Filter for the three Bell Score questions
+    FILTER (?question IN (
+        ent:sonstFraBoBellAktuell_Question,
+        ent:sonstFraBoBellScoreNiedrig_Question,
+        ent:sonstFraBoBellScoreHoch_Question
+    ))
+    
+    ?visit lc:visitDate ?visitDate .
+    
+    ?diagnosed lc:hasVisit ?visit .
+    ?diagnosed lc:isDiagnosed ent:G93.3 .
+    ?diagnosed lc:diagnosisStatus ?diagnosisStatus .
+    
+    # Get question label
+    ?question lc:questionLabel ?questionLabel .
+    FILTER(LANG(?questionLabel) = "en")
+    
+    # Get answer label
+    ?answer lc:hasAnswerCode ?answerValue .
+    ?answer lc:hasQuestion ?question .
+    ?answer lc:answerLabel ?answerLabel .
+    FILTER(LANG(?answerLabel) = "en")
+} 
+ORDER BY ?patient ?question

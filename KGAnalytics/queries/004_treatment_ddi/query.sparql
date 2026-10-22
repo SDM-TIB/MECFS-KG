@@ -1,0 +1,23 @@
+PREFIX lc:   <http://long-covid.eu/vocab/>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+
+# Q4 — Treatment DDI analysis
+# Which drug-drug interactions are within a prescribed treatment at each clinical visit?
+
+SELECT DISTINCT ?patient ?visit ?treatment ?precipitant_drug ?object_drug ?effect ?impact ?is_deduced
+WHERE {
+    ?indication a lc:Indication .
+    ?patient a lc:Patient .
+    ?indication lc:hasPatient ?patient .
+    ?indication lc:hasTreatment ?treatment .
+    ?indication lc:hasVisit ?visit .
+    ?treatment lc:hasDDI ?treatmentDDI .
+    ?treatmentDDI lc:precipitant_drug ?precipitant_drug .
+    ?treatmentDDI lc:object_drug ?object_drug .
+    ?treatmentDDI lc:effect ?effect .
+    ?treatmentDDI lc:impact ?impact .
+    ?treatmentDDI lc:is_deduced ?is_deduced .
+}
+ORDER BY ?patient ?visit ?treatment

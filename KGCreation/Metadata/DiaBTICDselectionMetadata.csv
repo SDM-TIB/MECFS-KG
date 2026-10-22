@@ -1,0 +1,1179 @@
+DiaBICDcode,DiaBICDlabel,DiaBStatusDiagnose,DiaBErgaenzungStatusDiagnose,cui,umls_label
+A08.1,Akute Gastroenteritis durch Norovirus,Zustand nach,unverändert,C0494033,Acute gastroenteropathy due to Norwalk agent
+A09.9,Sonstige und nicht näher bezeichnete Gastroenteritis und Kolitis nicht näher bezeichneten Ursprungs,gesichert,,C0348101,Diarrhea and gastroenteritis of presumed infectious origin
+A49.3,Mykoplasmeninfektion nicht näher bezeichneter Lokalisation,Zustand nach,,C0026936,Mycoplasma Infections
+A68.1,Durch Zecken übertragenes Rückfallfieber,gesichert,unverändert,C0035022,Tick-borne relapsing fever
+A68.1,Durch Zecken übertragenes Rückfallfieber,Zustand nach,unverändert,C0035022,Tick-borne relapsing fever
+A69.2,Lyme-Krankheit,gesichert,unverändert,C0024198,Lyme Disease
+A69.2,Lyme-Krankheit,Verdacht auf,,C0024198,Lyme Disease
+A69.2,Lyme-Krankheit,Verdacht auf,unverändert,C0024198,Lyme Disease
+A69.2,Lyme-Krankheit,zum Ausschluss,unverändert,C0024198,Lyme Disease
+A69.2,Lyme-Krankheit,Zustand nach,,C0024198,Lyme Disease
+A69.2,Lyme-Krankheit,Zustand nach,unverändert,C0024198,Lyme Disease
+A92.5,Zika-Viruskrankheit,Zustand nach,unverändert,C0276289,Zika virus fever
+B00.1,Dermatitis vesicularis:  Lippe  durch humanes (Alpha-) Herpes-Virus Typ 2 [HSV-2],gesichert,unverändert,C0348978,Herpesviral vesicular dermatitis
+B00.1,Herpes simplex:  labialis,gesichert,exazerbiert durch SARS-CoV-2,C0348978,Herpesviral vesicular dermatitis
+B00.1,Herpes simplex:  labialis,gesichert,unverändert,C0348978,Herpesviral vesicular dermatitis
+B00.9,Infektion durch Herpesviren nicht näher bezeichnet,gesichert,U09.9,C0348186,"Herpesviral infection, unspecified"
+B02.9,Zoster ohne Komplikation,Zustand nach,,C0348190,Zoster without complication
+B02,Herpes zoster,Zustand nach,,C0019360,Herpes zoster (disorder)
+B02,Zoster [Herpes zoster],Zustand nach,,C0019360,Herpes zoster (disorder)
+B17.2,Akute Virushepatitis E,Zustand nach,unverändert,C2063407,viral hepatitis E infection
+B25.88,Sonstige Zytomegalie,Zustand nach,unverändert,C0348218,Other cytomegaloviral diseases
+B25.9,Zytomegalie nicht näher bezeichnet,Zustand nach,unverändert,C0010823,Cytomegalovirus Infections
+B25,Zytomegalie,Zustand nach,unverändert,C0010823,Cytomegalovirus Infections
+B27.0,Mononukleose durch Epstein-Barr-Viren,gesichert,aggraviert durch SARS-CoV-2,C0021345,Infectious Mononucleosis
+B27.0,Mononukleose durch Epstein-Barr-Viren,gesichert,,C0021345,Infectious Mononucleosis
+B27.0,Mononukleose durch Epstein-Barr-Viren,gesichert,U09.9,C0021345,Infectious Mononucleosis
+B27.0,Mononukleose durch Epstein-Barr-Viren,gesichert,unverändert,C0021345,Infectious Mononucleosis
+B27.0,Mononukleose durch Epstein-Barr-Viren,Verdacht auf,,C0021345,Infectious Mononucleosis
+B27.0,Mononukleose durch Epstein-Barr-Viren,zum Ausschluss,,C0021345,Infectious Mononucleosis
+B27.0,Mononukleose durch Epstein-Barr-Viren,Zustand nach,,C0021345,Infectious Mononucleosis
+B27.0,Mononukleose durch Epstein-Barr-Viren,Zustand nach,unverändert,C0021345,Infectious Mononucleosis
+B27.9,Infektiöse Mononukleose nicht näher bezeichnet,gesichert,,C0021345,Infectious Mononucleosis
+B27.9,Infektiöse Mononukleose nicht näher bezeichnet,Zustand nach,,C0021345,Infectious Mononucleosis
+B27.9,Infektiöse Mononukleose nicht näher bezeichnet,Zustand nach,unverändert,C0021345,Infectious Mononucleosis
+B27,Infektiöse Mononukleose,Zustand nach,,C0021345,Infectious Mononucleosis
+B27,Pfeiffer-Drüsenfieber,Zustand nach,,C0021345,Infectious Mononucleosis
+B27,Pfeiffer-Drüsenfieber,Zustand nach,unverändert,C0021345,Infectious Mononucleosis
+B33.4,Hantavirus- (Herz-) Lungensyndrom,Zustand nach,unverändert,C2911626,Hantavirus (cardio)-pulmonary syndrome [HPS] [HCPS]
+B34.1,Infektion durch Coxsackieviren o.n.A.,Zustand nach,unverändert,C0014378,Enterovirus Infections
+B34.3,Infektion durch Parvoviren nicht näher bezeichneter Lokalisation,Zustand nach,,C0205882,"Infections, Parvovirus"
+B98.0,Helicobacter pylori [H. pylori] als Ursache von Krankheiten die in anderen Kapiteln klassifiziert sind,Zustand nach,unverändert,C2833814,Helicobacter pylori [H. pylori] as the cause of diseases classified elsewhere
+D22.9,Melanozytennävus nicht näher bezeichnet,gesichert,unverändert,C0027962,Melanocytic nevus
+D32.9,Meningeom o.n.A.,gesichert,unverändert,C0348426,Benign neoplasm of meninges
+D33,Gutartige Neubildung des Gehirns und anderer Teile des Zentralnervensystems,Verdacht auf,unverändert,C0494200,Benign neoplasm of brain and other parts of central nervous system
+D34,Gutartige Neubildung der Schilddrüse,Zustand nach,,C0154038,Benign neoplasm of thyroid gland
+D36.1,Periphere Nerven und autonomes Nervensystem,gesichert,unverändert,C0349026,Benign neoplasm of peripheral nerves and autonomic nervous system
+D44.5,Epiphyse [Glandula pinealis] [Zirbeldrüse],gesichert,unverändert,C0496946,Neoplasm of uncertain or unknown behavior of pineal gland
+D50.8,Sonstige Eisenmangelanämien,gesichert,U09.9,C0477300,Other iron deficiency anemias
+D50.9,Eisenmangelanämie nicht näher bezeichnet,gesichert,,C0162316,Iron deficiency anemia
+D50.9,Eisenmangelanämie nicht näher bezeichnet,gesichert,unverändert,C0162316,Iron deficiency anemia
+D51.3,Sonstige alimentäre Vitamin-B,gesichert,unverändert,C0477301,Other dietary vitamin B12 deficiency anemia
+D52.9,Folsäure-Mangelanämie nicht näher bezeichnet,gesichert,,C0151482,Megaloblastic anemia due to folate deficiency
+D68.0,Willebrand-Jürgens-Syndrom,gesichert,unverändert,C0042974,von Willebrand Disease
+D68.5,Prothrombin-Gen-Mutation,gesichert,unverändert,C2584620,"Thrombophilia, hereditary"
+D68.5,Resistenz gegen aktiviertes Protein C [Faktor-V-Leiden-Mutation],gesichert,unverändert,C2584620,"Thrombophilia, hereditary"
+D69.0,Purpura:  Schoenlein-Henoch,Zustand nach,unverändert,C0034152,Henoch-Schoenlein Purpura
+D69.59,Sekundäre Thrombozytopenie nicht näher bezeichnet,gesichert,U09.9,C2921026,Other secondary thrombocytopenia
+D69.6,Thrombozytopenie nicht näher bezeichnet,gesichert,unverändert,C0040034,Thrombocytopenia
+D69.6,Thrombozytopenie nicht näher bezeichnet,Zustand nach,,C0040034,Thrombocytopenia
+D70.6,Sonstige Neutropenie,Zustand nach,,C2873812,other neutropenia
+D70.6,Sonstige Neutropenie,Zustand nach,unverändert,C2873812,other neutropenia
+D72.1,Eosinophilie,gesichert,U09.9,C0014457,Eosinophilia
+D72.1,Eosinophilie,gesichert,unverändert,C0014457,Eosinophilia
+D72.8,Lympho(zyto)penie,gesichert,U09.9,C0477318,Other specified disorders of white blood cells
+D80.2,Selektiver Immunglobulin-A-Mangel [IgA-Mangel],gesichert,,C4049006,Selective immunoglobulin A deficiency
+D80.2,Selektiver Immunglobulin-A-Mangel [IgA-Mangel],gesichert,unverändert,C4049006,Selective immunoglobulin A deficiency
+D80.2,Selektiver Immunglobulin-A-Mangel [IgA-Mangel],Verdacht auf,,C4049006,Selective immunoglobulin A deficiency
+D80.2,Selektiver Immunglobulin-A-Mangel [IgA-Mangel],Verdacht auf,unverändert,C4049006,Selective immunoglobulin A deficiency
+D80.3,Selektiver Mangel an Immunglobulin-G-Subklassen [IgG-Subklassen],gesichert,unverändert,C0162539,Immunoglobulin G deficiency (disorder)
+D83.9,Variabler Immundefekt nicht näher bezeichnet,gesichert,U09.9,C0009447,Common Variable Immunodeficiency
+D84.8,Sonstige näher bezeichnete Immundefekte,gesichert,U09.9,C0494266,Other specified immunodeficiencies
+D84.9,Immundefekt nicht näher bezeichnet,gesichert,,C0021051,Immunologic Deficiency Syndromes
+D84.9,Immundefekt nicht näher bezeichnet,gesichert,U09.9,C0021051,Immunologic Deficiency Syndromes
+D89.9,Störung mit Beteiligung des Immunsystems nicht näher bezeichnet,gesichert,U09.9,C0041806,Unspecified disorder of immune mechanism
+D89,Sonstige Störungen mit Beteiligung des Immunsystems anderenorts nicht klassifiziert,Verdacht auf,unverändert,C0494268,"Other disorders involving the immune mechanism, not elsewhere classified"
+D90,Immunkompromittierung nach Bestrahlung Chemotherapie und sonstigen immunsuppressiven Maßnahmen,gesichert,unverändert,C5384652,Immunodeficiency due to drugs
+E00-E07,Krankheiten der Schilddrüse,zum Ausschluss,unverändert,C0040128,Thyroid Diseases
+E03.9,Hypothyreose nicht näher bezeichnet,gesichert,,C0020676,Hypothyroidism
+E03.9,Hypothyreose nicht näher bezeichnet,gesichert,unverändert,C0020676,Hypothyroidism
+E03.9,Hypothyreose nicht näher bezeichnet,Verdacht auf,unverändert,C0020676,Hypothyroidism
+E03,Sonstige Hypothyreose,gesichert,unverändert,C0494271,Other hypothyroidism
+E04.1,Schilddrüsenknoten (zystisch) o.n.A.,gesichert,unverändert,C0342115,Non-toxic uninodular goiter
+E04.1,Struma nodosa colloides (cystica),gesichert,unverändert,C0342115,Non-toxic uninodular goiter
+E04.8,Sonstige näher bezeichnete nichttoxische Struma,gesichert,unverändert,C0348444,Other specified nontoxic goiter
+E06.3,Autoimmunthyreoiditis,gesichert,,C0920350,Autoimmune thyroiditis
+E06.3,Autoimmunthyreoiditis,gesichert,unverändert,C0920350,Autoimmune thyroiditis
+E06.3,Autoimmunthyreoiditis,Verdacht auf,unverändert,C0920350,Autoimmune thyroiditis
+E06.3,Hashimoto-Thyreoiditis,gesichert,U09.9,C0920350,Autoimmune thyroiditis
+E06.3,Hashimoto-Thyreoiditis,gesichert,unverändert,C0920350,Autoimmune thyroiditis
+E10.9,Diabetes mellitus Typ 1 : Ohne Komplikationen,gesichert,,C0494284,Insulin-dependent diabetes mellitus without complications
+E10,Diabetes mellitus Typ 1,gesichert,unverändert,C0011854,"Diabetes Mellitus, Insulin-Dependent"
+E13.6,Pankreopriver Diabetes mellitus : Mit sonstigen näher bezeichneten Komplikationen,gesichert,unverändert,C0348931,Other specified diabetes mellitus with other specified complications
+E22.0,Überproduktion von Somatotropin [Wachstumshormon],gesichert,,C0405578,Gigantism and acromegaly
+E23.0,Hypopituitarismus,gesichert,,C0020635,Hypopituitarism
+E23.2,Diabetes insipidus,gesichert,U09.9,C0011848,Diabetes Insipidus
+E23.7,Störung der Hypophyse nicht näher bezeichnet,gesichert,unverändert,C0032002,Pituitary Diseases
+E24.9,Cushing-Syndrom nicht näher bezeichnet,gesichert,,C0010481,Cushing Syndrome
+E27.1,Primäre Nebennierenrindeninsuffizienz,zum Ausschluss,unverändert,C5848257,Primary adrenocortical insufficiency
+E27.4,Sonstige und nicht näher bezeichnete Nebennierenrindeninsuffizienz,Verdacht auf,,C0494314,Other and unspecified adrenocortical insufficiency
+E28.2,Syndrom polyzystischer Ovarien,gesichert,,C0032460,Polycystic Ovary Syndrome
+E28.2,Syndrom polyzystischer Ovarien,gesichert,unverändert,C0032460,Polycystic Ovary Syndrome
+E28.3,Primäre Ovarialinsuffizienz,gesichert,unverändert,C0085215,"Ovarian Failure, Premature"
+E28,Ovarielle Dysfunktion,gesichert,,C0154208,Disorder of endocrine ovary
+E34.3,Kleinwuchs anderenorts nicht klassifiziert,gesichert,,C0494319,"Short stature, not elsewhere classified"
+E34.3,Kleinwuchs anderenorts nicht klassifiziert,gesichert,unverändert,C0494319,"Short stature, not elsewhere classified"
+E34.3,Kleinwuchs:  konstitutionell,gesichert,unverändert,C0494319,"Short stature, not elsewhere classified"
+E34.4,Konstitutioneller Hochwuchs,gesichert,unverändert,C0342571,Constitutional tall stature
+E53.1,Vitamin-B -Mangel,gesichert,unverändert,C1527330,Pyridoxine Deficiency
+E53.8,Mangel an sonstigen näher bezeichneten Vitaminen des Vitamin-B-Komplexes,gesichert,,C0348474,Deficiency of other specified B group vitamins
+E53.8,Mangel an sonstigen näher bezeichneten Vitaminen des Vitamin-B-Komplexes,gesichert,unverändert,C0348474,Deficiency of other specified B group vitamins
+E53.8,Mangel:  Cobalamin,gesichert,unverändert,C0348474,Deficiency of other specified B group vitamins
+E53.8,Mangel:  Folsäure,gesichert,U09.9,C0348474,Deficiency of other specified B group vitamins
+E53.8,Mangel:  Folsäure,gesichert,unverändert,C0348474,Deficiency of other specified B group vitamins
+E53.8,Mangel:  Folsäure,Zustand nach,,C0348474,Deficiency of other specified B group vitamins
+E53.8,Mangel:  Folsäure,Zustand nach,unverändert,C0348474,Deficiency of other specified B group vitamins
+E53.8,Mangel:  Vitamin B,gesichert,unverändert,C0348474,Deficiency of other specified B group vitamins
+E53.8,Mangel:  Zyanocobalamin,gesichert,unverändert,C0348474,Deficiency of other specified B group vitamins
+E53.9,Vitamin-B-Mangel nicht näher bezeichnet,gesichert,unverändert,C0042850,Vitamin B Deficiency
+E55.0,Osteomalazie:  im Jugendalter,gesichert,unverändert,C0221468,Vitamin D-dependent rickets
+E55.9,Avitaminose D,gesichert,unverändert,C0042870,Vitamin D Deficiency
+E55.9,Vitamin-D-Mangel nicht näher bezeichnet,gesichert,,C0042870,Vitamin D Deficiency
+E55.9,Vitamin-D-Mangel nicht näher bezeichnet,gesichert,U09.9,C0042870,Vitamin D Deficiency
+E55.9,Vitamin-D-Mangel nicht näher bezeichnet,gesichert,U12.9,C0042870,Vitamin D Deficiency
+E55.9,Vitamin-D-Mangel nicht näher bezeichnet,gesichert,unverändert,C0042870,Vitamin D Deficiency
+E55.9,Vitamin-D-Mangel nicht näher bezeichnet,Zustand nach,unverändert,C0042870,Vitamin D Deficiency
+E55,Vitamin-D-Mangel,,,C0042870,Vitamin D Deficiency
+E55,Vitamin-D-Mangel,gesichert,,C0042870,Vitamin D Deficiency
+E55,Vitamin-D-Mangel,gesichert,U09.9,C0042870,Vitamin D Deficiency
+E55,Vitamin-D-Mangel,gesichert,unverändert,C0042870,Vitamin D Deficiency
+E59,Alimentärer Selenmangel,gesichert,,C0451817,Dietary selenium deficiency
+E60,Alimentärer Zinkmangel,gesichert,,C0451818,Dietary zinc deficiency
+E60,Alimentärer Zinkmangel,gesichert,U09.9,C0451818,Dietary zinc deficiency
+E60,Alimentärer Zinkmangel,gesichert,unverändert,C0451818,Dietary zinc deficiency
+E61.1,Eisenmangel,,,C0240066,Iron deficiency
+E61.1,Eisenmangel,gesichert,,C0240066,Iron deficiency
+E61.1,Eisenmangel,gesichert,U09.9,C0240066,Iron deficiency
+E61.1,Eisenmangel,gesichert,U12.9,C0240066,Iron deficiency
+E61.1,Eisenmangel,gesichert,unverändert,C0240066,Iron deficiency
+E61.8,Mangel an sonstigen näher bezeichneten Spurenelementen,gesichert,unverändert,C0348475,Deficiency of other specified nutrient elements
+E66.0,Adipositas durch übermäßige Kalorienzufuhr,gesichert,unverändert,C0451819,Simple obesity
+E66.0,Adipositas durch übermäßige Kalorienzufuhr,Zustand nach,U09.9,C0451819,Simple obesity
+E66.9,Adipositas nicht näher bezeichnet,gesichert,,C0028754,Obesity
+E66.9,Adipositas nicht näher bezeichnet,gesichert,U09.9,C0028754,Obesity
+E66.9,Adipositas nicht näher bezeichnet,gesichert,unverändert,C0028754,Obesity
+E66.9,Einfache Adipositas o.n.A.,gesichert,unverändert,C0028754,Obesity
+E66,Adipositas,gesichert,,C0028754,Obesity
+E66,Adipositas,gesichert,unverändert,C0028754,Obesity
+E67.2,Hypervitaminose B,gesichert,,C0238176,Hypervitaminosis B6
+E67.2,Hypervitaminose B,gesichert,U09.9,C0238176,Hypervitaminosis B6
+E67.2,Hypervitaminose B,gesichert,unverändert,C0238176,Hypervitaminosis B6
+E67.2,Megavitamin-B,gesichert,,C0238176,Hypervitaminosis B6
+E67.3,Hypervitaminose D,gesichert,,C1442839,Hypervitaminosis D
+E67.8,Sonstige näher bezeichnete Überernährung,gesichert,,C0348481,Other specified hyperalimentation
+E67.8,Sonstige näher bezeichnete Überernährung,gesichert,unverändert,C0348481,Other specified hyperalimentation
+E67,Sonstige Überernährung,gesichert,,C0029635,Other hyperalimentation
+E70.3,Albinismus,gesichert,unverändert,C0001916,Albinism
+E73.8,Sonstige Laktoseintoleranz,gesichert,unverändert,C0348485,Other lactose intolerance
+E73.9,Laktoseintoleranz nicht näher bezeichnet,gesichert,unverändert,C0022951,Lactose Intolerance
+E73.9,Laktoseintoleranz nicht näher bezeichnet,Verdacht auf,unverändert,C0022951,Lactose Intolerance
+E73,Laktoseintoleranz,zum Ausschluss,,C0022951,Lactose Intolerance
+E74.1,Störungen des Fruktosestoffwechsels,gesichert,unverändert,C0342744,Fructose metabolism disorder
+E74.1,Störungen des Fruktosestoffwechsels,Verdacht auf,,C0342744,Fructose metabolism disorder
+E74.3,Glukose-Galaktose-Malabsorption,gesichert,unverändert,C0348486,Other disorders of intestinal carbohydrate absorption
+E75.2,Fabry- (Anderson-) Krankheit,Verdacht auf,,C0348489,Other sphingolipidosis
+E78.0,Familiäre Hypercholesterinämie,gesichert,,C0678189,"Hyperlipidemia, group A"
+E78.0,Familiäre Hypercholesterinämie,gesichert,unverändert,C0678189,"Hyperlipidemia, group A"
+E78.0,Reine Hypercholesterinämie,zum Ausschluss,,C0678189,"Hyperlipidemia, group A"
+E78.4,Sonstige Hyperlipidämien,gesichert,unverändert,C0348494,Other hyperlipidemia
+E78.80,Hyperlipoproteinämie (a),gesichert,unverändert,C4702812,elevated lipoprotein (a)
+E80.4,Gilbert-Meulengracht-Syndrom,gesichert,,C0017551,Gilbert Disease
+E80.4,Gilbert-Meulengracht-Syndrom,gesichert,unverändert,C0017551,Gilbert Disease
+E80.4,Gilbert-Meulengracht-Syndrom,Verdacht auf,,C0017551,Gilbert Disease
+E80.4,Gilbert-Meulengracht-Syndrom,Verdacht auf,unverändert,C0017551,Gilbert Disease
+E83.1,Hämochromatose,gesichert,,C0012715,Iron Metabolism Disorders
+E83.39,Störungen des Phosphorstoffwechsels und der Phosphatase nicht näher bezeichnet,gesichert,unverändert,C2874306,Other disorders of phosphorus metabolism
+E83.4,Hypermagnesiämie,Verdacht auf,unverändert,C0012716,Disorder of magnesium metabolism
+E87.3,Alkalose:  respiratorisch,gesichert,unverändert,C0002063,Alkalosis
+E87.6,Hypokaliämie,gesichert,,C0020621,Hypokalemia
+E87.6,Hypokaliämie,gesichert,U09.9,C0020621,Hypokalemia
+E87.6,Hypokaliämie,gesichert,unverändert,C0020621,Hypokalemia
+F06.7,Leichte kognitive Störung,gesichert,aggraviert durch SARS-CoV-2,C1270972,Mild cognitive disorder
+F06.7,Leichte kognitive Störung,gesichert,,C1270972,Mild cognitive disorder
+F06.7,Leichte kognitive Störung,gesichert,U09.9,C1270972,Mild cognitive disorder
+F06.7,Leichte kognitive Störung,gesichert,U09.9+U12.9,C1270972,Mild cognitive disorder
+F06.7,Leichte kognitive Störung,gesichert,U12.9,C1270972,Mild cognitive disorder
+F06.7,Leichte kognitive Störung,gesichert,unverändert,C1270972,Mild cognitive disorder
+F06.7,Leichte kognitive Störung,,U09.9,C1270972,Mild cognitive disorder
+F06.7,Leichte kognitive Störung,Verdacht auf,aggraviert durch SARS-CoV-2,C1270972,Mild cognitive disorder
+F06.7,Leichte kognitive Störung,Verdacht auf,,C1270972,Mild cognitive disorder
+F06.7,Leichte kognitive Störung,Zustand nach,U09.9,C1270972,Mild cognitive disorder
+F07,Persönlichkeits- und Verhaltensstörung aufgrund einer Krankheit Schädigung oder Funktionsstörung des Gehirns,Zustand nach,,C0349092,"Personality and behavioral disorders due to brain disease, damage and dysfunction"
+F12.1,Psychische und Verhaltensstörungen durch Cannabinoide : Schädlicher Gebrauch,gesichert,unverändert,C0349114,Mental and behavioral disorders due to use of cannabinoids: harmful use
+F17.1,Psychische und Verhaltensstörungen durch Tabak : Schädlicher Gebrauch,gesichert,unverändert,C0349164,"Mental and behavioral disorders due to use of tobacco, harmful use"
+F17.2,Psychische und Verhaltensstörungen durch Tabak : Abhängigkeitssyndrom,gesichert,unverändert,C0040332,Tobacco Dependence
+F31.3,Bipolare affektive Störung gegenwärtig leichte oder mittelgradige depressive Episode,Verdacht auf,unverändert,C0349212,"Bipolar affective disorder, current episode mild or moderate depression"
+F31.7,Bipolare affektive Störung gegenwärtig remittiert,Verdacht auf,unverändert,C0349214,"Bipolar affective disorder, currently in remission"
+F32.0,Leichte depressive Episode,gesichert,aggraviert durch SARS-CoV-2,C0494397,Mild depressive episode
+F32.0,Leichte depressive Episode,gesichert,,C0494397,Mild depressive episode
+F32.0,Leichte depressive Episode,gesichert,exazerbiert durch SARS-CoV-2,C0494397,Mild depressive episode
+F32.0,Leichte depressive Episode,gesichert,U09.9,C0494397,Mild depressive episode
+F32.0,Leichte depressive Episode,gesichert,U09.9+U12.9,C0494397,Mild depressive episode
+F32.0,Leichte depressive Episode,gesichert,U12.9,C0494397,Mild depressive episode
+F32.0,Leichte depressive Episode,gesichert,unverändert,C0494397,Mild depressive episode
+F32.0,Leichte depressive Episode,,U09.9,C0494397,Mild depressive episode
+F32.0,Leichte depressive Episode,Verdacht auf,unverändert,C0494397,Mild depressive episode
+F32.1,Mittelgradige depressive Episode,gesichert,aggraviert durch SARS-CoV-2,C0494398,Moderate depressive episode
+F32.1,Mittelgradige depressive Episode,gesichert,,C0494398,Moderate depressive episode
+F32.1,Mittelgradige depressive Episode,gesichert,U09.9,C0494398,Moderate depressive episode
+F32.1,Mittelgradige depressive Episode,gesichert,unverändert,C0494398,Moderate depressive episode
+F32.1,Mittelgradige depressive Episode,Zustand nach,,C0494398,Moderate depressive episode
+F32.1,Mittelgradige depressive Episode,Zustand nach,U09.9,C0494398,Moderate depressive episode
+F32.1,Mittelgradige depressive Episode,Zustand nach,unverändert,C0494398,Moderate depressive episode
+F32.2,Schwere depressive Episode ohne psychotische Symptome,gesichert,aggraviert durch SARS-CoV-2,C0494399,Severe depressive episode without psychotic symptoms
+F32.2,Schwere depressive Episode ohne psychotische Symptome,gesichert,,C0494399,Severe depressive episode without psychotic symptoms
+F32.8,Atypische Depression,Verdacht auf,aggraviert durch SARS-CoV-2,C0349216,Other depressive episodes
+F32.8,Sonstige depressive Episoden,gesichert,,C0349216,Other depressive episodes
+F32.8,Sonstige depressive Episoden,Zustand nach,unverändert,C0349216,Other depressive episodes
+F32.9,Depressive Episode nicht näher bezeichnet,gesichert,,C0349217,"Depressive episode, unspecified"
+F32.9,Depressive Episode nicht näher bezeichnet,Verdacht auf,unverändert,C0349217,"Depressive episode, unspecified"
+F32.9,Depressive Störung o.n.A.,zum Ausschluss,unverändert,C0349217,"Depressive episode, unspecified"
+F32,Depressive Episode,gesichert,,C0349217,"Depressive episode, unspecified"
+F32,Depressive Episode,Zustand nach,,C0349217,"Depressive episode, unspecified"
+F33.0,Rezidivierende depressive Störung gegenwärtig leichte Episode,gesichert,,C0349219,"Recurrent depressive disorder, current episode mild"
+F33.0,Rezidivierende depressive Störung gegenwärtig leichte Episode,Verdacht auf,aggraviert durch SARS-CoV-2,C0349219,"Recurrent depressive disorder, current episode mild"
+F33.1,Rezidivierende depressive Störung gegenwärtig mittelgradige Episode,gesichert,unverändert,C0154411,Moderate recurrent major depression
+F33.4,Rezidivierende depressive Störung gegenwärtig remittiert,gesichert,,C0270477,Recurrent major depression in remission
+F33.4,Rezidivierende depressive Störung gegenwärtig remittiert,gesichert,unverändert,C0270477,Recurrent major depression in remission
+F40.00,Ohne Angabe einer Panikstörung,gesichert,unverändert,C0001818,Agoraphobia
+F40.01,Mit Panikstörung,gesichert,unverändert,C0236800,Panic disorder with agoraphobia
+F40.0,Agoraphobie,gesichert,aggraviert durch SARS-CoV-2,C0001818,Agoraphobia
+F40.1,Soziale Phobien,gesichert,,C0031572,"Phobia, Social"
+F40.1,Soziale Phobien,gesichert,unverändert,C0031572,"Phobia, Social"
+F40.1,Soziale Phobien,Verdacht auf,,C0031572,"Phobia, Social"
+F40.1,Soziale Phobien,Verdacht auf,unverändert,C0031572,"Phobia, Social"
+F40.1,Soziale Phobien,Zustand nach,unverändert,C0031572,"Phobia, Social"
+F40.2,Einfache Phobie,gesichert,,C0236801,"Phobia, Specific"
+F40.2,Spezifische (isolierte) Phobien,gesichert,aggraviert durch SARS-CoV-2,C0236801,"Phobia, Specific"
+F40.2,Spezifische (isolierte) Phobien,gesichert,,C0236801,"Phobia, Specific"
+F40.2,Spezifische (isolierte) Phobien,gesichert,U09.9,C0236801,"Phobia, Specific"
+F40.2,Spezifische (isolierte) Phobien,gesichert,unverändert,C0236801,"Phobia, Specific"
+F40.2,Spezifische (isolierte) Phobien,Verdacht auf,,C0236801,"Phobia, Specific"
+F40.2,Spezifische (isolierte) Phobien,Verdacht auf,exazerbiert durch SARS-CoV-2,C0236801,"Phobia, Specific"
+F41.1,Generalisierte Angststörung,gesichert,U09.9,C0270549,Generalized Anxiety Disorder
+F41.1,Generalisierte Angststörung,Verdacht auf,aggraviert durch SARS-CoV-2,C0270549,Generalized Anxiety Disorder
+F41.1,Generalisierte Angststörung,Verdacht auf,unverändert,C0270549,Generalized Anxiety Disorder
+F41.2,Angst und depressive Störung gemischt,gesichert,,C0338908,Mixed anxiety and depressive disorder
+F41.2,Angst und depressive Störung gemischt,gesichert,U09.9,C0338908,Mixed anxiety and depressive disorder
+F41.2,Angst und depressive Störung gemischt,gesichert,unverändert,C0338908,Mixed anxiety and depressive disorder
+F41.2,Angst und depressive Störung gemischt,Verdacht auf,unverändert,C0338908,Mixed anxiety and depressive disorder
+F41.8,Sonstige spezifische Angststörungen,gesichert,,C0349234,Other specified anxiety disorders
+F41.9,Angststörung nicht näher bezeichnet,gesichert,,C0003469,Anxiety Disorders
+F41.9,Angststörung nicht näher bezeichnet,gesichert,unverändert,C0003469,Anxiety Disorders
+F41,Andere Angststörungen,gesichert,unverändert,C0349232,Other anxiety disorders
+F42.0,Vorwiegend Zwangsgedanken oder Grübelzwang,Verdacht auf,unverändert,C0349236,Predominantly obsessional thoughts or ruminations
+F42.1,Vorwiegend Zwangshandlungen [Zwangsrituale],gesichert,unverändert,C0349237,Predominantly compulsive acts [obsessional rituals]
+F42.1,Vorwiegend Zwangshandlungen [Zwangsrituale],Verdacht auf,U09.9,C0349237,Predominantly compulsive acts [obsessional rituals]
+F42.1,Vorwiegend Zwangshandlungen [Zwangsrituale],Verdacht auf,unverändert,C0349237,Predominantly compulsive acts [obsessional rituals]
+F42.2,Zwangsgedanken und -handlungen gemischt,Verdacht auf,,C0349238,Mixed obsessional thoughts and acts
+F42.2,Zwangsgedanken und -handlungen gemischt,Verdacht auf,unverändert,C0349238,Mixed obsessional thoughts and acts
+F42,Zwangsstörung,gesichert,unverändert,C0028768,Obsessive-Compulsive Disorder
+F43.1,Posttraumatische Belastungsstörung,gesichert,,C0038436,Post-Traumatic Stress Disorder
+F43.1,Posttraumatische Belastungsstörung,gesichert,unverändert,C0038436,Post-Traumatic Stress Disorder
+F43.1,Posttraumatische Belastungsstörung,Verdacht auf,,C0038436,Post-Traumatic Stress Disorder
+F43.1,Posttraumatische Belastungsstörung,Verdacht auf,unverändert,C0038436,Post-Traumatic Stress Disorder
+F43.2,Anpassungsstörungen,gesichert,aggraviert durch SARS-CoV-2,C0001546,Adjustment Disorders
+F43.2,Anpassungsstörungen,gesichert,,C0001546,Adjustment Disorders
+F43.2,Anpassungsstörungen,gesichert,U09.9,C0001546,Adjustment Disorders
+F43.2,Anpassungsstörungen,gesichert,U09.9+U12.9,C0001546,Adjustment Disorders
+F43.2,Anpassungsstörungen,gesichert,U12.9,C0001546,Adjustment Disorders
+F43.2,Anpassungsstörungen,gesichert,unverändert,C0001546,Adjustment Disorders
+F43.2,Anpassungsstörungen,Verdacht auf,aggraviert durch SARS-CoV-2,C0001546,Adjustment Disorders
+F43.2,Anpassungsstörungen,Verdacht auf,U09.9,C0001546,Adjustment Disorders
+F43.2,Anpassungsstörungen,zum Ausschluss,unverändert,C0001546,Adjustment Disorders
+F43.2,Anpassungsstörungen,Zustand nach,,C0001546,Adjustment Disorders
+F43.2,Anpassungsstörungen,Zustand nach,U09.9,C0001546,Adjustment Disorders
+F43.2,Anpassungsstörungen,Zustand nach,U12.9,C0001546,Adjustment Disorders
+F43.2,Anpassungsstörungen,Zustand nach,unverändert,C0001546,Adjustment Disorders
+F43.8,Sonstige Reaktionen auf schwere Belastung,gesichert,aggraviert durch SARS-CoV-2,C0349241,Other reactions to severe stress
+F43.8,Sonstige Reaktionen auf schwere Belastung,gesichert,U09.9,C0349241,Other reactions to severe stress
+F43.8,Sonstige Reaktionen auf schwere Belastung,gesichert,unverändert,C0349241,Other reactions to severe stress
+F43.8,Sonstige Reaktionen auf schwere Belastung,Verdacht auf,U09.9,C0349241,Other reactions to severe stress
+F43.8,Sonstige Reaktionen auf schwere Belastung,Zustand nach,U09.9,C0349241,Other reactions to severe stress
+F43.9,Reaktion auf schwere Belastung nicht näher bezeichnet,gesichert,unverändert,C0349242,"Reaction to severe stress, unspecified"
+F44.4,Dissoziative Bewegungsstörungen,gesichert,unverändert,C0349244,Dissociative motor disorder
+F44.4,Dissoziative Bewegungsstörungen,Verdacht auf,,C0349244,Dissociative motor disorder
+F44.4,Dissoziative Bewegungsstörungen,Verdacht auf,unverändert,C0349244,Dissociative motor disorder
+F44.7,Dissoziative Störungen [Konversionsstörungen] gemischt,Verdacht auf,,C0349247,Mixed dissociative [conversion] disorders
+F44.82,Transitorische dissoziative Störungen [Konversionsstörungen] in Kindheit und Jugend,Verdacht auf,,C0837151,Transient dissociate [conversion] disorders occurring in childhood and adolescence
+F44.82,Transitorische dissoziative Störungen [Konversionsstörungen] in Kindheit und Jugend,Verdacht auf,U09.9,C0837151,Transient dissociate [conversion] disorders occurring in childhood and adolescence
+F44,Konversionsreaktion,Verdacht auf,,C0009946,Conversion disorder
+F45.1,Undifferenzierte Somatisierungsstörung,gesichert,U09.9+U12.9,C0041672,Undifferentiated somatoform disorder
+F45.1,Undifferenzierte Somatisierungsstörung,gesichert,unverändert,C0041672,Undifferentiated somatoform disorder
+F45.33,Atmungssystem,gesichert,unverändert,C0837156,"Somatoform autonomic dysfunction, lower gastrointestinal tract"
+F45.40,Anhaltende somatoforme Schmerzstörung,gesichert,,C0494408,Persistent somatoform pain disorder
+F45.40,Somatoforme Schmerzstörung,gesichert,,C0494408,Persistent somatoform pain disorder
+F45.41,Chronische Schmerzstörung mit somatischen und psychischen Faktoren,,,C2874955,Pain disorder exclusively related to psychological factors
+F45.41,Chronische Schmerzstörung mit somatischen und psychischen Faktoren,gesichert,aggraviert durch SARS-CoV-2,C2874955,Pain disorder exclusively related to psychological factors
+F45.41,Chronische Schmerzstörung mit somatischen und psychischen Faktoren,gesichert,,C2874955,Pain disorder exclusively related to psychological factors
+F45.41,Chronische Schmerzstörung mit somatischen und psychischen Faktoren,gesichert,U09.9,C2874955,Pain disorder exclusively related to psychological factors
+F45.41,Chronische Schmerzstörung mit somatischen und psychischen Faktoren,gesichert,U09.9+U12.9,C2874955,Pain disorder exclusively related to psychological factors
+F45.41,Chronische Schmerzstörung mit somatischen und psychischen Faktoren,gesichert,U12.9,C2874955,Pain disorder exclusively related to psychological factors
+F45.41,Chronische Schmerzstörung mit somatischen und psychischen Faktoren,gesichert,unverändert,C2874955,Pain disorder exclusively related to psychological factors
+F45.41,Chronische Schmerzstörung mit somatischen und psychischen Faktoren,Verdacht auf,,C2874955,Pain disorder exclusively related to psychological factors
+F45.41,Chronische Schmerzstörung mit somatischen und psychischen Faktoren,Verdacht auf,U12.9,C2874955,Pain disorder exclusively related to psychological factors
+F45.41,Chronische Schmerzstörung mit somatischen und psychischen Faktoren,Zustand nach,U09.9,C2874955,Pain disorder exclusively related to psychological factors
+F45.8,Sonstige somatoforme Störungen,gesichert,,C0349249,Other somatoform disorders
+F45.8,Sonstige somatoforme Störungen,Verdacht auf,,C0349249,Other somatoform disorders
+F45,Somatoforme Störungen,Verdacht auf,unverändert,C0037650,Somatoform Disorder
+F50.08,Sonstige und nicht näher bezeichnete Anorexia nervosa,Zustand nach,,C0003125,Anorexia Nervosa
+F50.1,Atypische Anorexia nervosa,Verdacht auf,unverändert,C0338959,Atypical anorexia nervosa
+F50.3,Atypische Bulimia nervosa,Verdacht auf,unverändert,C0338960,Atypical bulimia nervosa
+F50.8,Sonstige Essstörungen,Verdacht auf,U09.9,C0029587,Other eating disorders
+F50.8,Sonstige Essstörungen,Zustand nach,unverändert,C0029587,Other eating disorders
+F50.9,Essstörung nicht näher bezeichnet,gesichert,unverändert,C0013473,Eating Disorders
+F50.9,Essstörung nicht näher bezeichnet,Verdacht auf,unverändert,C0013473,Eating Disorders
+F51.0,Nichtorganische Insomnie,gesichert,aggraviert durch SARS-CoV-2,C0349255,Nonorganic Insomnia
+F51.0,Nichtorganische Insomnie,gesichert,,C0349255,Nonorganic Insomnia
+F51.0,Nichtorganische Insomnie,gesichert,unverändert,C0349255,Nonorganic Insomnia
+F51.1,Nichtorganische Hypersomnie,gesichert,U09.9,C1305395,Hypersomnia of non-organic origin
+F51.5,Albträume [Angstträume],gesichert,,C0028084,Nightmares
+F51.5,Albträume [Angstträume],gesichert,U09.9,C0028084,Nightmares
+F51.5,Albträume [Angstträume],Zustand nach,unverändert,C0028084,Nightmares
+F51.9,Nichtorganische Schlafstörung nicht näher bezeichnet,gesichert,,C0154565,Non-organic sleep disorder
+F51,Nichtorganische Schlafstörungen,,U09.9,C0154565,Non-organic sleep disorder
+F54,Beispiele für den Gebrauch dieser Kategorie sind:  Asthma F54 und J45.-,gesichert,unverändert,C0349268,Psychological and behavioral factors associated with disorders or diseases classified elsewhere
+F54,Beispiele für den Gebrauch dieser Kategorie sind:  Asthma F54 und J45.-,Verdacht auf,unverändert,C0349268,Psychological and behavioral factors associated with disorders or diseases classified elsewhere
+F54,Psychologische Faktoren oder Verhaltensfaktoren bei anderenorts klassifizierten Krankheiten,gesichert,,C0349268,Psychological and behavioral factors associated with disorders or diseases classified elsewhere
+F63.8,Sonstige abnorme Gewohnheiten und Störungen der Impulskontrolle,gesichert,U09.9,C0349281,Other habit and impulse disorders
+F80.20,Auditive Verarbeitungs- und Wahrnehmungsstörung [AVWS],gesichert,unverändert,C0751257,"Auditory Processing Disorder, Central"
+F80.20,Auditive Verarbeitungs- und Wahrnehmungsstörung [AVWS],Verdacht auf,U09.9,C0751257,"Auditory Processing Disorder, Central"
+F80.8,Sonstige Entwicklungsstörungen des Sprechens oder der Sprache,,U09.9,C0349324,Other developmental disorders of speech and language
+F81.0,"\Leserückstand\""""",gesichert,unverändert,C0037789,Specific reading disorder
+F81.0,Lese- und Rechtschreibstörung,gesichert,,C0037789,Specific reading disorder
+F81.0,Lese- und Rechtschreibstörung,gesichert,unverändert,C0037789,Specific reading disorder
+F81.0,Umschriebene Lesestörung,gesichert,unverändert,C0037789,Specific reading disorder
+F81.2,Rechenstörung,gesichert,unverändert,C0494427,Specific disorder of arithmetical skills
+F81.2,Rechenstörung,Verdacht auf,unverändert,C0494427,Specific disorder of arithmetical skills
+F82.1,Umschriebene Entwicklungsstörung der Fein- und Graphomotorik,gesichert,unverändert,C0026613,Motor Skills Disorders
+F83,Kombinierte umschriebene Entwicklungsstörungen,,,C0494428,Mixed specific developmental disorders
+F83,Kombinierte umschriebene Entwicklungsstörungen,gesichert,,C0494428,Mixed specific developmental disorders
+F83,Kombinierte umschriebene Entwicklungsstörungen,,unverändert,C0494428,Mixed specific developmental disorders
+F84.0,Autistische Störung,gesichert,unverändert,C0004352,Autistic Disorder
+F84.1,Atypischer Autismus,gesichert,,C0338986,Atypical autism
+F84.1,Atypischer Autismus,gesichert,unverändert,C0338986,Atypical autism
+F84.1,Atypischer Autismus,Verdacht auf,,C0338986,Atypical autism
+F84.1,Atypischer Autismus,Verdacht auf,unverändert,C0338986,Atypical autism
+F84.5,Asperger-Syndrom,gesichert,,C0236792,Asperger Syndrome
+F84.5,Asperger-Syndrom,gesichert,unverändert,C0236792,Asperger Syndrome
+F84.5,Asperger-Syndrom,zum Ausschluss,unverändert,C0236792,Asperger Syndrome
+F90.0,Aufmerksamkeitsdefizit bei:  hyperaktivem Syndrom,gesichert,aggraviert durch SARS-CoV-2,C0579986,Disturbance of activity and attention
+F90.0,Aufmerksamkeitsdefizit bei:  Hyperaktivitätsstörung,gesichert,,C0579986,Disturbance of activity and attention
+F90.0,Aufmerksamkeitsdefizit bei:  Hyperaktivitätsstörung,gesichert,unverändert,C0579986,Disturbance of activity and attention
+F90.0,Einfache Aktivitäts- und Aufmerksamkeitsstörung,gesichert,aggraviert durch SARS-CoV-2,C0579986,Disturbance of activity and attention
+F90.0,Einfache Aktivitäts- und Aufmerksamkeitsstörung,gesichert,,C0579986,Disturbance of activity and attention
+F90.0,Einfache Aktivitäts- und Aufmerksamkeitsstörung,gesichert,U09.9,C0579986,Disturbance of activity and attention
+F90.0,Einfache Aktivitäts- und Aufmerksamkeitsstörung,gesichert,unverändert,C0579986,Disturbance of activity and attention
+F90.0,Einfache Aktivitäts- und Aufmerksamkeitsstörung,Verdacht auf,,C0579986,Disturbance of activity and attention
+F90.0,Einfache Aktivitäts- und Aufmerksamkeitsstörung,Verdacht auf,U12.9,C0579986,Disturbance of activity and attention
+F90.0,Einfache Aktivitäts- und Aufmerksamkeitsstörung,Verdacht auf,unverändert,C0579986,Disturbance of activity and attention
+F90.1,Hyperkinetische Störung des Sozialverhaltens,gesichert,aggraviert durch SARS-CoV-2,C0339004,Hyperkinetic conduct disorder
+F93.0,Emotionale Störung mit Trennungsangst des Kindesalters,gesichert,,C1527281,Separation anxiety disorder of childhood
+F93.1,Phobische Störung des Kindesalters,Verdacht auf,unverändert,C0349337,Childhood phobic anxiety disorder
+F93.8,Sonstige emotionale Störungen des Kindesalters,,,C0349339,Other childhood emotional disorders
+F93.8,Sonstige emotionale Störungen des Kindesalters,gesichert,,C0349339,Other childhood emotional disorders
+F93.8,Sonstige emotionale Störungen des Kindesalters,gesichert,U09.9,C0349339,Other childhood emotional disorders
+F93.8,Sonstige emotionale Störungen des Kindesalters,gesichert,unverändert,C0349339,Other childhood emotional disorders
+F93.8,Sonstige emotionale Störungen des Kindesalters,,unverändert,C0349339,Other childhood emotional disorders
+F93.8,Sonstige emotionale Störungen des Kindesalters,Verdacht auf,U09.9,C0349339,Other childhood emotional disorders
+F93.8,Sonstige emotionale Störungen des Kindesalters,Verdacht auf,unverändert,C0349339,Other childhood emotional disorders
+F93.8,Sonstige emotionale Störungen des Kindesalters,Zustand nach,,C0349339,Other childhood emotional disorders
+F93.9,Emotionale Störung des Kindesalters nicht näher bezeichnet,gesichert,aggraviert durch SARS-CoV-2,C0349336,Childhood emotional disorder
+F93,Emotionale Störungen des Kindesalters,gesichert,,C0349336,Childhood emotional disorder
+F93,Emotionale Störungen des Kindesalters,gesichert,unverändert,C0349336,Childhood emotional disorder
+F94.0,Elektiver Mutismus,Zustand nach,,C0236818,Selective Mutism
+F95.9,Ticstörung nicht näher bezeichnet,gesichert,U09.9,C0040188,Tic disorder
+F95.9,Ticstörung nicht näher bezeichnet,gesichert,unverändert,C0040188,Tic disorder
+F95.9,Ticstörung nicht näher bezeichnet,Zustand nach,unverändert,C0040188,Tic disorder
+F95,Ticstörungen,gesichert,unverändert,C0040188,Tic disorder
+F98.00,Enuresis nocturna,gesichert,,C0270327,Bedwetting
+F98.00,Enuresis nocturna,gesichert,unverändert,C0270327,Bedwetting
+F98.00,Enuresis nocturna,Zustand nach,U09.9,C0270327,Bedwetting
+F98.4,Stereotype Bewegungsstörungen,Verdacht auf,U09.9,C0038273,Stereotypic Movement Disorder
+F98.80,Aufmerksamkeitsstörung ohne Hyperaktivität mit Beginn in der Kindheit und Jugend,gesichert,aggraviert durch SARS-CoV-2,C0339002,"Attention deficit hyperactivity disorder, predominantly inattentive type"
+F98.80,Aufmerksamkeitsstörung ohne Hyperaktivität mit Beginn in der Kindheit und Jugend,gesichert,U09.9,C0339002,"Attention deficit hyperactivity disorder, predominantly inattentive type"
+F98.80,Aufmerksamkeitsstörung ohne Hyperaktivität mit Beginn in der Kindheit und Jugend,gesichert,U12.9,C0339002,"Attention deficit hyperactivity disorder, predominantly inattentive type"
+F98.80,Aufmerksamkeitsstörung ohne Hyperaktivität mit Beginn in der Kindheit und Jugend,gesichert,unverändert,C0339002,"Attention deficit hyperactivity disorder, predominantly inattentive type"
+F98.80,Aufmerksamkeitsstörung ohne Hyperaktivität mit Beginn in der Kindheit und Jugend,Verdacht auf,aggraviert durch SARS-CoV-2,C0339002,"Attention deficit hyperactivity disorder, predominantly inattentive type"
+F98.80,Aufmerksamkeitsstörung ohne Hyperaktivität mit Beginn in der Kindheit und Jugend,Verdacht auf,unverändert,C0339002,"Attention deficit hyperactivity disorder, predominantly inattentive type"
+F98.80,Aufmerksamkeitsstörung ohne Hyperaktivität mit Beginn in der Kindheit und Jugend,Zustand nach,unverändert,C0339002,"Attention deficit hyperactivity disorder, predominantly inattentive type"
+F98.88,Nägelkauen,gesichert,unverändert,C0349349,Other specified behavioral and emotional disorders with onset usually occurring in childhood and adolescence
+F98.9,Nicht näher bezeichnete Verhaltens- oder emotionale Störungen mit Beginn in der Kindheit und Jugend,Verdacht auf,unverändert,C0349350,Unspecified behavioral and emotional disorders with onset usually occurring in childhood and adolescence
+G03.9,Meningitis nicht näher bezeichnet,Zustand nach,,C0025289,Meningitis
+G03.9,Meningitis nicht näher bezeichnet,Zustand nach,unverändert,C0025289,Meningitis
+G25.0,Essentieller Tremor,gesichert,U12.9,C0270736,Essential Tremor
+G25.3,Myoklonus,gesichert,,C0027066,Myoclonus
+G25.81,Syndrom der unruhigen Beine [Restless-Legs-Syndrom],gesichert,,C0035258,Restless Legs Syndrome
+G40.08,Sonstige lokalisationsbezogene (fokale) (partielle) idiopathische Epilepsie und epileptische Syndrome mit fokal beginnenden Anfällen,gesichert,unverändert,C0475521,Localization-related (focal) (partial) idiopathic epilepsy and epileptic syndromes with seizures of localized onset
+G40.3,Juvenile:  Absencen-Epilepsie,gesichert,,C0270850,Idiopathic generalized epilepsy
+G40.8,Sonstige Epilepsien,gesichert,U09.9,C0477371,Other epilepsy
+G40,Epilepsie,gesichert,unverändert,C0014544,Epilepsy
+G43.0,Migräne ohne Aura [Gewöhnliche Migräne],gesichert,aggraviert durch SARS-CoV-2,C0338480,Common Migraine
+G43.0,Migräne ohne Aura [Gewöhnliche Migräne],gesichert,,C0338480,Common Migraine
+G43.0,Migräne ohne Aura [Gewöhnliche Migräne],gesichert,U09.9,C0338480,Common Migraine
+G43.0,Migräne ohne Aura [Gewöhnliche Migräne],gesichert,unverändert,C0338480,Common Migraine
+G43.0,Migräne ohne Aura [Gewöhnliche Migräne],Verdacht auf,,C0338480,Common Migraine
+G43.0,Migräne ohne Aura [Gewöhnliche Migräne],Verdacht auf,U09.9,C0338480,Common Migraine
+G43.0,Migräne ohne Aura [Gewöhnliche Migräne],Verdacht auf,unverändert,C0338480,Common Migraine
+G43.1,Migräne:  familiär-hemiplegisch,gesichert,aggraviert durch SARS-CoV-2,C1735856,Migraine with Typical Aura
+G43.1,Migräne mit Aura [Klassische Migräne],gesichert,aggraviert durch SARS-CoV-2,C1735856,Migraine with Typical Aura
+G43.1,Migräne mit Aura [Klassische Migräne],gesichert,,C1735856,Migraine with Typical Aura
+G43.1,Migräne mit Aura [Klassische Migräne],gesichert,unverändert,C1735856,Migraine with Typical Aura
+G43.1,Migräne mit Aura [Klassische Migräne],Verdacht auf,,C1735856,Migraine with Typical Aura
+G43.1,Migräne mit Aura [Klassische Migräne],Verdacht auf,U09.9,C1735856,Migraine with Typical Aura
+G43.3,Komplizierte Migräne,gesichert,,C0338483,Migraine with Prolonged Aura
+G43.8,Sonstige Migräne,gesichert,U09.9,C0477373,Other forms of migraine
+G43.9,Migräne nicht näher bezeichnet,gesichert,aggraviert durch SARS-CoV-2,C0149931,Migraine Disorders
+G43.9,Migräne nicht näher bezeichnet,gesichert,,C0149931,Migraine Disorders
+G43.9,Migräne nicht näher bezeichnet,gesichert,unverändert,C0149931,Migraine Disorders
+G43.9,Migräne nicht näher bezeichnet,Verdacht auf,,C0149931,Migraine Disorders
+G43.9,Migräne nicht näher bezeichnet,Verdacht auf,U09.9,C0149931,Migraine Disorders
+G43.9,Migräne nicht näher bezeichnet,Zustand nach,,C0149931,Migraine Disorders
+G43,Migräne,gesichert,U12.9,C0149931,Migraine Disorders
+G43,Migräne,,unverändert,C0149931,Migraine Disorders
+G43,Migräne,Verdacht auf,exazerbiert durch SARS-CoV-2,C0149931,Migraine Disorders
+G44.1,Vasomotorischer Kopfschmerz o.n.A.,gesichert,U09.9,C0869050,"Vascular headache, not elsewhere classified in ICD10CM"
+G44.2,Chronischer Spannungskopfschmerz,gesichert,aggraviert durch SARS-CoV-2,C0033893,Tension Headache
+G44.2,Chronischer Spannungskopfschmerz,gesichert,,C0033893,Tension Headache
+G44.2,Chronischer Spannungskopfschmerz,gesichert,U09.9,C0033893,Tension Headache
+G44.2,Episodischer Spannungskopfschmerz,gesichert,aggraviert durch SARS-CoV-2,C0033893,Tension Headache
+G44.2,Episodischer Spannungskopfschmerz,gesichert,,C0033893,Tension Headache
+G44.2,Episodischer Spannungskopfschmerz,gesichert,U09.9,C0033893,Tension Headache
+G44.2,Spannungskopfschmerz,gesichert,aggraviert durch SARS-CoV-2,C0033893,Tension Headache
+G44.2,Spannungskopfschmerz,gesichert,,C0033893,Tension Headache
+G44.2,Spannungskopfschmerz,gesichert,U09.9,C0033893,Tension Headache
+G44.2,Spannungskopfschmerz,gesichert,U12.9,C0033893,Tension Headache
+G44.2,Spannungskopfschmerz,gesichert,unverändert,C0033893,Tension Headache
+G44.3,Chronischer posttraumatischer Kopfschmerz,gesichert,,C0393745,Chronic post-traumatic headache
+G44.8,Sonstige näher bezeichnete Kopfschmerzsyndrome,gesichert,,C0477374,Other specified headache syndromes
+G47.0,Ein- und Durchschlafstörungen,gesichert,aggraviert durch SARS-CoV-2,C0021603,Sleep Initiation and Maintenance Disorders
+G47.0,Ein- und Durchschlafstörungen,gesichert,,C0021603,Sleep Initiation and Maintenance Disorders
+G47.0,Ein- und Durchschlafstörungen,gesichert,exazerbiert durch SARS-CoV-2,C0021603,Sleep Initiation and Maintenance Disorders
+G47.0,Ein- und Durchschlafstörungen,gesichert,U09.9,C0021603,Sleep Initiation and Maintenance Disorders
+G47.0,Ein- und Durchschlafstörungen,gesichert,U09.9+U12.9,C0021603,Sleep Initiation and Maintenance Disorders
+G47.0,Ein- und Durchschlafstörungen,gesichert,U12.9,C0021603,Sleep Initiation and Maintenance Disorders
+G47.0,Ein- und Durchschlafstörungen,gesichert,unverändert,C0021603,Sleep Initiation and Maintenance Disorders
+G47.0,Ein- und Durchschlafstörungen,Zustand nach,U09.9,C0021603,Sleep Initiation and Maintenance Disorders
+G47.0,Ein- und Durchschlafstörungen,Zustand nach,unverändert,C0021603,Sleep Initiation and Maintenance Disorders
+G47.0,Insomnie,gesichert,U09.9,C0021603,Sleep Initiation and Maintenance Disorders
+G47.1,Hypersomnie (idiopathisch),gesichert,aggraviert durch SARS-CoV-2,C0020524,Disorders of Excessive Somnolence
+G47.1,Hypersomnie (idiopathisch),gesichert,,C0020524,Disorders of Excessive Somnolence
+G47.1,Hypersomnie (idiopathisch),gesichert,U09.9,C0020524,Disorders of Excessive Somnolence
+G47.1,Hypersomnie (idiopathisch),gesichert,U12.9,C0020524,Disorders of Excessive Somnolence
+G47.1,Krankhaft gesteigertes Schlafbedürfnis,gesichert,aggraviert durch SARS-CoV-2,C0020524,Disorders of Excessive Somnolence
+G47.1,Krankhaft gesteigertes Schlafbedürfnis,gesichert,,C0020524,Disorders of Excessive Somnolence
+G47.1,Krankhaft gesteigertes Schlafbedürfnis,gesichert,U09.9,C0020524,Disorders of Excessive Somnolence
+G47.1,Krankhaft gesteigertes Schlafbedürfnis,gesichert,U12.9,C0020524,Disorders of Excessive Somnolence
+G47.1,Krankhaft gesteigertes Schlafbedürfnis,gesichert,unverändert,C0020524,Disorders of Excessive Somnolence
+G47.1,Krankhaft gesteigertes Schlafbedürfnis,Zustand nach,,C0020524,Disorders of Excessive Somnolence
+G47.2,Störungen des Schlaf-Wach-Rhythmus,gesichert,aggraviert durch SARS-CoV-2,C0877792,"Sleep Disorders, Circadian Rhythm"
+G47.2,Störungen des Schlaf-Wach-Rhythmus,gesichert,,C0877792,"Sleep Disorders, Circadian Rhythm"
+G47.2,Störungen des Schlaf-Wach-Rhythmus,gesichert,U09.9,C0877792,"Sleep Disorders, Circadian Rhythm"
+G47.2,Störungen des Schlaf-Wach-Rhythmus,gesichert,U09.9+U12.9,C0877792,"Sleep Disorders, Circadian Rhythm"
+G47.2,Störungen des Schlaf-Wach-Rhythmus,Zustand nach,,C0877792,"Sleep Disorders, Circadian Rhythm"
+G47.31,Obstruktives Schlafapnoe-Syndrom,Verdacht auf,,C0751762,"Central Sleep Apnea, Primary"
+G47.4,Narkolepsie und Kataplexie,Zustand nach,U09.9,C0751362,Narcolepsy-Cataplexy Syndrome
+G47.8,Sonstige Schlafstörungen,,,C0236993,Other sleep disorders
+G47.8,Sonstige Schlafstörungen,gesichert,U09.9,C0236993,Other sleep disorders
+G47.9,Schlafstörung nicht näher bezeichnet,gesichert,aggraviert durch SARS-CoV-2,C0851578,Sleep Disorders
+G47.9,Schlafstörung nicht näher bezeichnet,gesichert,,C0851578,Sleep Disorders
+G47,Schlafstörungen,gesichert,,C0851578,Sleep Disorders
+G47,Schlafstörungen,gesichert,U09.9,C0851578,Sleep Disorders
+G51.0,Fazialisparese,Zustand nach,unverändert,C0376175,Bell Palsy
+G60-G64,Polyneuropathien und sonstige Krankheiten des peripheren Nervensystems,Verdacht auf,U09.9,C0477391,Polyneuropathies and other disorders of the peripheral nervous system
+G62.88,Sonstige näher bezeichnete Polyneuropathien,gesichert,,C0477394,Other specified polyneuropathies
+G62.9,Polyneuropathie nicht näher bezeichnet,gesichert,,C0152025,Polyneuropathy
+G70.9,Neuromuskuläre Krankheit nicht näher bezeichnet,gesichert,,C0027868,Neuromuscular Diseases
+G71.1,Myotone Syndrome,zum Ausschluss,U09.9,C0553604,Myotonic Disorders
+G80.2,Infantile hemiplegische Zerebralparese,gesichert,,C0392550,"Hemiplegia, Infantile"
+G81,Hemiparese und Hemiplegie,gesichert,unverändert,C0018991,Hemiplegia
+G83.1,Monoparese und Monoplegie einer unteren Extremität,Zustand nach,U09.9,C0154702,Monoplegia of lower limb
+G90.80,Posturales Tachykardiesyndrom [PoTS],,,C1299624,Postural Orthostatic Tachycardia Syndrome
+G90.80,Posturales Tachykardiesyndrom [PoTS],gesichert,,C1299624,Postural Orthostatic Tachycardia Syndrome
+G90.80,Posturales Tachykardiesyndrom [PoTS],gesichert,aggraviert durch SARS-CoV-2,C1299624,Postural Orthostatic Tachycardia Syndrome
+G90.80,Posturales Tachykardiesyndrom [PoTS],gesichert,U09.9,C1299624,Postural Orthostatic Tachycardia Syndrome
+G90.80,Posturales Tachykardiesyndrom [PoTS],gesichert,U12.9,C1299624,Postural Orthostatic Tachycardia Syndrome
+G90.80,Posturales Tachykardiesyndrom [PoTS],gesichert,unverändert,C1299624,Postural Orthostatic Tachycardia Syndrome
+G90.80,Posturales Tachykardiesyndrom [PoTS],,U12.9,C1299624,Postural Orthostatic Tachycardia Syndrome
+G90.80,Posturales Tachykardiesyndrom [PoTS],Verdacht auf,,C1299624,Postural Orthostatic Tachycardia Syndrome
+G90.80,Posturales Tachykardiesyndrom [PoTS],Verdacht auf,U09.9,C1299624,Postural Orthostatic Tachycardia Syndrome
+G90.80,Posturales Tachykardiesyndrom [PoTS],Verdacht auf,U12.9,C1299624,Postural Orthostatic Tachycardia Syndrome
+G90.80,Posturales Tachykardiesyndrom [PoTS],Verdacht auf,unverändert,C1299624,Postural Orthostatic Tachycardia Syndrome
+G90.80,Posturales Tachykardiesyndrom [PoTS],zum Ausschluss,,C1299624,Postural Orthostatic Tachycardia Syndrome
+G90.80,Posturales Tachykardiesyndrom [PoTS],zum Ausschluss,aggraviert durch SARS-CoV-2,C1299624,Postural Orthostatic Tachycardia Syndrome
+G90.80,Posturales Tachykardiesyndrom [PoTS],zum Ausschluss,U09.9,C1299624,Postural Orthostatic Tachycardia Syndrome
+G90.80,Posturales Tachykardiesyndrom [PoTS],zum Ausschluss,U09.9+U12.9,C1299624,Postural Orthostatic Tachycardia Syndrome
+G90.80,Posturales Tachykardiesyndrom [PoTS],zum Ausschluss,U12.9,C1299624,Postural Orthostatic Tachycardia Syndrome
+G90.80,Posturales Tachykardiesyndrom [PoTS],zum Ausschluss,unverändert,C1299624,Postural Orthostatic Tachycardia Syndrome
+G90.80,Posturales Tachykardiesyndrom [PoTS],Zustand nach,U09.9,C1299624,Postural Orthostatic Tachycardia Syndrome
+G93.0,Hirnzysten,Verdacht auf,unverändert,C0154724,Cyst of cerebrum
+G93.2,Benigne intrakranielle Hypertension [Pseudotumor cerebri],Verdacht auf,aggraviert durch SARS-CoV-2,C0033845,Pseudotumor Cerebri
+G93.3,Chronisches Fatigue-Syndrom bei Immundysfunktion,gesichert,U09.9,C0015674,Chronic Fatigue Syndrome
+G93.3,Chronisches Fatigue-Syndrom [Chronic fatigue syndrome],gesichert,aggraviert durch SARS-CoV-2,C0015674,Chronic Fatigue Syndrome
+G93.3,Chronisches Fatigue-Syndrom [Chronic fatigue syndrome],gesichert,,C0015674,Chronic Fatigue Syndrome
+G93.3,Chronisches Fatigue-Syndrom [Chronic fatigue syndrome],gesichert,U09.9,C0015674,Chronic Fatigue Syndrome
+G93.3,Chronisches Fatigue-Syndrom [Chronic fatigue syndrome],gesichert,U09.9+U12.9,C0015674,Chronic Fatigue Syndrome
+G93.3,Chronisches Fatigue-Syndrom [Chronic fatigue syndrome],gesichert,U12.9,C0015674,Chronic Fatigue Syndrome
+G93.3,Chronisches Fatigue-Syndrom [Chronic fatigue syndrome],gesichert,unverändert,C0015674,Chronic Fatigue Syndrome
+G93.3,Chronisches Fatigue-Syndrom [Chronic fatigue syndrome],Verdacht auf,aggraviert durch SARS-CoV-2,C0015674,Chronic Fatigue Syndrome
+G93.3,Chronisches Fatigue-Syndrom [Chronic fatigue syndrome],Verdacht auf,,C0015674,Chronic Fatigue Syndrome
+G93.3,Chronisches Fatigue-Syndrom [Chronic fatigue syndrome],Verdacht auf,U09.9,C0015674,Chronic Fatigue Syndrome
+G93.3,Chronisches Fatigue-Syndrom [Chronic fatigue syndrome],Verdacht auf,U12.9,C0015674,Chronic Fatigue Syndrome
+G93.3,Chronisches Fatigue-Syndrom [Chronic fatigue syndrome],Verdacht auf,unverändert,C0015674,Chronic Fatigue Syndrome
+G93.3,Chronisches Fatigue-Syndrom [Chronic fatigue syndrome],zum Ausschluss,,C0015674,Chronic Fatigue Syndrome
+G93.3,Chronisches Fatigue-Syndrom [Chronic fatigue syndrome],zum Ausschluss,U09.9,C0015674,Chronic Fatigue Syndrome
+G93.3,Chronisches Fatigue-Syndrom [Chronic fatigue syndrome],zum Ausschluss,U09.9+U12.9,C0015674,Chronic Fatigue Syndrome
+G93.3,Chronisches Fatigue-Syndrom [Chronic fatigue syndrome],zum Ausschluss,U12.9,C0015674,Chronic Fatigue Syndrome
+G93.3,Chronisches Fatigue-Syndrom [Chronic fatigue syndrome],zum Ausschluss,unverändert,C0015674,Chronic Fatigue Syndrome
+G93.3,Chronisches Fatigue-Syndrom [Chronic fatigue syndrome],Zustand nach,,C0015674,Chronic Fatigue Syndrome
+G93.3,Chronisches Fatigue-Syndrom [Chronic fatigue syndrome],Zustand nach,U09.9,C0015674,Chronic Fatigue Syndrome
+G93.3,Chronisches Fatigue-Syndrom [Chronic fatigue syndrome],Zustand nach,unverändert,C0015674,Chronic Fatigue Syndrome
+G93.3,Chronisches Müdigkeitssyndrom [Chronic fatigue syndrome],gesichert,U09.9,C0015674,Chronic Fatigue Syndrome
+G93.3,Chronisches Müdigkeitssyndrom [Chronic fatigue syndrome],Verdacht auf,U09.9,C0015674,Chronic Fatigue Syndrome
+G93.3,Chronisches Müdigkeitssyndrom [Chronic fatigue syndrome],zum Ausschluss,U09.9,C0015674,Chronic Fatigue Syndrome
+G93.3,Chronisches Müdigkeitssyndrom [Chronic fatigue syndrome],zum Ausschluss,U12.9,C0015674,Chronic Fatigue Syndrome
+G93.3,Chronisches Müdigkeitssyndrom [Chronic fatigue syndrome],Zustand nach,,C0015674,Chronic Fatigue Syndrome
+G93.3,Myalgische Enzephalomyelitis,gesichert,,C0015674,Chronic Fatigue Syndrome
+G93.3,Myalgische Enzephalomyelitis,gesichert,U09.9,C0015674,Chronic Fatigue Syndrome
+G93.3,Myalgische Enzephalomyelitis,Verdacht auf,aggraviert durch SARS-CoV-2,C0015674,Chronic Fatigue Syndrome
+G93.3,Myalgische Enzephalomyelitis,Verdacht auf,,C0015674,Chronic Fatigue Syndrome
+G93.3,Myalgische Enzephalomyelitis,Verdacht auf,U09.9,C0015674,Chronic Fatigue Syndrome
+G93.3,Myalgische Enzephalomyelitis,zum Ausschluss,,C0015674,Chronic Fatigue Syndrome
+G93.3,Myalgische Enzephalomyelitis,zum Ausschluss,U09.9,C0015674,Chronic Fatigue Syndrome
+G93.3,Myalgische Enzephalomyelitis,Zustand nach,,C0015674,Chronic Fatigue Syndrome
+G93.3,Postvirales (chronisches) Müdigkeitssyndrom,gesichert,U09.9,C0015674,Chronic Fatigue Syndrome
+G93.9,Krankheit des Gehirns nicht näher bezeichnet,gesichert,unverändert,C0006111,Brain Diseases
+G96.8,Sonstige näher bezeichnete Krankheiten des Zentralnervensystems,gesichert,unverändert,C0477424,Other specified disorders of central nervous system
+H10.1,Akute allergische Konjunktivitis,gesichert,unverändert,C0001309,Acute atopic conjunctivitis
+H10.8,Sonstige Konjunktivitis,gesichert,unverändert,C0029560,Other conjunctivitis
+H18.7,Sonstige Hornhautdeformitäten,,unverändert,C0155133,Other corneal deformities
+H26.9,Katarakt nicht näher bezeichnet,Zustand nach,unverändert,C0086543,Cataract
+H30.2,Cyclitis posterior,Zustand nach,,C0030593,Pars Planitis
+H30.8,Sonstige Chorioretinitiden,Verdacht auf,unverändert,C0348547,Other chorioretinal inflammations
+H50.5,Esophorie,gesichert,,C4721400,Heterophoria
+H50.5,Esophorie,gesichert,exazerbiert durch SARS-CoV-2,C4721400,Heterophoria
+H50.5,Exophorie,gesichert,unverändert,C4721400,Heterophoria
+H50.8,Stilling-Türk-Duane-Syndrom,gesichert,,C0029831,Other specified strabismus
+H52.0,Hypermetropie,gesichert,unverändert,C0020490,Hyperopia
+H52.1,Myopie,gesichert,,C0027092,Myopia
+H52.1,Myopie,gesichert,unverändert,C0027092,Myopia
+H52.2,Astigmatismus,gesichert,,C0004106,Astigmatism
+H52.2,Astigmatismus,gesichert,unverändert,C0004106,Astigmatism
+H52.6,Sonstige Refraktionsfehler,gesichert,unverändert,C0348569,Other disorders of refraction
+H52.7,Refraktionsfehler nicht näher bezeichnet,gesichert,unverändert,C0034951,Refractive Errors
+H53.1,Photophobie,gesichert,,C0155001,Subjective visual disturbance
+H53.1,Photophobie,gesichert,U09.9,C0155001,Subjective visual disturbance
+H53.1,Subjektive Sehstörungen,gesichert,,C0155001,Subjective visual disturbance
+H53.1,Subjektive Sehstörungen,gesichert,U09.9,C0155001,Subjective visual disturbance
+H53.1,Subjektive Sehstörungen,gesichert,U12.9,C0155001,Subjective visual disturbance
+H53.1,Subjektive Sehstörungen,Zustand nach,unverändert,C0155001,Subjective visual disturbance
+H53.3,Sonstige Störungen des binokularen Sehens,gesichert,unverändert,C0155007,Other disorders of binocular vision
+H53.8,Sonstige Sehstörungen,gesichert,U09.9,C0348571,Other visual disturbances
+H53.9,Sehstörung nicht näher bezeichnet,gesichert,U09.9,C0547030,Visual disturbance
+H53,Sehstörungen,gesichert,,C0547030,Visual disturbance
+H53,Sehstörungen,gesichert,unverändert,C0547030,Visual disturbance
+H55,Nystagmus:  o.n.A.,gesichert,unverändert,C0339666,Nystagmus and other irregular eye movements
+H57.1,Augenschmerzen,gesichert,U09.9,C0151827,Eye pain
+H71,Cholesteatom im Cavum tympani,gesichert,unverändert,C0155490,Middle Ear Cholesteatoma
+H81.2,Neuropathia vestibularis,gesichert,unverändert,C0751908,Vestibular Neuronitis
+H81.2,Neuropathia vestibularis,Verdacht auf,unverändert,C0751908,Vestibular Neuronitis
+H81.2,Neuropathia vestibularis,Zustand nach,unverändert,C0751908,Vestibular Neuronitis
+H81.3,Sonstiger peripherer Schwindel,gesichert,,C0029706,Other peripheral vertigo
+H81.3,Sonstiger peripherer Schwindel,gesichert,unverändert,C0029706,Other peripheral vertigo
+H83.9,Krankheit des Innenohres nicht näher bezeichnet,gesichert,unverändert,C0494559,Diseases of inner ear
+H93.1,Tinnitus aurium,gesichert,,C0040264,Tinnitus
+H93.1,Tinnitus aurium,gesichert,U09.9,C0040264,Tinnitus
+H93.1,Tinnitus aurium,gesichert,U12.9,C0040264,Tinnitus
+H93.1,Tinnitus aurium,gesichert,unverändert,C0040264,Tinnitus
+H93.2,Hyperakusis,gesichert,U09.9,C0155535,Other abnormal auditory perceptions
+H93.2,Sonstige abnorme Hörempfindungen,,aggraviert durch SARS-CoV-2,C0155535,Other abnormal auditory perceptions
+H93.2,Sonstige abnorme Hörempfindungen,gesichert,aggraviert durch SARS-CoV-2,C0155535,Other abnormal auditory perceptions
+H93.2,Sonstige abnorme Hörempfindungen,gesichert,,C0155535,Other abnormal auditory perceptions
+H93.2,Sonstige abnorme Hörempfindungen,gesichert,U09.9,C0155535,Other abnormal auditory perceptions
+H93.2,Sonstige abnorme Hörempfindungen,gesichert,U12.9,C0155535,Other abnormal auditory perceptions
+I10.0,Benigne essentielle Hypertonie,Verdacht auf,,C0155583,Benign essential hypertension (disorder)
+I10.9,Essentielle Hypertonie nicht näher bezeichnet,gesichert,unverändert,C0085580,Essential Hypertension
+I10,Hypertonie (arteriell) (essentiell) (primär) (systemisch),gesichert,unverändert,C0085580,Essential Hypertension
+I26.9,Lungenembolie o.n.A.,gesichert,U09.9,C0494584,Pulmonary embolism without mention of acute cor pulmonale
+I30.9,Akute Perikarditis nicht näher bezeichnet,Zustand nach,U09.9,C0155679,Acute pericarditis
+I30,Akute Perikarditis,Zustand nach,unverändert,C0155679,Acute pericarditis
+I31.3,Perikarderguss (nichtentzündlich),Zustand nach,unverändert,C0349077,Pericardial effusion - noninflammatory
+I31.9,Krankheit des Perikards nicht näher bezeichnet,Zustand nach,U09.9,C0265122,Disorder of pericardium
+I34.0,Mitralklappeninsuffizienz,gesichert,,C0026266,Mitral Valve Insufficiency
+I34.0,Mitralklappeninsuffizienz,gesichert,U09.9,C0026266,Mitral Valve Insufficiency
+I34.1,Mitralklappenprolaps,gesichert,,C0026267,Mitral Valve Prolapse Syndrome
+I40.8,Sonstige akute Myokarditis,gesichert,U09.9,C0155692,Other acute myocarditis
+I44.0,Atrioventrikulärer Block 1. Grades,gesichert,unverändert,C0085614,First degree atrioventricular block
+I44.3,Atrioventrikulärer Block o.n.A.,gesichert,unverändert,C0348621,Other and unspecified atrioventricular block
+I45.1,Sonstiger und nicht näher bezeichneter Rechtsschenkelblock,gesichert,unverändert,C0348623,Other and unspecified right bundle-branch block
+I51.4,Myokarditis nicht näher bezeichnet,Zustand nach,unverändert,C0027059,Myocarditis
+I63.5,Hirninfarkt durch nicht näher bezeichneten Verschluss oder Stenose zerebraler Arterien,gesichert,unverändert,C0348635,Cerebral infarction due to unspecified occlusion or stenosis of cerebral arteries
+I73.0,Raynaud-Syndrom,gesichert,unverändert,C0034734,Raynaud Disease
+I73.0,Raynaud-Syndrom,Verdacht auf,unverändert,C0034734,Raynaud Disease
+I73.9,Periphere Gefäßkrankheit nicht näher bezeichnet,gesichert,,C0085096,Peripheral Vascular Diseases
+I77.6,Arteriitis nicht näher bezeichnet,Verdacht auf,unverändert,C0003860,Arteritis
+I95.1,Orthostatische Dysregulation,gesichert,,C0020651,"Hypotension, Orthostatic"
+I95.1,Orthostatische Dysregulation,gesichert,U09.9,C0020651,"Hypotension, Orthostatic"
+I95.1,Orthostatische Dysregulation,gesichert,U12.9,C0020651,"Hypotension, Orthostatic"
+I95.1,Orthostatische Dysregulation,zum Ausschluss,,C0020651,"Hypotension, Orthostatic"
+I95.1,Orthostatische Dysregulation,zum Ausschluss,U09.9,C0020651,"Hypotension, Orthostatic"
+I95.1,Orthostatische Hypotonie,,,C0020651,"Hypotension, Orthostatic"
+I95.1,Orthostatische Hypotonie,gesichert,,C0020651,"Hypotension, Orthostatic"
+I95.1,Orthostatische Hypotonie,gesichert,U09.9,C0020651,"Hypotension, Orthostatic"
+I95.1,Orthostatische Hypotonie,gesichert,unverändert,C0020651,"Hypotension, Orthostatic"
+I95.1,Orthostatische Hypotonie,Verdacht auf,,C0020651,"Hypotension, Orthostatic"
+I95.1,Orthostatische Hypotonie,Verdacht auf,U09.9,C0020651,"Hypotension, Orthostatic"
+I95.1,Orthostatische Hypotonie,Zustand nach,,C0020651,"Hypotension, Orthostatic"
+J01.8,Sonstige akute Sinusitis,gesichert,,C0155808,Other acute sinusitis
+J01.8,Sonstige akute Sinusitis,Zustand nach,,C0155808,Other acute sinusitis
+J03.0,Streptokokken-Tonsillitis,gesichert,unverändert,C0275804,Streptococcal tonsillitis
+J06.9,Akute Infektion der oberen Atemwege nicht näher bezeichnet,gesichert,U09.9,C0264222,Acute upper respiratory infection
+J06.9,Akute Infektion der oberen Atemwege nicht näher bezeichnet,Zustand nach,,C0264222,Acute upper respiratory infection
+J06.9,Akute Infektion der oberen Atemwege nicht näher bezeichnet,Zustand nach,U09.9,C0264222,Acute upper respiratory infection
+J06.9,Akute Infektion der oberen Atemwege nicht näher bezeichnet,Zustand nach,unverändert,C0264222,Acute upper respiratory infection
+J15.7,Pneumonie durch Mycoplasma pneumoniae,Zustand nach,unverändert,C0032302,Mycoplasma pneumonia
+J18.9,Pneumonie nicht näher bezeichnet,Zustand nach,,C0032285,Pneumonia
+J20.9,Akute Bronchitis nicht näher bezeichnet,gesichert,,C0149514,Acute bronchitis
+J20.9,Akute Bronchitis nicht näher bezeichnet,gesichert,U09.9,C0149514,Acute bronchitis
+J20,Bronchitis:  akut oder subakut (mit):  obstruktiv,Zustand nach,,C0149514,Acute bronchitis
+J30.1,Pollenallergie o.n.A.,gesichert,unverändert,C0018621,Hay fever
+J30.3,Sonstige allergische Rhinopathie,gesichert,,C0348689,Other allergic rhinitis
+J30.3,Sonstige allergische Rhinopathie,gesichert,unverändert,C0348689,Other allergic rhinitis
+J30.4,Allergische Rhinopathie nicht näher bezeichnet,gesichert,unverändert,C2607914,Allergic rhinitis (disorder)
+J31.0,Chronische Rhinitis,Verdacht auf,unverändert,C0008711,Chronic rhinitis
+J32.2,Sinusitis ethmoidalis o.n.A.,gesichert,unverändert,C0008681,Chronic ethmoidal sinusitis
+J32.3,Chronische Sinusitis sphenoidalis,gesichert,,C0008712,Chronic sphenoidal sinusitis
+J32.8,Sonstige chronische Sinusitis,gesichert,U09.9,C0395986,Other chronic sinusitis
+J32.9,Chronische Sinusitis nicht näher bezeichnet,gesichert,unverändert,C0149516,Chronic sinusitis
+J33.9,Nasenpolyp nicht näher bezeichnet,gesichert,unverändert,C0027430,Nasal Polyp
+J34.2,Nasenseptumdeviation,,unverändert,C0549397,Deviated nasal septum
+J34.3,Hypertrophie der Nasenmuscheln,gesichert,unverändert,C0155840,Hypertrophy of nasal turbinates
+J35.3,Hyperplasie der Gaumenmandeln mit Hyperplasie der Rachenmandel,Zustand nach,unverändert,C0155829,Enlargement of tonsil or adenoid
+J36,Peritonsillarabszess,Zustand nach,,C0031157,Peritonsillar Abscess
+J38.7,Sonstige Krankheiten des Kehlkopfes,Verdacht auf,U09.9,C0079950,Other diseases of larynx
+J39.9,Krankheit der oberen Atemwege nicht näher bezeichnet,Verdacht auf,unverändert,C0264221,Disorder of upper respiratory system
+J42,Nicht näher bezeichnete chronische Bronchitis,gesichert,,C0008677,"Bronchitis, Chronic"
+J44.8,Sonstige näher bezeichnete chronische obstruktive Lungenkrankheit,gesichert,U09.9,C0348693,Other specified chronic obstructive pulmonary disease
+J44,Die aufgeführten Krankheitszustände zusammen mit Asthma bronchiale,gesichert,exazerbiert durch SARS-CoV-2,C0494659,other chronic obstructive pulmonary disease
+J45.0,Exogenes allergisches Asthma bronchiale [Extrinsisches Asthma],gesichert,U09.9,C0494660,Predominantly allergic asthma
+J45.0,Vorwiegend allergisches Asthma bronchiale,gesichert,aggraviert durch SARS-CoV-2,C0494660,Predominantly allergic asthma
+J45.0,Vorwiegend allergisches Asthma bronchiale,gesichert,unverändert,C0494660,Predominantly allergic asthma
+J45.0,Vorwiegend allergisches Asthma bronchiale,Verdacht auf,unverändert,C0494660,Predominantly allergic asthma
+J45.0,Vorwiegend allergisches Asthma bronchiale,zum Ausschluss,unverändert,C0494660,Predominantly allergic asthma
+J45.1,Endogenes nichtallergisches Asthma bronchiale [Intrinsisches Asthma],gesichert,exazerbiert durch SARS-CoV-2,C0155880,Intrinsic asthma
+J45.1,Endogenes nichtallergisches Asthma bronchiale [Intrinsisches Asthma],gesichert,U09.9,C0155880,Intrinsic asthma
+J45.1,Nichtallergisches Asthma bronchiale,gesichert,aggraviert durch SARS-CoV-2,C0155880,Intrinsic asthma
+J45.1,Nichtallergisches Asthma bronchiale,gesichert,,C0155880,Intrinsic asthma
+J45.1,Nichtallergisches Asthma bronchiale,gesichert,exazerbiert durch SARS-CoV-2,C0155880,Intrinsic asthma
+J45.1,Nichtallergisches Asthma bronchiale,gesichert,U09.9,C0155880,Intrinsic asthma
+J45.1,Nichtallergisches Asthma bronchiale,gesichert,unverändert,C0155880,Intrinsic asthma
+J45.8,Mischformen des Asthma bronchiale,gesichert,unverändert,C0348819,Mixed asthma
+J45.9,Asthma bronchiale nicht näher bezeichnet,gesichert,U09.9,C0004096,Asthma
+J45.9,Asthma bronchiale nicht näher bezeichnet,gesichert,unverändert,C0004096,Asthma
+J45.9,Asthma bronchiale nicht näher bezeichnet,Verdacht auf,U09.9,C0004096,Asthma
+J45.9,Asthma bronchiale nicht näher bezeichnet,Zustand nach,unverändert,C0004096,Asthma
+J45,Asthma bronchiale,gesichert,,C0004096,Asthma
+J45,Asthma bronchiale,gesichert,unverändert,C0004096,Asthma
+J45,Asthma bronchiale,Verdacht auf,unverändert,C0004096,Asthma
+J45,Asthma bronchiale,Zustand nach,unverändert,C0004096,Asthma
+J98.9,Atemwegskrankheit nicht näher bezeichnet,gesichert,,C0035204,Respiration Disorders
+J98.9,Atemwegskrankheit nicht näher bezeichnet,gesichert,U09.9,C0035204,Respiration Disorders
+K00.6,Persistieren von Milchzähnen [Dentes decidui],gesichert,,C0012767,Tooth eruption disorder
+K07.1,Retrognathie (mandibulär) (maxillär),Zustand nach,unverändert,C0003110,Anomalies of jaw-cranial base relationship
+K12.1,Sonstige Formen der Stomatitis,Zustand nach,,C0348724,Other forms of stomatitis
+K20.0,Eosinophile Ösophagitis,gesichert,unverändert,C0341106,Eosinophilic esophagitis
+K21.9,Gastroösophageale Refluxkrankheit ohne Ösophagitis,gesichert,unverändert,C0341102,Gastroesophageal reflux disease without esophagitis
+K21.9,Ösophagealer Reflux o.n.A.,Verdacht auf,,C0341102,Gastroesophageal reflux disease without esophagitis
+K29.1,Sonstige akute Gastritis,Verdacht auf,unverändert,C0348729,Other acute gastritis
+K29.6,Sonstige Gastritis,gesichert,unverändert,C0348730,Other gastritis
+K38.9,Krankheit der Appendix nicht näher bezeichnet,Zustand nach,unverändert,C0267613,Disorder of appendix
+K50.0,Crohn-Krankheit des Dünndarmes,Zustand nach,unverändert,C0156146,Crohn's disease of small intestine
+K50.0,Ileitis:  terminalis,gesichert,,C0156146,Crohn's disease of small intestine
+K50.9,Crohn-Krankheit nicht näher bezeichnet,gesichert,,C0010346,Crohn Disease
+K50.9,Crohn-Krankheit nicht näher bezeichnet,gesichert,unverändert,C0010346,Crohn Disease
+K56.4,Sonstige Obturation des Darmes,gesichert,unverändert,C0029640,Other impaction of intestine
+K58.3,Reizdarmsyndrom mit wechselnden (gemischten) Stuhlgewohnheiten [RDS-M],gesichert,U09.9,C4268640,Mixed irritable bowel syndrome
+K58.3,Reizdarmsyndrom mit wechselnden (gemischten) Stuhlgewohnheiten [RDS-M],Verdacht auf,U09.9,C4268640,Mixed irritable bowel syndrome
+K58.8,Reizdarmsyndrom o.n.A.,gesichert,unverändert,C4268641,Other irritable bowel syndrome
+K58.8,Reizdarmsyndrom o.n.A.,Verdacht auf,unverändert,C4268641,Other irritable bowel syndrome
+K58.8,Sonstiges und nicht näher bezeichnetes Reizdarmsyndrom,gesichert,unverändert,C4268641,Other irritable bowel syndrome
+K58.8,Sonstiges und nicht näher bezeichnetes Reizdarmsyndrom,Verdacht auf,U09.9,C4268641,Other irritable bowel syndrome
+K58,Reizdarmsyndrom,gesichert,unverändert,C0022104,Irritable Bowel Syndrome
+K58,Reizdarmsyndrom,Verdacht auf,U09.9,C0022104,Irritable Bowel Syndrome
+K59.00,Slow-Transit-Obstipation,gesichert,unverändert,C0009806,Constipation
+K59.09,Sonstige und nicht näher bezeichnete Obstipation,gesichert,U09.9,C0949135,Other constipation
+K59.09,Sonstige und nicht näher bezeichnete Obstipation,gesichert,unverändert,C0949135,Other constipation
+K59.0,Obstipation,gesichert,,C0009806,Constipation
+K59.0,Obstipation,gesichert,unverändert,C0009806,Constipation
+K76.0,Fettleber [fettige Degeneration] anderenorts nicht klassifiziert,gesichert,unverändert,C0494797,"Fatty (change of) liver, not elsewhere classified"
+K76.8,Sonstige näher bezeichnete Krankheiten der Leber,gesichert,unverändert,C0348751,Other specified diseases of liver
+K80.1,Gallenblasenstein mit sonstiger Cholezystitis,Zustand nach,unverändert,C0156202,Calculus of gallbladder with other cholecystitis
+K80.2,Cholelithiasis  nicht näher bezeichnet oder ohne Cholezystitis,gesichert,unverändert,C0006741,Gallbladder calculus without mention of cholecystitis
+K86.83,Exokrine Pankreasinsuffizienz,Verdacht auf,unverändert,C0267963,Exocrine pancreatic insufficiency
+K86.88,Sonstige näher bezeichnete Krankheiten des Pankreas,gesichert,unverändert,C0029771,Other specified diseases of pancreas
+K90.0,Zöliakie,gesichert,,C0007570,Celiac Disease
+K90.0,Zöliakie,gesichert,unverändert,C0007570,Celiac Disease
+K90.0,Zöliakie,Verdacht auf,,C0007570,Celiac Disease
+K90.0,Zöliakie,Verdacht auf,unverändert,C0007570,Celiac Disease
+K90.9,Intestinale Malabsorption nicht näher bezeichnet,Verdacht auf,unverändert,C0024523,Malabsorption Syndrome
+L20.8,Neurodermitis:  atopica,gesichert,unverändert,C0494831,Other atopic dermatitis
+L20.8,Neurodermitis:  diffusa,Zustand nach,unverändert,C0494831,Other atopic dermatitis
+L20.8,Sonstiges atopisches [endogenes] Ekzem,gesichert,unverändert,C0494831,Other atopic dermatitis
+L20.9,Atopisches [endogenes] Ekzem nicht näher bezeichnet,gesichert,unverändert,C0011615,"Dermatitis, Atopic"
+L20,Atopisches [endogenes] Ekzem,gesichert,unverändert,C0011615,"Dermatitis, Atopic"
+L30.9,Ekzem o.n.A.,gesichert,unverändert,C0011603,Dermatitis
+L40.0,Psoriasis vulgaris,gesichert,,C0263361,Psoriasis vulgaris
+L40.0,Psoriasis vulgaris,gesichert,unverändert,C0263361,Psoriasis vulgaris
+L40.0,Psoriasis vulgaris,zum Ausschluss,unverändert,C0263361,Psoriasis vulgaris
+L40.9,Psoriasis nicht näher bezeichnet,gesichert,unverändert,C0033860,Psoriasis
+L50.9,Urtikaria nicht näher bezeichnet,,,C0042109,Urticaria
+L50.9,Urtikaria nicht näher bezeichnet,gesichert,unverändert,C0042109,Urticaria
+L50,Urtikaria,gesichert,,C0042109,Urticaria
+L50,Urtikaria,gesichert,U09.9,C0042109,Urticaria
+L65.8,Sonstiger näher bezeichneter Haarausfall ohne Narbenbildung,Zustand nach,,C0477506,Other specified nonscarring hair loss
+L65,Sonstiger Haarausfall ohne Narbenbildung,gesichert,U09.9,C0494856,Other nonscarring hair loss
+L70.0,Acne vulgaris,gesichert,unverändert,C0001144,Acne Vulgaris
+L94.0,Lokalisierte Sklerodermie,gesichert,unverändert,C0036420,Localized scleroderma
+L94.0,Sclerodermia circumscripta [Morphaea],gesichert,unverändert,C0036420,Localized scleroderma
+M08.3,Juvenile chronische Arthritis (seronegativ) polyartikuläre Form,gesichert,unverändert,C3890205,"Polyarticular Juvenile Idiopathic Arthritis, Rheumatoid Factor Negative"
+M08.4,Juvenile chronische Arthritis oligoartikuläre Form,gesichert,aggraviert durch SARS-CoV-2,C0157917,Pauciarticular juvenile rheumatoid arthritis
+M08.8,Sonstige juvenile Arthritis,gesichert,,C0477545,Other juvenile arthritis
+M21,Sonstige erworbene Deformitäten der Extremitäten,gesichert,unverändert,C0158463,Other acquired deformities of limbs
+M22.4,Chondromalacia patellae,gesichert,,C0008475,Chondromalacia Patellae
+M25.5,Gelenkschmerz,gesichert,aggraviert durch SARS-CoV-2,C0003862,Arthralgia
+M25.5,Gelenkschmerz,gesichert,,C0003862,Arthralgia
+M25.5,Gelenkschmerz,gesichert,U09.9,C0003862,Arthralgia
+M25.5,Gelenkschmerz,gesichert,U09.9+U12.9,C0003862,Arthralgia
+M25.5,Gelenkschmerz,gesichert,U12.9,C0003862,Arthralgia
+M25.5,Gelenkschmerz,gesichert,unverändert,C0003862,Arthralgia
+M25.5,Gelenkschmerz,,U09.9,C0003862,Arthralgia
+M25.9,Arthropathie o.n.A.,gesichert,aggraviert durch SARS-CoV-2,C0022408,Arthropathy
+M35.7,Hypermobilitäts-Syndrom,gesichert,,C0152093,Hypermobility syndrome
+M35.7,Hypermobilitäts-Syndrom,gesichert,unverändert,C0152093,Hypermobility syndrome
+M40.0,Kyphose als Haltungsstörung,gesichert,unverändert,C0392048,Postural kyphosis
+M40.2,Sonstige und nicht näher bezeichnete Kyphose,gesichert,unverändert,C0477601,Other and unspecified kyphosis
+M41.0,Idiopathische Skoliose beim Kind,gesichert,unverändert,C0494956,Infantile idiopathic scoliosis
+M41.1,Idiopathische Skoliose beim Jugendlichen,gesichert,unverändert,C3495538,Juvenile idiopathic scoliosis
+M41.9,Skoliose nicht näher bezeichnet,gesichert,,C0036439,"Scoliosis, unspecified"
+M41.9,Skoliose nicht näher bezeichnet,gesichert,unverändert,C0036439,"Scoliosis, unspecified"
+M41,Skoliose,gesichert,unverändert,C0036439,"Scoliosis, unspecified"
+M45.0,Axiale Spondyloarthritis,gesichert,unverändert,C0838482,"Ankylosing spondylitis, multiple sites in spine"
+M45,Nichtröntgenologische axiale Spondylarthritis,gesichert,unverändert,C0038013,Ankylosing spondylitis
+M54.2,Zervikalneuralgie,gesichert,U09.9,C0007859,Neck Pain
+M54.8,Sonstige Rückenschmerzen,gesichert,,C0477632,Other dorsalgia
+M54.8,Sonstige Rückenschmerzen,gesichert,unverändert,C0477632,Other dorsalgia
+M54.9,Rückenschmerzen nicht näher bezeichnet,gesichert,U09.9,C0004604,Back Pain
+M54,Rückenschmerzen,gesichert,U12.9,C0004604,Back Pain
+M62.8,Sonstige näher bezeichnete Muskelkrankheiten,gesichert,,C0029741,Other specified disorders of muscle
+M62.8,Sonstige näher bezeichnete Muskelkrankheiten,gesichert,U09.9,C0029741,Other specified disorders of muscle
+M76.5,Tendinitis der Patellarsehne,gesichert,unverändert,C0158317,Patellar tendonitis
+M77.9,Enthesopathie nicht näher bezeichnet,gesichert,unverändert,C0242490,Enthesopathy
+M79.1,Myalgie,gesichert,aggraviert durch SARS-CoV-2,C0231528,Myalgia
+M79.1,Myalgie,gesichert,,C0231528,Myalgia
+M79.1,Myalgie,gesichert,U09.9,C0231528,Myalgia
+M79.1,Myalgie,gesichert,U09.9+U12.9,C0231528,Myalgia
+M79.1,Myalgie,gesichert,U12.9,C0231528,Myalgia
+M79.1,Myalgie,gesichert,unverändert,C0231528,Myalgia
+M79.1,Myalgie,,U09.9,C0231528,Myalgia
+M79.1,Myalgie,Zustand nach,U09.9,C0231528,Myalgia
+M79.2,Neuralgie und Neuritis nicht näher bezeichnet,gesichert,,C0494994,"Neuralgia and neuritis, unspecified"
+M79.6,Schmerzen in den Extremitäten,gesichert,aggraviert durch SARS-CoV-2,C0030196,Pain in limb
+M79.6,Schmerzen in den Extremitäten,gesichert,,C0030196,Pain in limb
+M79.6,Schmerzen in den Extremitäten,gesichert,U09.9,C0030196,Pain in limb
+M79.6,Schmerzen in den Extremitäten,gesichert,U09.9+U12.9,C0030196,Pain in limb
+M79.6,Schmerzen in den Extremitäten,gesichert,unverändert,C0030196,Pain in limb
+M79.7,Fibromyalgie,gesichert,aggraviert durch SARS-CoV-2,C0016053,Fibromyalgia
+M79.7,Fibromyalgie,gesichert,,C0016053,Fibromyalgia
+M79.9,Krankheit des Weichteilgewebes nicht näher bezeichnet,gesichert,unverändert,C0263978,Disorder of soft tissue
+M79,Sonstige Krankheiten des Weichteilgewebes anderenorts nicht klassifiziert,gesichert,,C0494993,"Other soft tissue disorders, not elsewhere classified"
+M79,Sonstige Krankheiten des Weichteilgewebes anderenorts nicht klassifiziert,gesichert,U12.9,C0494993,"Other soft tissue disorders, not elsewhere classified"
+M93.2,Osteochondrosis dissecans,gesichert,,C0029421,Osteochondritis Dissecans
+M93.2,Osteochondrosis dissecans,gesichert,unverändert,C0029421,Osteochondritis Dissecans
+M95.5,Erworbene Deformität des Beckens,gesichert,,C0158515,Acquired deformity of pelvis
+N10,Akute tubulointerstitielle Nephritis,Zustand nach,,C1843274,Acute Tubulointerstitial Nephritis
+N13.3,Sonstige und nicht näher bezeichnete Hydronephrose,gesichert,unverändert,C0477730,Other and unspecified hydronephrosis
+N13.9,Obstruktive Uropathie und Refluxuropathie nicht näher bezeichnet,gesichert,unverändert,C0477732,"Obstructive and reflux uropathy, unspecified"
+N20.0,Nierenstein,Zustand nach,unverändert,C0022650,Kidney Calculi
+N28.1,Zyste der Niere (erworben) (multipel) (solitär),gesichert,unverändert,C0268799,Acquired renal cystic disease
+N30.8,Sonstige Zystitis,gesichert,unverändert,C0477751,Other cystitis
+N39.0,Harnwegsinfektion Lokalisation nicht näher bezeichnet,gesichert,,C0042029,Urinary tract infection
+N80.9,Endometriose nicht näher bezeichnet,gesichert,,C0014175,Endometriosis
+N80.9,Endometriose nicht näher bezeichnet,gesichert,unverändert,C0014175,Endometriosis
+N83.2,Sonstige und nicht näher bezeichnete Ovarialzysten,gesichert,unverändert,C0029513,Other and unspecified ovarian cysts
+N83.2,Sonstige und nicht näher bezeichnete Ovarialzysten,Zustand nach,unverändert,C0029513,Other and unspecified ovarian cysts
+N91.1,Sekundäre Amenorrhoe,gesichert,unverändert,C0232940,Secondary physiologic amenorrhea
+N91.5,Oligomenorrhoe nicht näher bezeichnet,gesichert,U09.9,C0028949,Oligomenorrhea
+N92.0,Hypermenorrhoe o.n.A.,Verdacht auf,unverändert,C0495111,Excessive and frequent menstruation with regular cycle
+N94.4,Primäre Dysmenorrhoe,gesichert,aggraviert durch SARS-CoV-2,C0149875,Primary dysmenorrhea
+N94.6,Dysmenorrhoe nicht näher bezeichnet,gesichert,,C0013390,Dysmenorrhea
+N94.6,Dysmenorrhoe nicht näher bezeichnet,gesichert,U09.9,C0013390,Dysmenorrhea
+Q07.0,Arnold-Chiari-Syndrom,gesichert,U09.9,C0003803,Arnold Chiari Malformation
+Q15.0,Angeborenes Glaukom,gesichert,unverändert,C0020302,Hydrophthalmos
+Q21.1,Offen oder persistierend:  Foramen ovale,gesichert,unverändert,C0018817,Atrial Septal Defects
+Q23.1,Angeborene Aortenklappeninsuffizienz,gesichert,unverändert,C0158617,Congenital insufficiency of aortic valve
+Q24.9,Angeborene Fehlbildung des Herzens nicht näher bezeichnet,gesichert,unverändert,C0018798,Congenital Heart Defects
+Q28.3,Sonstige Fehlbildungen der zerebralen Gefäße,gesichert,unverändert,C0478007,Other malformations of cerebral vessels
+Q40.0,Angeborene hypertrophische Pylorusstenose,Zustand nach,unverändert,C0700639,"Pyloric Stenosis, Hypertrophic"
+Q61.4,Multizystisch:  Nierendysplasie,gesichert,unverändert,C3536714,Renal dysplasia
+Q61.4,Nierendysplasie,gesichert,unverändert,C3536714,Renal dysplasia
+Q62.1,Atresie und (angeborene) Stenose des Ureters,Zustand nach,unverändert,C0495587,Atresia and stenosis of ureter
+Q65.9,Angeborene Deformität der Hüfte nicht näher bezeichnet,gesichert,,C0265615,Congenital deformity of hip joint
+Q65.9,Angeborene Deformität der Hüfte nicht näher bezeichnet,gesichert,unverändert,C0265615,Congenital deformity of hip joint
+Q65.9,Angeborene Deformität der Hüfte nicht näher bezeichnet,Zustand nach,unverändert,C0265615,Congenital deformity of hip joint
+Q66.0,Klumpfuß o.n.A.,gesichert,unverändert,C0009081,Congenital clubfoot
+Q66.6,Sonstige angeborene Valgusdeformitäten der Füße,gesichert,unverändert,C0158728,Other congenital valgus deformities of feet
+Q66.9,Angeborene Deformität der Füße nicht näher bezeichnet,gesichert,unverändert,C0016508,Congenital Foot Deformity
+Q67.6,Angeborene Trichterbrust,gesichert,unverändert,C0016842,Congenital pectus excavatum
+Q71.8,Angeborene Verkürzung der oberen Extremität(en),gesichert,unverändert,C0478067,Other reduction defects of upper limb(s)
+Q79.6,Ehlers-Danlos-Syndrom,Verdacht auf,,C0013720,Ehlers-Danlos Syndrome
+Q79.6,Ehlers-Danlos-Syndrom,Verdacht auf,U09.9,C0013720,Ehlers-Danlos Syndrome
+Q79.6,Ehlers-Danlos-Syndrom,Verdacht auf,unverändert,C0013720,Ehlers-Danlos Syndrome
+Q82.4,Ektodermale Dysplasie (anhidrotisch),gesichert,unverändert,C1706004,Anhydrotic Ectodermal Dysplasias
+Q82.8,Sonstige näher bezeichnete angeborene Fehlbildungen der Haut,gesichert,unverändert,C2363246,Other specified congenital malformations of skin
+Q87.8,Alport-Syndrom,gesichert,unverändert,C0869083,"Other specified congenital malformation syndromes, not elsewhere classified in ICD10CM"
+R00.0,Tachykardie nicht näher bezeichnet,gesichert,aggraviert durch SARS-CoV-2,C0039231,Tachycardia
+R00.0,Tachykardie nicht näher bezeichnet,gesichert,U09.9,C0039231,Tachycardia
+R00.0,Tachykardie nicht näher bezeichnet,gesichert,U12.9,C0039231,Tachycardia
+R00.0,Tachykardie nicht näher bezeichnet,Verdacht auf,aggraviert durch SARS-CoV-2,C0039231,Tachycardia
+R00.0,Tachykardie nicht näher bezeichnet,Verdacht auf,,C0039231,Tachycardia
+R00.0,Tachykardie nicht näher bezeichnet,Verdacht auf,U09.9,C0039231,Tachycardia
+R00.1,Bradykardie nicht näher bezeichnet,gesichert,,C0428977,Bradycardia
+R00.1,Bradykardie nicht näher bezeichnet,gesichert,U09.9,C0428977,Bradycardia
+R00.1,Bradykardie:  Sinus-,gesichert,unverändert,C0428977,Bradycardia
+R00.2,Palpitationen,gesichert,,C0030252,Palpitations
+R00.2,Palpitationen,gesichert,U09.9,C0030252,Palpitations
+R00.2,Palpitationen,gesichert,unverändert,C0030252,Palpitations
+R04.0,Epistaxis,gesichert,,C0014591,Epistaxis
+R05,Husten,gesichert,U09.9,C0010200,Coughing
+R06.0,Dyspnoe,gesichert,aggraviert durch SARS-CoV-2,C0013404,Dyspnea
+R06.0,Dyspnoe,gesichert,,C0013404,Dyspnea
+R06.0,Dyspnoe,gesichert,U09.9,C0013404,Dyspnea
+R06.0,Dyspnoe,gesichert,U09.9+U12.9,C0013404,Dyspnea
+R06.0,Dyspnoe,gesichert,U12.9,C0013404,Dyspnea
+R06.0,Kurzatmigkeit,gesichert,,C0013404,Dyspnea
+R06.0,Kurzatmigkeit,gesichert,U09.9,C0013404,Dyspnea
+R06.88,Sonstige und nicht näher bezeichnete Störungen der Atmung,gesichert,,C0478114,Other and unspecified abnormalities of breathing
+R06.8,Sonstige und nicht näher bezeichnete Störungen der Atmung,gesichert,U09.9,C0478114,Other and unspecified abnormalities of breathing
+R06,Störungen der Atmung,gesichert,unverändert,C1260922,Abnormal breathing
+R07.0,Halsschmerzen,gesichert,aggraviert durch SARS-CoV-2,C6022352,Pain in throat
+R07.0,Halsschmerzen,gesichert,,C6022352,Pain in throat
+R07.0,Halsschmerzen,gesichert,U09.9,C6022352,Pain in throat
+R07.0,Halsschmerzen,gesichert,unverändert,C6022352,Pain in throat
+R07.3,Sonstige Brustschmerzen,gesichert,U09.9,C0029537,Other chest pain
+R07.4,Brustschmerzen nicht näher bezeichnet,gesichert,U09.9,C0008031,Chest Pain
+R10.1,Schmerzen im Bereich des Oberbauches,gesichert,,C0232492,Upper abdominal pain
+R10.1,Schmerzen im Epigastrium,gesichert,aggraviert durch SARS-CoV-2,C0232492,Upper abdominal pain
+R10.4,Sonstige und nicht näher bezeichnete Bauchschmerzen,,,C0478119,Other and unspecified abdominal pain
+R10.4,Sonstige und nicht näher bezeichnete Bauchschmerzen,gesichert,aggraviert durch SARS-CoV-2,C0478119,Other and unspecified abdominal pain
+R10.4,Sonstige und nicht näher bezeichnete Bauchschmerzen,gesichert,,C0478119,Other and unspecified abdominal pain
+R10.4,Sonstige und nicht näher bezeichnete Bauchschmerzen,gesichert,exazerbiert durch SARS-CoV-2,C0478119,Other and unspecified abdominal pain
+R10.4,Sonstige und nicht näher bezeichnete Bauchschmerzen,gesichert,U09.9,C0478119,Other and unspecified abdominal pain
+R10.4,Sonstige und nicht näher bezeichnete Bauchschmerzen,gesichert,U09.9+U12.9,C0478119,Other and unspecified abdominal pain
+R10.4,Sonstige und nicht näher bezeichnete Bauchschmerzen,gesichert,unverändert,C0478119,Other and unspecified abdominal pain
+R10.4,Sonstige und nicht näher bezeichnete Bauchschmerzen,Zustand nach,U12.9,C0478119,Other and unspecified abdominal pain
+R11,Übelkeit und Erbrechen,gesichert,aggraviert durch SARS-CoV-2,C0027498,Nausea and vomiting
+R11,Übelkeit und Erbrechen,gesichert,,C0027498,Nausea and vomiting
+R11,Übelkeit und Erbrechen,gesichert,exazerbiert durch SARS-CoV-2,C0027498,Nausea and vomiting
+R11,Übelkeit und Erbrechen,gesichert,U09.9,C0027498,Nausea and vomiting
+R11,Übelkeit und Erbrechen,gesichert,U09.9+U12.9,C0027498,Nausea and vomiting
+R11,Übelkeit und Erbrechen,gesichert,U12.9,C0027498,Nausea and vomiting
+R13.9,Schluckbeschwerden o.n.A.,gesichert,U09.9,C0011168,Deglutition Disorders
+R13.9,Sonstige und nicht näher bezeichnete Dysphagie,gesichert,,C0011168,Deglutition Disorders
+R16.1,Splenomegalie anderenorts nicht klassifiziert,Zustand nach,,C0495673,"Splenomegaly, not elsewhere classified"
+R17.9,Hyperbilirubinämie ohne Angabe von Gelbsucht anderenorts nicht klassifiziert,gesichert,unverändert,C0020433,Hyperbilirubinemia
+R19,Sonstige Symptome die das Verdauungssystem und das Abdomen betreffen,gesichert,U09.9,C0495675,Other symptoms and signs involving the digestive system and abdomen
+R20.2,Parästhesie der Haut,gesichert,,C0235046,Paraesthesia skin
+R20.2,Parästhesie der Haut,gesichert,U09.9,C0235046,Paraesthesia skin
+R20.2,Parästhesie der Haut,Zustand nach,U09.9,C0235046,Paraesthesia skin
+R20.3,Hyperästhesie der Haut,gesichert,,C0020453,Hyperesthesia
+R20.3,Hyperästhesie der Haut,gesichert,U09.9+U12.9,C0020453,Hyperesthesia
+R20,Sensibilitätsstörungen der Haut,,,C0012766,Skin sensation disturbance
+R21,Hautausschlag und sonstige unspezifische Hauteruptionen,gesichert,,C5779628,Skin rash
+R21,Hautausschlag und sonstige unspezifische Hauteruptionen,gesichert,U09.9,C5779628,Skin rash
+R23.1,Blässe,gesichert,,C0241137,Pallor of skin
+R23.1,Blässe,gesichert,U09.9,C0241137,Pallor of skin
+R23.8,Sonstige und nicht näher bezeichnete Hautveränderungen,gesichert,U09.9,C0478124,Other and unspecified skin changes
+R25.1,Tremor nicht näher bezeichnet,gesichert,U09.9,C0040822,Tremor
+R26.8,Sonstige und nicht näher bezeichnete Störungen des Ganges und der Mobilität,gesichert,U09.9,C0478128,Other and unspecified abnormalities of gait and mobility
+R26,Störungen des Ganges und der Mobilität,gesichert,,C0495683,Unspecified abnormalities of gait and mobility
+R27.8,Sonstige und nicht näher bezeichnete Koordinationsstörungen,gesichert,unverändert,C0478129,Other and unspecified lack of coordination
+R29.8,Sonstige und nicht näher bezeichnete Symptome die das Nervensystem und das Muskel-Skelett-System betreffen,,,C0478130,Other and unspecified symptoms and signs involving the nervous and musculoskeletal systems
+R30.0,Dysurie,gesichert,unverändert,C0013428,Dysuria
+R31,Nicht näher bezeichnete Hämaturie,gesichert,unverändert,C0018965,Hematuria (finding)
+R35.0,Polyurie,gesichert,,C0042023,Increased frequency of micturition
+R35.1,Pollakisurie,gesichert,U09.9,C0028734,Nocturia
+R41.3,Amnesie o.n.A.,gesichert,U12.9,C0478135,Other amnesia
+R41.8,Sonstige und nicht näher bezeichnete Symptome die das Erkennungsvermögen und das Bewusstsein betreffen,gesichert,U09.9,C0478136,Other and unspecified symptoms and signs involving cognitive functions and awareness
+R41.8,Sonstige und nicht näher bezeichnete Symptome die das Erkennungsvermögen und das Bewusstsein betreffen,gesichert,unverändert,C0478136,Other and unspecified symptoms and signs involving cognitive functions and awareness
+R42,Schwindel und Taumel,gesichert,aggraviert durch SARS-CoV-2,C0476206,Dizziness and giddiness (finding)
+R42,Schwindel und Taumel,gesichert,,C0476206,Dizziness and giddiness (finding)
+R42,Schwindel und Taumel,gesichert,U09.9,C0476206,Dizziness and giddiness (finding)
+R42,Schwindel und Taumel,gesichert,unverändert,C0476206,Dizziness and giddiness (finding)
+R42,Vertigo o.n.A.,gesichert,U09.9,C0476206,Dizziness and giddiness (finding)
+R42,Vertigo o.n.A.,Zustand nach,unverändert,C0476206,Dizziness and giddiness (finding)
+R43.0,Anosmie,gesichert,U09.9,C0003126,Anosmia
+R43.0,Anosmie,Zustand nach,U12.9,C0003126,Anosmia
+R43.2,Parageusie,gesichert,U09.9,C0013378,Dysgeusia
+R43.2,Parageusie,Zustand nach,U12.9,C0013378,Dysgeusia
+R43.8,Kombinierte Störung des Geruchs- und Geschmackssinnes,gesichert,U09.9,C0478137,Other and unspecified disturbances of smell and taste
+R43.8,Sonstige und nicht näher bezeichnete Störungen des Geruchs- und Geschmackssinnes,gesichert,U09.9,C0478137,Other and unspecified disturbances of smell and taste
+R43.8,Sonstige und nicht näher bezeichnete Störungen des Geruchs- und Geschmackssinnes,Zustand nach,U09.9,C0478137,Other and unspecified disturbances of smell and taste
+R43,Störungen des Geruchs- und Geschmackssinnes,gesichert,U09.9,C0495689,smell and taste disorder
+R47.8,Sonstige und nicht näher bezeichnete Sprech- und Sprachstörungen,gesichert,U09.9,C0478144,Other and unspecified speech disturbances
+R50.80,Fieber unbekannter Ursache,gesichert,U09.9,C0015970,Fever of Unknown Origin
+R50.9,Fieber nicht näher bezeichnet,gesichert,aggraviert durch SARS-CoV-2,C0015967,Fever
+R50.9,Pyrexie o.n.A.,gesichert,U09.9,C0015967,Fever
+R51,Gesichtsschmerz o.n.A.,gesichert,aggraviert durch SARS-CoV-2,C0018681,Headache
+R51,Kopfschmerz,,,C0018681,Headache
+R51,Kopfschmerz,gesichert,aggraviert durch SARS-CoV-2,C0018681,Headache
+R51,Kopfschmerz,gesichert,,C0018681,Headache
+R51,Kopfschmerz,gesichert,exazerbiert durch SARS-CoV-2,C0018681,Headache
+R51,Kopfschmerz,gesichert,U09.9,C0018681,Headache
+R51,Kopfschmerz,gesichert,U09.9+U12.9,C0018681,Headache
+R51,Kopfschmerz,gesichert,unverändert,C0018681,Headache
+R51,Kopfschmerz,Zustand nach,U09.9,C0018681,Headache
+R52.1,Chronischer unbeeinflussbarer Schmerz,gesichert,aggraviert durch SARS-CoV-2,C0476481,Chronic intractable pain
+R52.1,Chronischer unbeeinflussbarer Schmerz,gesichert,U09.9,C0476481,Chronic intractable pain
+R52.2,Sonstiger chronischer Schmerz,gesichert,,C0478148,Other chronic pain
+R52.2,Sonstiger chronischer Schmerz,gesichert,unverändert,C0478148,Other chronic pain
+R52.9,Schmerz nicht näher bezeichnet,Zustand nach,U09.9,C0030193,Pain
+R53,Fatigue,,,C0024528,Malaise and fatigue
+R53,Fatigue,gesichert,,C0024528,Malaise and fatigue
+R53,Fatigue,,U09.9,C0024528,Malaise and fatigue
+R53,Müdigkeit,gesichert,aggraviert durch SARS-CoV-2,C0024528,Malaise and fatigue
+R53,Müdigkeit,gesichert,,C0024528,Malaise and fatigue
+R53,Müdigkeit,gesichert,U09.9,C0024528,Malaise and fatigue
+R53,Müdigkeit,gesichert,U12.9,C0024528,Malaise and fatigue
+R53,Müdigkeit,Verdacht auf,,C0024528,Malaise and fatigue
+R53,Schwäche:  chronisch,,,C0024528,Malaise and fatigue
+R53,Schwäche:  chronisch,gesichert,aggraviert durch SARS-CoV-2,C0024528,Malaise and fatigue
+R53,Schwäche:  chronisch,gesichert,,C0024528,Malaise and fatigue
+R53,Schwäche:  chronisch,gesichert,U09.9,C0024528,Malaise and fatigue
+R53,Schwäche:  chronisch,gesichert,U12.9,C0024528,Malaise and fatigue
+R53,Schwäche:  chronisch,gesichert,unverändert,C0024528,Malaise and fatigue
+R53,Schwäche:  chronisch,Zustand nach,,C0024528,Malaise and fatigue
+R53,Unwohlsein und Ermüdung,,,C0024528,Malaise and fatigue
+R53,Unwohlsein und Ermüdung,gesichert,aggraviert durch SARS-CoV-2,C0024528,Malaise and fatigue
+R53,Unwohlsein und Ermüdung,gesichert,,C0024528,Malaise and fatigue
+R53,Unwohlsein und Ermüdung,gesichert,U09.9,C0024528,Malaise and fatigue
+R53,Unwohlsein und Ermüdung,gesichert,U09.9+U12.9,C0024528,Malaise and fatigue
+R53,Unwohlsein und Ermüdung,gesichert,U12.9,C0024528,Malaise and fatigue
+R53,Unwohlsein und Ermüdung,gesichert,unverändert,C0024528,Malaise and fatigue
+R53,Unwohlsein und Ermüdung,Verdacht auf,,C0024528,Malaise and fatigue
+R53,Unwohlsein und Ermüdung,Zustand nach,U09.9,C0024528,Malaise and fatigue
+R55,Synkope und Kollaps,gesichert,,C0039070,Syncope
+R55,Synkope und Kollaps,gesichert,exazerbiert durch SARS-CoV-2,C0039070,Syncope
+R55,Synkope und Kollaps,gesichert,U09.9,C0039070,Syncope
+R55,Synkope und Kollaps,Verdacht auf,aggraviert durch SARS-CoV-2,C0039070,Syncope
+R55,Synkope und Kollaps,Verdacht auf,,C0039070,Syncope
+R55,Synkope und Kollaps,Verdacht auf,U09.9,C0039070,Syncope
+R55,Synkope und Kollaps,Verdacht auf,U12.9,C0039070,Syncope
+R55,Synkope und Kollaps,Zustand nach,U09.9,C0039070,Syncope
+R59.1,Lymphadenopathie o.n.A.,gesichert,,C0476486,Generalized enlarged lymph nodes
+R59.1,Lymphadenopathie o.n.A.,gesichert,U09.9,C0476486,Generalized enlarged lymph nodes
+R59.9,Lymphknotenvergrößerung nicht näher bezeichnet,gesichert,U09.9,C4282165,Swollen Lymph Node
+R63.0,Anorexie,,unverändert,C0003123,Anorexia
+R63.0,Appetitverlust,gesichert,U09.9,C0003123,Anorexia
+R63.4,Abnorme Gewichtsabnahme,gesichert,aggraviert durch SARS-CoV-2,C0936227,Abnormal weight loss (finding)
+R63.4,Abnorme Gewichtsabnahme,gesichert,,C0936227,Abnormal weight loss (finding)
+R63.4,Abnorme Gewichtsabnahme,gesichert,U09.9,C0936227,Abnormal weight loss (finding)
+R63.4,Abnorme Gewichtsabnahme,gesichert,U09.9+U12.9,C0936227,Abnormal weight loss (finding)
+R63.4,Abnorme Gewichtsabnahme,gesichert,U12.9,C0936227,Abnormal weight loss (finding)
+R63.4,Abnorme Gewichtsabnahme,gesichert,unverändert,C0936227,Abnormal weight loss (finding)
+R63.4,Abnorme Gewichtsabnahme,Zustand nach,,C0936227,Abnormal weight loss (finding)
+R63.5,Abnorme Gewichtszunahme,gesichert,,C0332544,Abnormal weight gain
+R63.6,Ungenügende Aufnahme von Nahrung und Flüssigkeit,gesichert,U09.9,C0041667,Underweight
+R63,Symptome die die Nahrungs- und Flüssigkeitsaufnahme betreffen,gesichert,unverändert,C3646024,symptoms and signs concerning food and fluid intake
+R73.0,Prädiabetes,Verdacht auf,,C0159069,abnormal glucose tolerance test
+R74.8,Sonstige abnorme Serumenzymwerte,gesichert,,C0495709,Abnormal levels of other serum enzymes
+R74.9,Abnormer Wert nicht näher bezeichneter Serumenzyme,gesichert,U09.9,C0495710,Abnormal level of unspecified serum enzyme
+R76.8,Erhöhter Immunglobulinwert o.n.A.,gesichert,,C0495714,Other specified abnormal immunological findings in serum
+R76.8,Sonstige näher bezeichnete abnorme immunologische Serumbefunde,gesichert,aggraviert durch SARS-CoV-2,C0495714,Other specified abnormal immunological findings in serum
+R76.8,Sonstige näher bezeichnete abnorme immunologische Serumbefunde,gesichert,,C0495714,Other specified abnormal immunological findings in serum
+R76.8,Sonstige näher bezeichnete abnorme immunologische Serumbefunde,gesichert,U09.9,C0495714,Other specified abnormal immunological findings in serum
+R76.8,Sonstige näher bezeichnete abnorme immunologische Serumbefunde,gesichert,U12.9,C0495714,Other specified abnormal immunological findings in serum
+R76.8,Sonstige näher bezeichnete abnorme immunologische Serumbefunde,gesichert,unverändert,C0495714,Other specified abnormal immunological findings in serum
+R76.9,Abnormer immunologischer Serumbefund nicht näher bezeichnet,gesichert,aggraviert durch SARS-CoV-2,C0478161,"Abnormal immunological finding in serum, unspecified"
+R76.9,Abnormer immunologischer Serumbefund nicht näher bezeichnet,gesichert,,C0478161,"Abnormal immunological finding in serum, unspecified"
+R76.9,Abnormer immunologischer Serumbefund nicht näher bezeichnet,gesichert,U09.9,C0478161,"Abnormal immunological finding in serum, unspecified"
+R76,Sonstige abnorme immunologische Serumbefunde,gesichert,unverändert,C0495712,Other abnormal immunological findings in serum
+R83.4,Abnorme Liquorbefunde : Abnorme immunologische Befunde,gesichert,U09.9,C0476504,Abnormal immunological findings in CSF
+R94.2,Abnorme Ergebnisse von Lungenfunktionsprüfungen,gesichert,U09.9,C0476405,Lung function testing abnormal
+R94.2,Abnorme Ergebnisse von Lungenfunktionsprüfungen,gesichert,unverändert,C0476405,Lung function testing abnormal
+R94.2,Abnorme Ergebnisse von Lungenfunktionsprüfungen,Verdacht auf,unverändert,C0476405,Lung function testing abnormal
+S00.0,Oberflächliche Verletzung der behaarten Kopfhaut,Zustand nach,unverändert,C0347539,Superficial injury of scalp
+S03.0,Kieferluxation,Zustand nach,,C0159914,Temporomandibular joint dislocation
+S06.0,Gehirnerschütterung,Zustand nach,,C0006107,Brain Concussion
+S06.0,Schädel-Hirn-Trauma 1. Grades,Zustand nach,unverändert,C0006107,Brain Concussion
+S22.00,Höhe nicht näher bezeichnet,Zustand nach,unverändert,C2835152,Fracture of unspecified thoracic vertebra
+S22.04,T7 und T8,Zustand nach,unverändert,C2835296,Fracture of fourth thoracic vertebra
+S62.60,Teil nicht näher bezeichnet,Zustand nach,unverändert,C2852091,Fracture of unspecified phalanx of finger
+S62.6,Fraktur eines sonstigen Fingers,gesichert,unverändert,C0452086,Fracture of other finger
+S82.9,Fraktur des Unterschenkels Teil nicht näher bezeichnet,Zustand nach,unverändert,C0478346,"Fracture of lower leg, part unspecified"
+T02.9,Multiple Frakturen nicht näher bezeichnet,Zustand nach,unverändert,C0016655,"Fractures, Multiple"
+T14.6,Abriss  Sehne(n) o.n.A.,Zustand nach,unverändert,C0478391,Injury of muscles and tendons of unspecified body region
+T74.2,Sexueller Missbrauch,gesichert,unverändert,C0282350,Sexual abuse
+T75.3,Kinetose,gesichert,unverändert,C0026603,Motion Sickness
+T78.1,Sonstige Nahrungsmittelunverträglichkeit anderenorts nicht klassifiziert,gesichert,aggraviert durch SARS-CoV-2,C0869098,"Other adverse food reactions, not elsewhere classified in ICD10CM (T78.1)"
+T78.1,Sonstige Nahrungsmittelunverträglichkeit anderenorts nicht klassifiziert,gesichert,,C0869098,"Other adverse food reactions, not elsewhere classified in ICD10CM (T78.1)"
+T78.1,Sonstige Nahrungsmittelunverträglichkeit anderenorts nicht klassifiziert,gesichert,unverändert,C0869098,"Other adverse food reactions, not elsewhere classified in ICD10CM (T78.1)"
+T78.4,Allergie nicht näher bezeichnet,gesichert,,C0020517,Hypersensitivity
+T78.4,Allergie nicht näher bezeichnet,gesichert,U09.9,C0020517,Hypersensitivity
+T78.4,Allergie nicht näher bezeichnet,gesichert,unverändert,C0020517,Hypersensitivity
+T78.4,Allergie nicht näher bezeichnet,Zustand nach,unverändert,C0020517,Hypersensitivity
+T78.4,Allergische Reaktion o.n.A.,gesichert,unverändert,C0020517,Hypersensitivity
+U07.1,COVID-19 Virus nachgewiesen,gesichert,unverändert,C5203670,COVID-19 Virus Disease
+U07.1,COVID-19 Virus nachgewiesen,Zustand nach,unverändert,C5203670,COVID-19 Virus Disease
+U07.2,COVID-19 o.n.A.,Zustand nach,unverändert,C5203670,COVID-19 Virus Disease
+U07.2,COVID-19 Virus nicht nachgewiesen,,,C5203670,COVID-19 Virus Disease
+U08.9,COVID-19 in der Eigenanamnese nicht näher bezeichnet,,,C5539308,Personal history of COVID-19
+U08.9,COVID-19 in der Eigenanamnese nicht näher bezeichnet,gesichert,,C5539308,Personal history of COVID-19
+U08.9,COVID-19 in der Eigenanamnese nicht näher bezeichnet,gesichert,aggraviert durch SARS-CoV-2,C5539308,Personal history of COVID-19
+U08.9,COVID-19 in der Eigenanamnese nicht näher bezeichnet,gesichert,unverändert,C5539308,Personal history of COVID-19
+U08.9,COVID-19 in der Eigenanamnese nicht näher bezeichnet,Zustand nach,,C5539308,Personal history of COVID-19
+U08.9,COVID-19 in der Eigenanamnese nicht näher bezeichnet,Zustand nach,U09.9,C5539308,Personal history of COVID-19
+U08.9,COVID-19 in der Eigenanamnese nicht näher bezeichnet,Zustand nach,unverändert,C5539308,Personal history of COVID-19
+U08,COVID-19 in der Eigenanamnese,,,C5539308,Personal history of COVID-19
+U10.9,"\Kawasaki-like\""-Syndrom  zeitlich assoziiert mit COVID-19""",gesichert,U09.9,C5539184,Multisystem inflammatory syndrome
+U12,Unerwünschte Nebenwirkungen bei der Anwendung von COVID-19-Impfstoffen,gesichert,aggraviert durch SARS-CoV-2,C5439599,Adverse reaction to COVID-19 vaccine
+X60-X84,Vorsätzliche Selbstbeschädigung,gesichert,unverändert,C0480203,Self inflicted injury
+XII,Krankheiten der Haut und der Unterhaut,gesichert,unverändert,C0178298,Skin and subcutaneous tissue disorders
+Y59,Unerwünschte Nebenwirkungen bei therapeutischer Anwendung von Impfstoffen oder biologisch aktiven Substanzen,gesichert,,C0261950,Other and unspecified vaccines and biological substances causing adverse effects in therapeutic use
+Z03.2,Beobachtung bei Verdacht auf psychische Krankheiten oder Verhaltensstörungen,gesichert,,C0496570,Observation for suspected mental and behavioral disorders
+Z03.2,Beobachtung bei Verdacht auf psychische Krankheiten oder Verhaltensstörungen,gesichert,U09.9,C0496570,Observation for suspected mental and behavioral disorders
+Z03.2,Beobachtung bei Verdacht auf psychische Krankheiten oder Verhaltensstörungen,zum Ausschluss,U12.9,C0496570,Observation for suspected mental and behavioral disorders
+Z03,Personen mit vorhandenen untersuchungsbedürftigen Symptomen oder Anzeichen für einen abnormen Zustand die jedoch nach Untersuchung und Beobachtung nicht behandlungsbedürftig sind,gesichert,,C0260861,Medical observation and evaluation for suspected diseases and conditions
+Z41.2,Zirkumzision als Routinemaßnahme oder aus rituellen Gründen,Zustand nach,unverändert,C1971613,Encounter for routine and ritual male circumcision
+Z51.6,Desensibilisierung gegenüber Allergenen,gesichert,unverändert,C0595957,Encounter for desensitization to allergens
+Z51.6,Desensibilisierung gegenüber Allergenen,Zustand nach,unverändert,C0595957,Encounter for desensitization to allergens
+Z55,Kontaktanlässe mit Bezug auf die Ausbildung,gesichert,aggraviert durch SARS-CoV-2,C0476583,"Problem related to education and literacy, unspecified"
+Z55,Kontaktanlässe mit Bezug auf die Ausbildung,gesichert,,C0476583,"Problem related to education and literacy, unspecified"
+Z55,Kontaktanlässe mit Bezug auf die Ausbildung,gesichert,U09.9,C0476583,"Problem related to education and literacy, unspecified"
+Z55,Kontaktanlässe mit Bezug auf die Ausbildung,gesichert,U09.9+U12.9,C0476583,"Problem related to education and literacy, unspecified"
+Z55,Kontaktanlässe mit Bezug auf die Ausbildung,gesichert,U12.9,C0476583,"Problem related to education and literacy, unspecified"
+Z55,Kontaktanlässe mit Bezug auf die Ausbildung,gesichert,unverändert,C0476583,"Problem related to education and literacy, unspecified"
+Z55,Kontaktanlässe mit Bezug auf die Ausbildung,,U09.9,C0476583,"Problem related to education and literacy, unspecified"
+Z55-Z65,Personen mit potentiellen Gesundheitsrisiken aufgrund sozioökonomischer oder psychosozialer Umstände,gesichert,unverändert,C0478589,Encounter for persons with potential health hazards related to socioeconomic and psychosocial circumstances
+Z56,Kontaktanlässe mit Bezug auf das Berufsleben,gesichert,,C0476588,Encounter due to problems related to employment and unemployment
+Z56,Kontaktanlässe mit Bezug auf das Berufsleben,gesichert,U09.9,C0476588,Encounter due to problems related to employment and unemployment
+Z56,Kontaktanlässe mit Bezug auf das Berufsleben,gesichert,U09.9+U12.9,C0476588,Encounter due to problems related to employment and unemployment
+Z56,Kontaktanlässe mit Bezug auf das Berufsleben,gesichert,U12.9,C0476588,Encounter due to problems related to employment and unemployment
+Z56,Kontaktanlässe mit Bezug auf das Berufsleben,gesichert,unverändert,C0476588,Encounter due to problems related to employment and unemployment
+Z60,Atypische familiäre Situation,gesichert,unverändert,C0476612,problems related to social environment
+Z60,Kontaktanlässe mit Bezug auf die soziale Umgebung,gesichert,,C0476612,problems related to social environment
+Z60,Kontaktanlässe mit Bezug auf die soziale Umgebung,gesichert,U09.9,C0476612,problems related to social environment
+Z60,Kontaktanlässe mit Bezug auf die soziale Umgebung,gesichert,unverändert,C0476612,problems related to social environment
+Z61,Ereignisse die den Verlust des Selbstwertgefühls in der Kindheit zur Folge haben,gesichert,unverändert,C0476621,problems related to negative life events in childhood
+Z61,Kontaktanlässe mit Bezug auf Kindheitserlebnisse,gesichert,,C0476621,problems related to negative life events in childhood
+Z61,Kontaktanlässe mit Bezug auf Kindheitserlebnisse,gesichert,unverändert,C0476621,problems related to negative life events in childhood
+Z61,Probleme mit Bezug auf vermuteten sexuellen Missbrauch eines Kindes,Verdacht auf,,C0476621,problems related to negative life events in childhood
+Z61,Veränderung der Struktur der Familienbeziehungen in der Kindheit,gesichert,unverändert,C0476621,problems related to negative life events in childhood
+Z61,Verlust einer nahen Bezugsperson in der Kindheit,gesichert,unverändert,C0476621,problems related to negative life events in childhood
+Z62,Andere Kontaktanlässe mit Bezug auf die Erziehung,gesichert,,C0476629,Other problems related to upbringing
+Z62,Andere Kontaktanlässe mit Bezug auf die Erziehung,gesichert,unverändert,C0476629,Other problems related to upbringing
+Z62,Emotionale und andere Formen der Vernachlässigung eines Kindes,gesichert,unverändert,C0476629,Other problems related to upbringing
+Z63,Andere Kontaktanlässe mit Bezug auf den engeren Familienkreis,gesichert,,C0496688,"Other problems related to primary support group, including family circumstances"
+Z63,Andere Kontaktanlässe mit Bezug auf den engeren Familienkreis,gesichert,U09.9,C0496688,"Other problems related to primary support group, including family circumstances"
+Z63,Andere Kontaktanlässe mit Bezug auf den engeren Familienkreis,gesichert,unverändert,C0496688,"Other problems related to primary support group, including family circumstances"
+Z63,Andere Kontaktanlässe mit Bezug auf den engeren Familienkreis,Zustand nach,unverändert,C0496688,"Other problems related to primary support group, including family circumstances"
+Z63,Familienzerrüttung durch Trennung oder Scheidung,gesichert,,C0496688,"Other problems related to primary support group, including family circumstances"
+Z63,Verschwinden oder (vermuteter) Tod eines Familienangehörigen,gesichert,,C0496688,"Other problems related to primary support group, including family circumstances"
+Z65,Kindessorgerechts- oder Unterhaltsverfahren,gesichert,,C0496694,Problems related to other psychosocial circumstances
+Z70-Z76,Personen die das Gesundheitswesen aus sonstigen Gründen in Anspruch nehmen,gesichert,,C0178343,Persons encountering health services in other circumstances
+Z72.0,Konsum von Alkohol Tabak Arzneimitteln oder Drogen,gesichert,unverändert,C0040335,Encounter due to tobacco use
+Z72.8,Selbstschädigendes Verhalten,gesichert,unverändert,C0348774,Other problems related to lifestyle
+Z72.8,Sonstige Probleme mit Bezug auf die Lebensführung,gesichert,,C0348774,Other problems related to lifestyle
+Z72.8,Sonstige Probleme mit Bezug auf die Lebensführung,gesichert,unverändert,C0348774,Other problems related to lifestyle
+Z73,Akzentuierung von Persönlichkeitszügen,gesichert,unverändert,C0496699,Problem related to life management difficulty
+Z73,Einschränkung von Aktivitäten durch Behinderung,gesichert,,C0496699,Problem related to life management difficulty
+Z73,Einschränkung von Aktivitäten durch Behinderung,gesichert,U09.9,C0496699,Problem related to life management difficulty
+Z73,Einschränkung von Aktivitäten durch Behinderung,gesichert,unverändert,C0496699,Problem related to life management difficulty
+Z73,Probleme mit Bezug auf Schwierigkeiten bei der Lebensbewältigung,gesichert,aggraviert durch SARS-CoV-2,C0496699,Problem related to life management difficulty
+Z73,Probleme mit Bezug auf Schwierigkeiten bei der Lebensbewältigung,gesichert,,C0496699,Problem related to life management difficulty
+Z73,Probleme mit Bezug auf Schwierigkeiten bei der Lebensbewältigung,gesichert,U09.9,C0496699,Problem related to life management difficulty
+Z73,Probleme mit Bezug auf Schwierigkeiten bei der Lebensbewältigung,gesichert,U09.9+U12.9,C0496699,Problem related to life management difficulty
+Z73,Probleme mit Bezug auf Schwierigkeiten bei der Lebensbewältigung,gesichert,U12.9,C0496699,Problem related to life management difficulty
+Z73,Probleme mit Bezug auf Schwierigkeiten bei der Lebensbewältigung,gesichert,unverändert,C0496699,Problem related to life management difficulty
+Z73,Probleme mit Bezug auf Schwierigkeiten bei der Lebensbewältigung,,U09.9,C0496699,Problem related to life management difficulty
+Z80.0,Bösartige Neubildung der Verdauungsorgane in der Familienanamnese,gesichert,,C0260506,Family history of malignant neoplasm of gastrointestinal tract
+Z80.0,Bösartige Neubildung der Verdauungsorgane in der Familienanamnese,gesichert,unverändert,C0260506,Family history of malignant neoplasm of gastrointestinal tract
+Z80.3,Bösartige Neubildung der Brustdrüse [Mamma] in der Familienanamnese,gesichert,unverändert,C1261325,Family history of malignant neoplasm of breast
+Z80-Z99,Personen mit potentiellen Gesundheitsrisiken aufgrund der Familien- oder Eigenanamnese und bestimmte Zustände die den Gesundheitszustand beeinflussen,gesichert,,C0478618,Encounter for persons with potential health hazards related to family and personal history and certain conditions influencing health status
+Z81,Psychische Krankheiten oder Verhaltensstörungen in der Familienanamnese,gesichert,,C0476559,Family history of mental and behavioral disorders
+Z81,Psychische Krankheiten oder Verhaltensstörungen in der Familienanamnese,gesichert,U09.9,C0476559,Family history of mental and behavioral disorders
+Z81,Psychische Krankheiten oder Verhaltensstörungen in der Familienanamnese,gesichert,unverändert,C0476559,Family history of mental and behavioral disorders
+Z81,Psychische Krankheiten oder Verhaltensstörungen in der Familienanamnese,,unverändert,C0476559,Family history of mental and behavioral disorders
+Z82,Bestimmte Behinderungen oder chronische Krankheiten in der Familienanamnese die zu Schädigung oder Behinderung führen,gesichert,,C0496708,Family history of certain disabilities and chronic diseases (leading to disablement)
+Z82,Bestimmte Behinderungen oder chronische Krankheiten in der Familienanamnese die zu Schädigung oder Behinderung führen,gesichert,U09.9,C0496708,Family history of certain disabilities and chronic diseases (leading to disablement)
+Z82,Bestimmte Behinderungen oder chronische Krankheiten in der Familienanamnese die zu Schädigung oder Behinderung führen,gesichert,unverändert,C0496708,Family history of certain disabilities and chronic diseases (leading to disablement)
+Z82,Bestimmte Behinderungen oder chronische Krankheiten in der Familienanamnese die zu Schädigung oder Behinderung führen,Verdacht auf,unverändert,C0496708,Family history of certain disabilities and chronic diseases (leading to disablement)
+Z83.3,Diabetes mellitus in der Familienanamnese,gesichert,unverändert,C0260526,Encounter due to family history of diabetes mellitus
+Z83.4,Andere endokrine Ernährungs- oder Stoffwechselkrankheiten in der Familienanamnese,gesichert,,C0478629,"Family history of other endocrine, nutritional and metabolic diseases"
+Z83.4,Andere endokrine Ernährungs- oder Stoffwechselkrankheiten in der Familienanamnese,gesichert,unverändert,C0478629,"Family history of other endocrine, nutritional and metabolic diseases"
+Z84,Andere Krankheiten oder Zustände in der Familienanamnese,gesichert,,C0260535,Family history of other condition
+Z86.0,Andere Neubildungen in der Eigenanamnese,gesichert,unverändert,C0478633,Personal history of other neoplasms
+Z86.1,Infektiöse oder parasitäre Krankheiten in der Eigenanamnese,gesichert,aggraviert durch SARS-CoV-2,C0260464,Personal history of infectious and parasitic diseases
+Z86.1,Infektiöse oder parasitäre Krankheiten in der Eigenanamnese,gesichert,U09.9,C0260464,Personal history of infectious and parasitic diseases
+Z86.3,Endokrine Ernährungs- oder Stoffwechselkrankheiten in der Eigenanamnese,gesichert,,C0496722,"Personal history of endocrine, nutritional and metabolic diseases"
+Z86.3,Endokrine Ernährungs- oder Stoffwechselkrankheiten in der Eigenanamnese,gesichert,unverändert,C0496722,"Personal history of endocrine, nutritional and metabolic diseases"
+Z86.6,Krankheiten des Nervensystems oder der Sinnesorgane in der Eigenanamnese,gesichert,,C0496723,Personal history of diseases of the nervous system and sense organs
+Z86.6,Krankheiten des Nervensystems oder der Sinnesorgane in der Eigenanamnese,gesichert,unverändert,C0496723,Personal history of diseases of the nervous system and sense organs
+Z86,Bestimmte andere Krankheiten in der Eigenanamnese,gesichert,,C0260463,Personal history of certain other diseases
+Z87.0,Krankheiten des Atmungssystems in der Eigenanamnese,gesichert,unverändert,C0260470,Personal history of diseases of the respiratory system
+Z87.1,Krankheiten des Verdauungssystems in der Eigenanamnese,gesichert,,C0260471,Personal history of diseases of the digestive system
+Z87.1,Krankheiten des Verdauungssystems in der Eigenanamnese,gesichert,unverändert,C0260471,Personal history of diseases of the digestive system
+Z87.8,Sonstige näher bezeichnete Krankheiten oder Zustände in der Eigenanamnese,gesichert,unverändert,C0478635,Personal history of other specified conditions
+Z87,Andere Krankheiten oder Zustände in der Eigenanamnese,gesichert,unverändert,C0496724,Personal history of other diseases and conditions
+Z87,Andere Krankheiten oder Zustände in der Eigenanamnese,,unverändert,C0496724,Personal history of other diseases and conditions
+Z88.1,Allergie gegenüber anderen Antibiotika in der Eigenanamnese,gesichert,unverändert,C0260485,Personal history of allergy to other antibiotic agents
+Z91.8,Sonstige näher bezeichnete Risikofaktoren in der Eigenanamnese anderenorts nicht klassifiziert,gesichert,unverändert,C0869119,"Personal history of other specified risk-factors, not elsewhere classified"
+Z98,Sonstige Zustände nach chirurgischem Eingriff,Zustand nach,unverändert,C0260698,Other postprocedural status
+A49.2,Infektion durch Haemophilus influenzae nicht näher bezeichneter Lokalisation,Zustand nach,,C0348321,Hemophilus influenza infection
+D05,Carcinoma in situ der Brustdrüse [Mamma],gesichert,,C0154084,Breast Carcinoma In Situ
+D80.1,Hypogammaglobulinämie o.n.A.,gesichert,,C0494250,Nonfamilial hypogammaglobulinemia
+D84.1,Defekte im Komplementsystem,gesichert,,C0272242,Complement Deficiencies
+E05.0,Basedow-Krankheit [Morbus Basedow],gesichert,,C0342122,Toxic diffuse goiter
+E05.0,Basedow-Krankheit [Morbus Basedow],gesichert,unverändert,C0342122,Toxic diffuse goiter
+E10-E14,Diabetes mellitus,gesichert,,C0011849,Diabetes Mellitus
+E11,"Diabetes mellitus, Typ 2",gesichert,,C0011860,"Diabetes Mellitus, Non-Insulin-Dependent"
+E11.9,"Diabetes mellitus, Typ 2 : Ohne Komplikationen",gesichert,,C0494290,Non-insulin-dependent diabetes mellitus without complications
+E12.9,Diabetes mellitus in Verbindung mit Fehl- oder Mangelernährung [Malnutrition]:  Typ 2  : Ohne Komplikationen,gesichert,,C0348929,Malnutrition-related diabetes mellitus without complications
+E27,Sonstige Krankheiten der Nebenniere,gesichert,,C0494313,Other disorders of adrenal gland
+E56.9,"Vitaminmangel, nicht näher bezeichnet",gesichert,,C1510471,Vitamin Deficiency
+E78.5,"Hyperlipidämie, nicht näher bezeichnet",gesichert,,C0020473,Hyperlipidemia
+E83.2,Störungen des Zinkstoffwechsels,gesichert,,C0268085,Disorder of zinc metabolism
+E88.0,Alpha-1-Antitrypsinmangel,gesichert,,C0494359,"Disorders of plasma-protein metabolism, not elsewhere classified"
+E88.28,Sonstiges oder nicht näher bezeichnetes Lipödem,gesichert,,C0398370,Lipedema
+E89.0,Postoperative Hypothyreose,gesichert,,C0494364,Post procedural hypothyroidism
+F41.0,Panikstörung [episodisch paroxysmale Angst],gesichert,,C0030319,Panic Disorder
+F90-F98,Verhaltens- und emotionale Störungen mit Beginn in der Kindheit und Jugend,gesichert,,C0349350,Unspecified behavioral and emotional disorders with onset usually occurring in childhood and adolescence
+F98.8,Sonstige näher bezeichnete Verhaltens- und emotionale Störungen mit Beginn in der Kindheit und Jugend,gesichert,unverändert,C0349349,Other specified behavioral and emotional disorders with onset usually occurring in childhood and adolescence
+G57.1,Meralgia paraesthetica,gesichert,,C0152110,Meralgia paresthetica
+G93,Sonstige Krankheiten des Gehirns,gesichert,,C0494513,Other disorders of brain
+H00-H06,"Affektionen des Augenlides, des Tränenapparates und der Orbita",gesichert,,C0348508,"Disorders of eyelid, lacrimal system and orbit (H00-H05)"
+H30-H36,Affektionen der Aderhaut und der Netzhaut,gesichert,,C0271022,Disorders of choroid and retina (H30-H36)
+I10-I15,Hypertonie [Hochdruckkrankheit],gesichert,,C0020538,Hypertensive disease
+I10-I15,Hypertonie [Hochdruckkrankheit],gesichert,unverändert,C0020538,Hypertensive disease
+I21.9,Myokardinfarkt (akut) o.n.A.,Zustand nach,,C0155626,Acute myocardial infarction
+I45.6,Wolff-Parkinson-White-Syndrom,gesichert,unverändert,C0032915,Preexcitation Syndrome
+I47.1,Tachykardie (paroxysmal):  atrioventrikulär [AV-]:  re-entry (nodal) [AVNRT] [AVRT],gesichert,exazerbiert durch SARS-CoV-2,C0039240,Supraventricular tachycardia
+I50.9,"Herzinsuffizienz, nicht näher bezeichnet",gesichert,unverändert,C0018801,Heart failure
+I89.09,"Lymphödem, nicht näher bezeichnet",gesichert,,C0494630,"Lymphedema, not elsewhere classified in ICD10CM"
+J06,Akute Infektionen an mehreren oder nicht näher bezeichneten Lokalisationen der oberen Atemwege,gesichert,,C0264223,Acute upper respiratory infection of multiple sites
+J32.4,Chronische Pansinusitis,gesichert,,C0155827,Chronic pansinusitis
+J47,Bronchiektasen,gesichert,,C0006267,Bronchiectasis
+K21.0,Refluxösophagitis,Zustand nach,,C0677659,Gastro-esophageal reflux disease with esophagitis
+K21.0,Refluxösophagitis,gesichert,,C0677659,Gastro-esophageal reflux disease with esophagitis
+K21.0,Refluxösophagitis,gesichert,unverändert,C0677659,Gastro-esophageal reflux disease with esophagitis
+K29.5,"Chronische Gastritis, nicht näher bezeichnet",gesichert,,C0085695,Chronic gastritis
+K50,Crohn-Krankheit [Enteritis regionalis] [Morbus Crohn],gesichert,,C0010346,Crohn Disease
+K86,Sonstige Krankheiten des Pankreas,gesichert,,C0341455,Other diseases of pancreas
+L20-L30,Dermatitis und Ekzem,gesichert,,C0477474,Dermatitis and eczema
+L90.0,Lichen sclerosus et atrophicus,gesichert,unverändert,C0023652,Lichen Sclerosus et Atrophicus
+M02.9,"Reaktive Arthritis, nicht näher bezeichnet",gesichert,,C0409580,Reactive arthropathy
+M15.9,"Polyarthrose, nicht näher bezeichnet",gesichert,unverändert,C0702154,Polyarthropathy
+M16.9,"Koxarthrose, nicht näher bezeichnet",gesichert,,C0029410,Osteoarthritis of hip
+M17.9,"Gonarthrose, nicht näher bezeichnet",gesichert,,C0240111,Arthritis of knee
+M19.9,"Arthrose, nicht näher bezeichnet",gesichert,,C0022408,Arthropathy
+M45-M49,Spondylopathien,gesichert,,C0037933,Spinal Diseases
+M81.9,"Osteoporose, nicht näher bezeichnet",gesichert,,C0029456,Osteoporosis
+N80,Endometriose,Verdacht auf,,C0014175,Endometriosis
+P07.3,Frühgeburt o.n.A.,Zustand nach,,C0029713,Other preterm infants
+Q98.4,"Klinefelter-Syndrom, nicht näher bezeichnet",gesichert,,C0022735,Klinefelter Syndrome
+R53.9,Ermüdung o.n.A.,gesichert,U09.9,C0024528,Malaise and fatigue
+R61.0,"Hyperhidrose, umschrieben",gesichert,unverändert,C0476475,Localized hyperhidrosis
+U09,Post-COVID-19-Zustand,Zustand nach,unverändert,C5433293,post-acute COVID-19 syndrome
+U09,Post-COVID-19-Zustand,gesichert,,C5433293,post-acute COVID-19 syndrome
+U09,Post-COVID-19-Zustand,gesichert,unverändert,C5433293,post-acute COVID-19 syndrome
+V,Psychische und Verhaltensstörungen,gesichert,,C0556006,"Mental, behavioral disorders"

@@ -1,0 +1,80 @@
+@prefix sh:       <http://www.w3.org/ns/shacl#> .
+@prefix rdf:      <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:     <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:      <http://www.w3.org/2001/XMLSchema#> .
+@prefix owl:      <http://www.w3.org/2002/07/owl#> .
+@prefix lc:       <http://long-covid.eu/vocab/> .
+@prefix lcS:      <http://long-covid.eu/shacl/> .
+
+# =============================================================================
+# Patient visit completeness shape (missingness-based, 2026-09)
+#
+# Evidence base (KG ME-CFS_DETECTIVE @ http://brnb009:7201, 1132 lc:Patient):
+#   * 867 patients have ≥1 visit link (1019 distinct lc:Visit nodes, all via
+#     lc:Participates relations — 1019 Participates = 1019 visits)
+#   * 265 patients (23.4%) have ZERO visit links at all:
+#       - 100% have lc:registrationDate (all 1132 patients have it)
+#       - 262/265 have lc:birthDate
+#       - 0/265 have any onset data (hasOnSetSymptom/hasTrigger/hasTriggerRecall)
+#       - 48/265 have lc:ageAtFirstVisit (field "AlterBeiExport" — age at
+#         export, NOT visit-derived; standard demographic for all 1132)
+#       - 0 orphan lc:Visit nodes → missingness is patient-level, not mapping loss
+#   * 0 direct Patient→lc:hasVisit edges exist in the KG — hasVisit is defined
+#     only on n-ary relation nodes (Answered/IsDiagnosed/Indication/Participates)
+#   * Patient IRIs: {ID}_LCPatient (e.g., 7UUQT2Q1_LCPatient) — consistent with
+#     n-ary hasPatient template in mapping.ttl (no link-mismatch bug)
+#
+# Interpretation:
+#   Registered patients with demographic data but no visit records — typical
+#   cohort attrition (screened but never visited, or visit data not yet
+#   captured). Per repo design principle (Violation=true errors, Warning=expected
+#   missingness), this shape emits sh:Warning.
+#
+# Design principle:
+#   sh:Warning -> expected missingness (registered but no visit records yet)
+#   (No sh:Violation cases — true visit errors would be data-entry issues in
+#    the source Container CSV, not a missing-link pattern.)
+#
+# PREREQUISITE: none — this shape works against the existing KG structure.
+#
+# CUTOVER NOTE: this shape is independent of the unconditional minCount blocks
+# in mandatory_properties_constraints.ttl; no cutover required.
+#
+# pySHACL 0.40.1 quirks (documented in patient_onset_completeness.ttl header):
+#   * sh:sparql shorthand NOT supported — full sh:ConstraintComponent required
+#   * ASK validators crash; VALUES/MINUS/SERVICE banned by regex scan
+#   * SELECT-rows-as-violations semantics; sh:condition silently ignored
+#   * rdflib 7.6.0 literal-equality: plain != xsd:string (not relevant here —
+#     no literal patterns in this query)
+# =============================================================================
+
+# Validator: patient with no visit links (via n-ary hasPatient+hasVisit)
+lcS:NoVisitValidator
+    a sh:SPARQLSelectValidator ;
+    sh:select """
+        PREFIX lc: <http://long-covid.eu/vocab/>
+        SELECT ?this ?path WHERE {
+            FILTER NOT EXISTS { ?rel lc:hasPatient ?this ; lc:hasVisit ?v . }
+            BIND(<http://long-covid.eu/vocab/hasVisit> AS ?path)
+        }
+    """ ;
+    sh:message "Registered patient has no visit records linked (cohort dropout / pending data)." ;
+    sh:severity sh:Warning .
+
+lcS:VisitCompletenessConstraint
+    a sh:ConstraintComponent ;
+    sh:parameter [
+        a sh:Parameter ;
+        sh:path lc:registrationDate ;
+        sh:description "Registration-date predicate marking a patient as registered (activates this constraint on the shape)."
+    ] ;
+    sh:nodeValidator lcS:NoVisitValidator .
+
+lcS:PatientVisitCompletenessShape
+    a sh:NodeShape ;
+    sh:name "Patient visit completeness" ;
+    sh:description "Registered patients without any visit records (cohort attrition pattern)."@en ;
+    sh:targetClass lc:Patient ;
+    sh:severity sh:Warning ;
+    # Parameter binding that activates the constraint (all 1132 patients have registrationDate)
+    lc:registrationDate @true .

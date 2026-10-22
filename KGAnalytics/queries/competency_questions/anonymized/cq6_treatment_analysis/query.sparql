@@ -1,0 +1,21 @@
+PREFIX lc: <http://long-covid.eu/vocab/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+# CQ6 - Which medications were prescribed during each clinical visit?
+#
+# Medication prescriptions are recorded as a reified lc:Indication event (never a
+# direct lc:isIndicated edge on Patient), and lc:hasVisit is never a direct Patient
+# property either -- both must come from the same reified event. Fixed using the
+# idiom in queries/Ariams_queries/003_treatment_per_visit/query.sparql.
+SELECT DISTINCT ?patient ?visit ?visitDate ?medicationLabel ?treatment
+WHERE {
+  ?indication a lc:Indication ;
+              lc:hasPatient ?patient ;
+              lc:hasVisit ?visit ;
+              lc:isIndicated ?medication ;
+              lc:hasTreatment ?treatment .
+  ?medication lc:drugLabel ?medicationLabel .
+  ?visit lc:visitDate ?visitDate .
+}
+ORDER BY ?patient ?visitDate ?medicationLabel

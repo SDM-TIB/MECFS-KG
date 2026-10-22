@@ -1,0 +1,23 @@
+PREFIX lc: <http://long-covid.eu/vocab/>
+
+# CQ1e (coverage) - Number of patients with at least one laboratory or functional
+# test finding, over the same four-instrument subset as cq1_laboratory_findings.sparql.
+#
+# The full, unbounded CQ1e listing does not complete on the deployed GraphDB instance
+# (the two-key Answered/Answer label join over ~400k lab responses was still running
+# after 400 s and blocked the endpoint). cq1_laboratory_findings.sparql therefore
+# returns a 200-row sample, and patient coverage is computed here without the label
+# joins. An independent recomputation from LongCovidKG.nt gives the same coverage
+# (865 patients) with and without the label requirement.
+SELECT (COUNT(?patient) AS ?patients) (SUM(?visitLinked) AS ?visitLinkedPatients)
+WHERE {
+  { SELECT DISTINCT ?patient WHERE {
+      VALUES ?instrument { "Labor.csv" "Gehtest.csv" "Stehtest.csv" "HandDynamometerTest.csv" }
+      ?labQuestionnaire lc:fileName ?instrument .
+      ?labEvent lc:hasQuestionnaire ?labQuestionnaire ;
+                a lc:Answered ;
+                lc:hasPatient ?patient .
+  } }
+  BIND(IF(EXISTS { ?participation a lc:Participates ; lc:hasPatient ?patient ;
+                                  lc:hasVisit ?visit }, 1, 0) AS ?visitLinked)
+}

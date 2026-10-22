@@ -1,0 +1,45 @@
+PREFIX lc: <http://long-covid.eu/vocab/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+
+# CQ8 - RESCOPED. The original CQ text ("which scientific publications support
+# reported drug interactions or clinical relationships") is unanswerable with the
+# current data: there are zero rdfs:comment triples and zero lc:Publication-typed
+# entities anywhere in the graph. No query can retrieve data that was never present
+# in the source mapping in the first place.
+#
+# What this query answers instead: for each patient's OBSERVED drug-drug
+# interaction (a reified lc:TreatmentDDI on their lc:Indication/lc:hasTreatment),
+# what is its EVIDENCE / PROVENANCE -- is it grounded in an external reference
+# source (a lc:PharmacodynamicsDDI or lc:PharmacokineticDDI fact reachable by
+# matching precipitant_drug + object_drug, which typically carries
+# prov:has_provenance pointing at e.g. a DrugBank entity), or is it
+# lc:is_deduced = "yes", i.e. inferred locally from the patient's own drug
+# combination with no external reference backing it. This is the closest
+# real analogue to "evidence retrieval" the current KG supports.
+SELECT DISTINCT ?patient ?visit ?precipitantDrugLabel ?objectDrugLabel
+                ?effect ?impact ?is_deduced ?provenance
+WHERE {
+  ?indication a lc:Indication ;
+              lc:hasPatient ?patient ;
+              lc:hasVisit ?visit ;
+              lc:hasTreatment ?treatment .
+  ?treatment lc:hasDDI ?treatmentDDI .
+  ?treatmentDDI lc:precipitant_drug ?precipitant_drug ;
+                lc:object_drug ?object_drug ;
+                lc:effect ?effect ;
+                lc:impact ?impact ;
+                lc:is_deduced ?is_deduced .
+
+  OPTIONAL { ?precipitant_drug lc:drugLabel ?precipitantDrugLabel }
+  OPTIONAL { ?object_drug lc:drugLabel ?objectDrugLabel }
+
+  OPTIONAL {
+    { ?refDDI a lc:PharmacodynamicsDDI } UNION { ?refDDI a lc:PharmacokineticDDI }
+    ?refDDI lc:precipitant_drug ?precipitant_drug ;
+            lc:object_drug ?object_drug ;
+            prov:has_provenance ?provenance .
+  }
+}
+ORDER BY ?patient ?visit

@@ -1,0 +1,52 @@
+PREFIX lc: <http://long-covid.eu/vocab/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+# CQ1e - Laboratory findings recorded for patients.
+#
+# "Laboratory findings" is not a first-class ontology class: there is no lc:Laboratory
+# or lc:LabMeasurement entity. Lab data reaches the graph the same way every other
+# questionnaire-derived field does, through the generic lc:Answered / lc:Question /
+# lc:Answer reification (see the ontology's Semantic Data Model section) -- what makes
+# a response a "lab finding" is which *instrument* (source CSV) it came from. This
+# query filters to that instrument list directly, verified against
+# Questionnaire/questionnaire_category_classification.xlsx's "Lab Measurements" sheet
+# (a curated, expert judgement call, not re-derived here). A subset of the 22
+# lab-domain instruments is used below for a tractable, representative demonstration
+# rather than the full list.
+#
+# Kept as its OWN query, separate from the CQ1a-d diagnosis-status variants: combining
+# a diagnosis-status filter with this join in the same query was tested and took over
+# 80s even with LIMIT 5 (GraphDB's join-order planner struggles with the combination) --
+# empirically confirmed to be the "too many entities in one query" failure mode this
+# competency-question set otherwise avoids. On its own, this query is fast.
+#
+# Also empirically confirmed: ORDER BY on the unfiltered result is intractable here
+# (the lab-answer volume is large enough that sorting before applying LIMIT stalls the
+# endpoint) -- deliberately omitted; LIMIT alone is fast because the store can stop
+# after finding enough matches instead of materializing and sorting the full result.
+#
+# The LIMIT is deliberate: the unbounded listing does not complete on the deployed
+# endpoint (re-tested 2026-10-08: still running after 400 s). This query therefore
+# returns a 200-row sample; patient coverage (865 of 867 visit-linked patients) is
+# computed by cq1_laboratory_coverage.sparql.
+SELECT DISTINCT ?patient ?instrument ?labQuestionLabel ?labAnswerLabel
+WHERE {
+  VALUES ?instrument { "Labor.csv" "Gehtest.csv" "Stehtest.csv" "HandDynamometerTest.csv" }
+  ?labQuestionnaire lc:fileName ?instrument .
+
+  ?labEvent a lc:Answered ;
+            lc:hasQuestionnaire ?labQuestionnaire ;
+            lc:hasPatient ?patient ;
+            lc:hasQuestion ?labQuestion ;
+            lc:hasAnswerCode ?labCode .
+  ?labQuestion lc:questionLabel ?labQuestionLabel .
+  FILTER(LANG(?labQuestionLabel) = "en")
+
+  ?labAnswer a lc:Answer ;
+             lc:hasQuestion ?labQuestion ;
+             lc:hasAnswerCode ?labCode ;
+             lc:answerLabel ?labAnswerLabel .
+  FILTER(LANG(?labAnswerLabel) = "en")
+}
+LIMIT 200

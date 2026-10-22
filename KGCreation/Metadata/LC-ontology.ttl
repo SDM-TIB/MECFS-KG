@@ -1,0 +1,677 @@
+#  MECFS-KG Ontology
+#  Namespace : http://long-covid.eu/vocab/   (prefix "lc")
+#
+#  This file is the conceptual schema for MECFS-KG, the knowledge graph
+#  described in the paper "MECFS-KG: A Semantically Integrated Knowledge 
+#  Graph of the German ME/CFS Registry". It models the patients, longitudinal visits,
+#  reported symptoms, diagnoses, medications, and questionnaires/answers.
+
+
+@prefix lc: <http://long-covid.eu/vocab/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix bio2rdf: <http://bio2rdf.org/drugbank_vocabulary:> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+
+## Ontology metadata
+######################
+lc:LongCOVIDOntology a owl:Ontology ;
+    rdfs:label "MECFS-KG Ontology"@en ;
+    dcterms:title "MECFS-KG Ontology: a semantic schema for ME/CFS clinical registry data"@en ;
+    dcterms:description "Conceptual schema for patients, visits, symptoms, diagnoses, medications and questionnaire responses that supports the MECFS-KG knowledge graph."@en ;
+    dcterms:contributor "TODO: "@en ;
+    dcterms:created "TODO: "@en .
+
+
+## Classes
+################
+lc:Patient        a   rdfs:Class;
+    rdfs:label "Patient"@en ;
+    rdfs:comment """A participant diagnosed with, or assessed for, ME/CFS and/or Long COVID."""@en .
+
+lc:Visit          a   rdfs:Class ;
+    rdfs:label "Visit"@en ;
+    rdfs:comment """A single clinical encounter at which a patient's data is recorded; visits are chronologically ordered for each patient."""@en .
+
+lc:Medication     a   rdfs:Class ;
+    rdfs:label "Medication"@en ;
+    rdfs:comment "A drug reported as taken by a patient, aligned to a DrugBank identifier."@en .
+
+lc:Diagnosis      a   rdfs:Class ;
+    rdfs:label "Diagnosis"@en ;
+    rdfs:comment """A clinical diagnosis assigned to a patient, identified by an ICD-10 code."""@en .
+
+lc:Symptoms        a   rdfs:Class ;
+    rdfs:subClassOf lc:UMLSAnnotation ;
+    rdfs:label "Symptom"@en ;
+    rdfs:comment """A clinical symptom reported by a patient, aligned to a UMLS Concept Unique Identifier during curation."""@en .
+
+lc:Answer         a   rdfs:Class ;
+    rdfs:label "Answer"@en ;
+    rdfs:comment "A coded response option for a Question, decoded from its response code using the answer-option reference table (FormOption.csv)."@en .
+
+lc:Question       a   rdfs:Class ;
+    rdfs:label "Question"@en ;
+    rdfs:comment "A single field of a Questionnaire with an associated field type."@en .
+
+lc:Questionnaire  a   rdfs:Class ;
+    rdfs:label "Questionnaire"@en ;
+    rdfs:comment "A questionnaire administered to patients and grouped into clinical categories."@en .
+
+lc:Answered       a   rdfs:Class ;
+    rdfs:label "Answered"@en ;
+    rdfs:comment "An n-ary relation representing a patient's answer to a specific question of a specific questionnaire at a specific visit, linking lc:Patient, lc:Visit, lc:Questionnaire, lc:Question and lc:Answer."@en .
+
+lc:Participates   a   rdfs:Class ;
+    rdfs:label "Participation"@en ;
+    rdfs:comment "An n-ary relation representing a patient's participation in a given visit, carrying visit-specific attributes such as the patient's age at that visit (lc:ageAtVisit, lc:ageCategoryAtVisit)."@en .
+
+lc:IsDiagnosed    a   rdfs:Class ;
+    rdfs:label "Diagnosis assignment"@en ;
+    rdfs:comment "An n-ary relation representing the event of a patient receiving a given Diagnosis at a given visit, linking lc:Patient, lc:Visit and lc:Diagnosis via lc:isDiagnosed."@en .
+
+lc:DiagQualifier  a   rdfs:Class ;
+    rdfs:label "Diagnosis qualifier"@en ;
+    rdfs:comment "A controlled-vocabulary qualifier for the ME/CFS-specific diagnosis status (DiaBStatusDiagnoseG933 in DiagnoseBekannt.csv)."@en .
+
+lc:Indication     a   rdfs:Class ;
+    rdfs:label "Medication indication"@en ;
+    rdfs:comment "An n-ary relation representing the event of a patient being indicated/taking a given Medication at a given visit, linking lc:Patient, lc:Visit and lc:Medication via lc:isIndicated."@en .
+
+
+## Classes – Drug-Drug Interactions
+######################################
+lc:Drug               a   rdfs:Class ;
+    rdfs:label "Drug"@en ;
+    owl:equivalentClass lc:Medication ;
+    rdfs:comment "A drug entity identified by a DrugBank identifier and aligned to a UMLS CUI. Entities in the lc:Drug and lc:Medication classes are the same."@en .
+
+lc:DrugDrugInteraction  a   rdfs:Class ;
+    rdfs:label "Drug-Drug Interaction"@en ;
+    rdfs:comment "An interaction between two drugs in which a precipitant drug alters the effect of an object drug."@en .
+
+lc:PharmacokineticDDI  a   rdfs:Class ;
+    rdfs:subClassOf lc:DrugDrugInteraction ;
+    rdfs:label "Pharmacokinetic Drug-Drug Interaction"@en ;
+    rdfs:comment "A directional (non-symmetric) DDI in which the precipitant drug alters the metabolism or transport of the object drug (PK_DDI.csv)."@en .
+
+lc:PharmacodynamicsDDI  a   rdfs:Class ;
+    rdfs:subClassOf lc:DrugDrugInteraction ;
+    rdfs:label "Pharmacodynamic Drug-Drug Interaction"@en ;
+    rdfs:comment "A bidirectional (symmetric) DDI in which both drugs produce or modulate the same clinical effect (PD_DDI.csv)."@en .
+
+lc:Treatment  a   rdfs:Class ;
+    rdfs:label "Treatment"@en ;
+    rdfs:comment "A patient treatment regimen involving one or more drugs, linked to its constituent drug-drug interactions via lc:hasDDI and to the drugs it involves via lc:hasDrug."@en .
+
+lc:TreatmentDDI  a   rdfs:Class ;
+    rdfs:subClassOf lc:DrugDrugInteraction ;
+    rdfs:label "Treatment DDI"@en ;
+    rdfs:comment "A drug-drug interaction observed or deduced within the context of a patient's actual treatment, linking lc:Treatment to specific drug pairs and adverse effects via lc:precipitant_drug, lc:object_drug, lc:effect and lc:impact."@en .
+
+lc:UMLSAnnotation  a   rdfs:Class ;
+    rdfs:label "UMLS Annotation"@en ;
+    rdfs:comment "A UMLS-based annotation entity carrying a CUI and a human-readable label."@en .
+
+
+# Datatype properties -- lc:Patient
+#####################################
+lc:birthDate  a   rdf:Property,  owl:DatatypeProperty ;
+             rdfs:domain     lc:Patient;
+             rdfs:range       xsd:dateTime;
+             rdfs:label "birth date"@en ;
+             rdfs:comment "Patient's date of birth."@en .
+
+lc:ageAtFirstVisit  a   rdf:Property,  owl:DatatypeProperty ;
+                 rdfs:domain     lc:Patient;
+                 rdfs:range        xsd:int;
+                 rdfs:label "age at first visit"@en ;
+                 rdfs:comment "Patient's age, at their first recorded clinical visit."@en .
+
+lc:ageCategory a  rdf:Property , owl:DatatypeProperty ;
+                rdfs:domain  lc:Patient ;
+                rdfs:range      xsd:string;
+                rdfs:label "age category"@en ;
+                rdfs:comment "Standard age-category stratification derived during curation."@en .
+
+lc:gender    a   rdf:Property, owl:DatatypeProperty ;
+                         rdfs:domain  lc:Patient;
+                         rdfs:range     xsd:string;
+                         rdfs:label "gender"@en ;
+                         rdfs:comment "Patient's recorded sex/gender."@en .
+
+prov:wasAttributedTo    a   rdf:Property, owl:DatatypeProperty ;
+                         rdfs:comment "Clinical site at which the patient is registered."@en ;
+                         rdfs:label "site"@en ;
+                         rdfs:domain  lc:Patient;
+                         rdfs:range     xsd:string.
+
+lc:registrationDate    a   rdf:Property, owl:DatatypeProperty ;
+                         rdfs:label "enrollment date"@en ;
+                         rdfs:domain  lc:Patient;
+                         rdfs:range     xsd:dateTime;
+                         rdfs:comment "Date the patient was recorded/enrolled in the registry (registry field Erfassungsdatum)."@en .
+
+lc:register    a   rdf:Property, owl:DatatypeProperty ;
+                         rdfs:domain  lc:Patient;
+                         rdfs:range     xsd:string;
+                         rdfs:label "register"@en ;
+                         rdfs:comment "Registry name or identifier the patient is enrolled in."@en .
+
+lc:modifiedDate    a   rdf:Property, owl:DatatypeProperty ;
+                         rdfs:domain  lc:Patient;
+                         rdfs:range     xsd:dateTime;
+                         rdfs:label "last modified"@en;
+                         rdfs:comment "Timestamp the patient's registry record was last modified (registry field Geaendert am; documented as \"lastModified\" in the questionnaire metadata sheet)."@en .
+
+
+lc:recordLinkage    a   rdf:Property, owl:DatatypeProperty ;
+                         rdfs:domain  lc:Patient;
+                         rdfs:range     xsd:string;
+                         rdfs:label "record linkage identifier"@en ;
+                         rdfs:comment "Identifier used to link the patient's record across registry systems (registry field RecordLinkage; documented as \"recordLinkageId\" in the questionnaire metadata sheet)."@en .
+
+lc:psnproben    a   rdf:Property, owl:DatatypeProperty ;
+                         rdfs:label "sample pseudonym"@en ;
+                         rdfs:domain  lc:Patient;
+                         rdfs:range     xsd:string;
+                         rdfs:comment "Pseudonymized identifier linking the patient to their biological samples (registry field PSNProben; documented as \"samplePseudonym\" in the questionnaire metadata sheet)."@en .
+
+lc:clinic_internal_patientID    a   rdf:Property, owl:DatatypeProperty ;
+                         rdfs:domain  lc:Patient;
+                         rdfs:range     xsd:string;
+                         rdfs:label "clinic-internal patient identifier"@en ;
+                         rdfs:comment "Clinic-internal patient identifier (registry field Klinikinterne Patienten-ID; documented as \"clinicPatientId\" in the questionnaire metadata sheet)."@en .
+
+lc:otherID    a   rdf:Property, owl:DatatypeProperty ;
+                         rdfs:domain  lc:Patient;
+                         rdfs:range     xsd:string;
+                         rdfs:label "other identifier"@en ;
+                         rdfs:comment "Additional, registry-defined patient identifier (registry field Sonstige-ID; documented as \"otherId\" in the questionnaire metadata sheet)."@en .
+
+lc:studienID    a   rdf:Property, owl:DatatypeProperty ;
+                         rdfs:domain  lc:Patient;
+                         rdfs:range     xsd:string;
+                         rdfs:label "additional study identifier"@en ;
+                         rdfs:comment "Identifier linking the patient to an additional study (registry field zusaetzliche Studien-ID; documented as \"additionalStudyId\" in the questionnaire metadata sheet)."@en .
+
+lc:onsetDate    a   rdf:Property, owl:DatatypeProperty ;
+                         rdfs:domain  lc:Patient;
+                         rdfs:range     xsd:dateTime;
+                         rdfs:label "onset date"@en ;
+                         rdfs:comment "Exact date of the patient's illness onset."@en .
+
+lc:onsetDatePrecision    a   rdf:Property, owl:DatatypeProperty ;
+                         rdfs:domain  lc:Patient;
+                         rdfs:range     xsd:string;
+                         rdfs:label "onset date precision"@en ;
+                         rdfs:comment "Indicates how precisely the onset date is known, e.g. exact, approximate, or unknown."@en .
+
+lc:onsetAge    a   rdf:Property, owl:DatatypeProperty ;
+                         rdfs:domain  lc:Patient;
+                         rdfs:range     xsd:decimal;
+                         rdfs:label "age at onset"@en ;
+                         rdfs:comment "Patient's age at illness onset, derived from the onset date."@en .
+
+lc:onsetCourse    a   rdf:Property, owl:DatatypeProperty ;
+                         rdfs:domain  lc:Patient;
+                         rdfs:range     xsd:string;
+                         rdfs:label "onset course"@en ;
+                         rdfs:comment "Description of how the illness began, e.g. sudden or gradual."@en .
+
+lc:hasTrigger    a   rdf:Property, owl:DatatypeProperty ;
+                         rdfs:domain  lc:Patient;
+                         rdfs:range     xsd:string;
+                         rdfs:label "onset trigger"@en ;
+                         rdfs:comment "Type of trigger associated with the patient's illness onset."@en .
+
+lc:statusDiagnoseG933    a   rdf:Property, owl:DatatypeProperty ;
+                         rdfs:domain  lc:Patient;
+                         rdfs:range     xsd:string;
+                         rdfs:label "ME/CFS diagnosis supplement status"@en ;
+                         rdfs:comment "Status qualifier for the ME/CFS-specific diagnosis (ICD-10 G93.3)."@en .
+
+lc:DiaBPIMS    a   rdf:Property, owl:DatatypeProperty ;
+                         rdfs:domain  lc:Patient;
+                         rdfs:range     xsd:string;
+                         rdfs:label "PIMS indicator"@en ;
+                         rdfs:comment "Indicates whether the patient has a Pediatric Inflammatory Multisystem Syndrome (PIMS) diagnosis."@en .
+
+lc:DiaBPIMSUnveraendert    a   rdf:Property, owl:DatatypeProperty ;
+                         rdfs:domain  lc:Patient;
+                         rdfs:range     xsd:string;
+                         rdfs:label "PIMS unchanged"@en ;
+                         rdfs:comment "Indicates whether the patient's PIMS status is unchanged since the last visit."@en .
+
+lc:DiaBPIMSPhasenwechsel    a   rdf:Property, owl:DatatypeProperty ;
+                         rdfs:domain  lc:Patient;
+                         rdfs:range     xsd:string;
+                         rdfs:label "PIMS phase change"@en ;
+                         rdfs:comment "Indicates whether a phase change in the patient's PIMS status has occurred."@en .
+
+lc:DiaBPIMSIntervall    a   rdf:Property, owl:DatatypeProperty ;
+                         rdfs:domain  lc:Patient;
+                         rdfs:range     xsd:string;
+                         rdfs:label "PIMS interval"@en ;
+                         rdfs:comment "Interval classification of the patient's PIMS status."@en .
+
+lc:DiaBAllergieUnvertraegl    a   rdf:Property, owl:DatatypeProperty ;
+                         rdfs:domain  lc:Patient;
+                         rdfs:range     xsd:string;
+                         rdfs:label "allergy or intolerance"@en ;
+                         rdfs:comment "Indicates whether the patient has a documented allergy or intolerance diagnosis."@en .
+
+lc:DiaBAllergieUnvertreaglDanach    a   rdf:Property, owl:DatatypeProperty ;
+                         rdfs:domain  lc:Patient;
+                         rdfs:range     xsd:string;
+                         rdfs:label "allergy or intolerance (subsequent)"@en ;
+                         rdfs:comment "Indicates whether an allergy or intolerance was documented subsequent to a prior event."@en .
+
+lc:DiaBAerztlGesichert    a   rdf:Property, owl:DatatypeProperty ;
+                         rdfs:domain  lc:Patient;
+                         rdfs:range     xsd:string;
+                         rdfs:label "medically confirmed"@en ;
+                         rdfs:comment "Indicates whether the diagnosis has been medically confirmed by a physician."@en .
+
+lc:DiaBSubstanzKonsum    a   rdf:Property, owl:DatatypeProperty ;
+                         rdfs:domain  lc:Patient;
+                         rdfs:range     xsd:string;
+                         rdfs:label "substance use"@en ;
+                         rdfs:comment "Indicates whether a substance use-related diagnosis is present for the patient."@en .
+
+
+## Datatype properties -- lc:Medication
+#######################################
+lc:drugName    a   rdf:Property, owl:DatatypeProperty ;
+                         rdfs:domain  lc:Medication;
+                         rdfs:range     xsd:string;
+                         rdfs:label "drug name"@en ;
+                         rdfs:comment "Name of the reported medication (registry field medMedikamente), aligned to its DrugBank identifier during curation; the value of this property is the DrugBank identifier itself, not the original free-text drug name."@en .
+
+
+## Datatype properties -- lc:Diagnosis
+######################################
+lc:umlsLabel    a   rdf:Property, owl:DatatypeProperty ;
+                         rdfs:domain  lc:Diagnosis;
+                         rdfs:range     xsd:string;
+                         rdfs:label "UMLS label"@en ;
+                         rdfs:comment "Human-readable preferred term for the diagnosis concept as returned by UMLS alignment (DiaBTICDselectionMetadata.csv column umls_label)."@en .
+
+
+## Datatype properties -- lc:IsDiagnosed
+#########################################
+lc:diagnosisStatus    a   rdf:Property, owl:DatatypeProperty ;
+                         rdfs:domain  lc:IsDiagnosed;
+                         rdfs:range     xsd:string;
+                         rdfs:label "diagnosis status (ICD-10)"@en ;
+                         rdfs:comment "ICD-10-specific status qualifier of the diagnosis-assignment event (registry field DiaBStatusDiagnose in DiaBTICDselection.csv, e.g. confirmed, suspected, ruled out). Modelled on lc:IsDiagnosed rather than lc:Diagnosis because the qualifier is per patient-visit pairing, not per diagnosis concept."@en .
+
+lc:diagnosisSupplementStatus    a   rdf:Property, owl:DatatypeProperty ;
+                         rdfs:domain  lc:IsDiagnosed;
+                         rdfs:range     xsd:string;
+                         rdfs:label "diagnosis supplement status (ICD-10)"@en ;
+                         rdfs:comment "Supplementary status qualifier accompanying lc:diagnosisStatus for the ICD-10 diagnosis assignment (registry field DiaBErgaenzungStatusDiagnose in DiaBTICDselection.csv). Values are stored with a German language tag in the source data."@en .
+
+
+## Datatype properties -- lc:Symptoms
+#####################################
+lc:symptomLabel    a   rdf:Property, owl:DatatypeProperty ;
+                         rdfs:domain  lc:Symptoms;
+                         rdfs:range     xsd:string;
+                         rdfs:label "symptom label"@en ;
+                         rdfs:comment "Human-readable label of the symptom, as documented in the UMLS alignment lookup table (Symptoms_umls.csv)."@en .
+
+
+## Datatype properties -- lc:Visit
+##################################
+lc:visitType    a   rdf:Property, owl:DatatypeProperty ;
+                         rdfs:domain  lc:Visit;
+                         rdfs:range     xsd:string;
+                         rdfs:label "visit type"@en ;
+                         rdfs:comment "Type of the visit (registry field Typ)."@en .
+
+lc:container    a   rdf:Property, owl:DatatypeProperty ;
+                         rdfs:domain  lc:Visit;
+                         rdfs:range     xsd:int;
+                         rdfs:label "container index"@en ;
+                         rdfs:comment "Index of the visit's source \"Container\" record in the registry (registry field Container)."@en .
+
+lc:visitOrder    a   rdf:Property, owl:DatatypeProperty ;
+                         rdfs:domain  lc:Visit;
+                         rdfs:range     xsd:int;
+                         rdfs:label "visit order"@en ;
+                         rdfs:comment "Zero-based, chronologically ordered index of this visit within the patient's own visit sequence (registry field \"Container Index\"), pooled across every raw-export file that records it since no single source file covers every visit."@en .
+
+lc:visitName    a   rdf:Property, owl:DatatypeProperty ;
+                         rdfs:domain  lc:Visit;
+                         rdfs:range     xsd:string;
+                         rdfs:label "visit name"@en ;
+                         rdfs:comment "Name of the visit record (registry field Name)."@en .
+
+lc:visitStatus    a   rdf:Property, owl:DatatypeProperty ;
+                         rdfs:domain  lc:Visit;
+                         rdfs:range     xsd:int;
+                         rdfs:label "visit status"@en ;
+                         rdfs:comment "Coded status of the visit record (registry field Status)."@en .
+
+lc:visitDate    a   rdf:Property, owl:DatatypeProperty ;
+                         rdfs:domain  lc:Visit;
+                         rdfs:range     xsd:dateTime;
+                         rdfs:label "visit date"@en ;
+                         rdfs:comment "Date of the visit (registry field Datum)."@en .
+
+lc:visitModifiedAt    a   rdf:Property, owl:DatatypeProperty ;
+                         rdfs:domain  lc:Visit;
+                         rdfs:range     xsd:dateTime;
+                         rdfs:label "visit last modified at"@en ;
+                         rdfs:comment "Timestamp the visit record was last modified (registry field ModifiedAt)."@en .
+
+lc:visitModifiedBy    a   rdf:Property, owl:DatatypeProperty ;
+                         rdfs:domain  lc:Visit;
+                         rdfs:range     xsd:string;
+                         rdfs:label "visit last modified by"@en ;
+                         rdfs:comment "Identifier of the user who last modified the visit record (registry field ModifiedBy)."@en .
+
+
+## Datatype properties -- lc:Answer
+####################################
+lc:answerLabel    a   rdf:Property, owl:DatatypeProperty ;
+                         rdfs:label "answer label"@en ;
+                         rdfs:domain  lc:Answer;
+                         rdfs:range   xsd:string;
+                         rdfs:comment "Human-readable meaning of the coded answer."@en .
+
+lc:hasAnswerCode    a   rdf:Property, owl:DatatypeProperty ;
+                         rdfs:domain  lc:Answer;
+                         rdfs:range   xsd:int;
+                         rdfs:label "answer code"@en ;
+                         rdfs:comment "Raw registry response code for the answer."@en .
+
+
+## Datatype properties -- lc:Question
+######################################
+lc:fieldType    a   rdf:Property, owl:DatatypeProperty ;
+                         rdfs:domain  lc:Question;
+                         rdfs:range   xsd:string;
+                         rdfs:label "field type"@en ;
+                         rdfs:comment "Input type of the question's source field."@en .
+
+lc:questionLabel    a   rdf:Property, owl:DatatypeProperty ;
+                         rdfs:domain  lc:Question;
+                         rdfs:range   xsd:string ;
+                         rdfs:label "question label"@en ;
+                         rdfs:comment "Human-readable label of the question."@en .
+
+lc:questionCategory    a   rdf:Property, owl:DatatypeProperty ;
+                         rdfs:domain  lc:Question;
+                         rdfs:range   xsd:string ;
+                         rdfs:label "question category"@en ;
+                         rdfs:comment "Clinical category the question belongs to."@en .
+
+
+## Datatype properties -- lc:Questionnaire
+##########################################
+lc:fileName    a   rdf:Property, owl:DatatypeProperty ;
+                         rdfs:domain  lc:Questionnaire;
+                         rdfs:range   xsd:string ;
+                         rdfs:label "file name"@en ;
+                         rdfs:comment "Source file name of the questionnaire (questionnaire.csv column \"Filename\")."@en .
+
+lc:title    a   rdf:Property, owl:DatatypeProperty ;
+                         rdfs:domain  lc:Questionnaire;
+                         rdfs:range   xsd:string ;
+                         rdfs:label "title"@en ;
+                         rdfs:comment "Title of the questionnaire (questionnaire.csv column \"Title\")."@en .
+
+lc:shortDescription    a   rdf:Property, owl:DatatypeProperty ;
+                         rdfs:domain  lc:Questionnaire;
+                         rdfs:range   xsd:string ;
+                         rdfs:label "short description"@en ;
+                         rdfs:comment "Short description of the questionnaire's purpose."@en .
+
+lc:questionnaireCategory    a   rdf:Property, owl:DatatypeProperty ;
+                         rdfs:domain  lc:Questionnaire;
+                         rdfs:range   xsd:string ;
+                         rdfs:label "questionnaire category"@en ;
+                         rdfs:comment "Clinical category the questionnaire belongs to."@en .
+
+
+## Datatype properties -- lc:Participates
+#########################################
+lc:ageAtVisit    a   rdf:Property, owl:DatatypeProperty ;
+                         rdfs:domain  lc:Participates;
+                         rdfs:range   xsd:int ;
+                         rdfs:label "age at visit"@en ;
+                         rdfs:comment "Patient's age, in years, at the time of this particular visit (registry field AlterBeiContainer); modelled on the Participates relation rather than directly on Patient or Visit because it varies per patient-visit pairing."@en .
+
+lc:ageCategoryAtVisit    a   rdf:Property, owl:DatatypeProperty ;
+                         rdfs:domain  lc:Participates;
+                         rdfs:range   xsd:string ;
+                         rdfs:label "age category at visit"@en ;
+                         rdfs:comment "Age-category stratification of the patient at the time of this visit."@en .
+
+
+## Object properties
+#####################
+lc:belongsTo    a    rdf:Property, owl:ObjectProperty;
+                        rdfs:domain      lc:Question;
+                        rdfs:range        lc:Questionnaire;
+                        rdfs:label "belongs to"@en ;
+                        rdfs:comment "Links a Question to the Questionnaire it is a field of."@en .
+
+lc:hasQuestionnaire a rdf:Property, owl:ObjectProperty;
+                        rdfs:domain  lc:Answered;
+                        rdfs:range   lc:Questionnaire;
+                        rdfs:label "has questionnaire"@en ;
+                        rdfs:comment "Links an Answered relation to the Questionnaire the answered question belongs to."@en .
+
+lc:hasQuestion a rdf:Property, owl:ObjectProperty;
+                        rdfs:domain  lc:Answered;
+                        rdfs:range  lc:Question;
+                        rdfs:label "has question"@en ;
+                        rdfs:comment "Links an Answered relation to the Question that was answered."@en .
+
+lc:hasAnswer a rdf:Property, owl:ObjectProperty;
+                        rdfs:domain  lc:Answered;
+                        rdfs:range  lc:Answer;
+                        rdfs:label "has answer"@en ;
+                        rdfs:comment "Links an Answered relation to the Answer that was given."@en .
+
+lc:hasPatient  a rdf:Property, owl:ObjectProperty;
+                        rdfs:domain  lc:Answered, lc:IsDiagnosed, lc:Indication, lc:Participates ;
+                          rdfs:range  lc:Patient;
+                          rdfs:label "has patient"@en ;
+                          rdfs:comment "Links an event/relation individual (questionnaire answer, symptom report, diagnosis assignment, medication indication, or visit participation) to the patient it concerns."@en .
+
+lc:hasVisit a rdf:Property, owl:ObjectProperty;
+                          rdfs:domain  lc:Answered, lc:IsDiagnosed, lc:Indication, lc:Participates ;
+                          rdfs:range  lc:Visit;
+                          rdfs:label "has visit"@en ;
+                          rdfs:comment "Links an event/relation individual to the visit at which it occurred."@en .
+
+lc:hasOnSetSymptom a rdf:Property, owl:ObjectProperty;
+                          rdfs:domain  lc:Patient ;
+                          rdfs:range  lc:Symptoms;
+                          rdfs:label "has onset symptom"@en ;
+                          rdfs:comment "Links a patient directly to a symptom present at illness onset."@en .
+
+
+lc:isDiagnosed a rdf:Property, owl:ObjectProperty;
+                          rdfs:domain  lc:IsDiagnosed ;
+                          rdfs:range  lc:Diagnosis;
+                          rdfs:label "is diagnosed"@en ;
+                          rdfs:comment "Links a diagnosis-assignment relation to the assigned Diagnosis."@en .
+
+lc:umlsCUI a rdf:Property, owl:ObjectProperty;
+                          rdfs:domain  lc:Diagnosis ;
+                          rdfs:range  lc:UMLSAnnotation;
+                          rdfs:label "UMLS CUI"@en ;
+                          rdfs:comment "Links a Diagnosis to its corresponding UMLS concept entity, identified by a Concept Unique Identifier (CUI)."@en .
+
+lc:qualifier a rdf:Property, owl:ObjectProperty;
+                         rdfs:domain  lc:IsDiagnosed ;
+                          rdfs:range  lc:DiagQualifier;
+                          rdfs:label "qualifier"@en ;
+                          rdfs:comment "Links a diagnosis-assignment event to its ME/CFS-specific status qualifier (DiaBStatusDiagnoseG933 in DiagnoseBekannt.csv)."@en .
+
+lc:isIndicated a rdf:Property, owl:ObjectProperty;
+                         rdfs:domain  lc:Indication ;
+                          rdfs:range  lc:Medication;
+                          rdfs:label "is indicated"@en ;
+                          rdfs:comment "Links a medication-indication relation to the indicated Medication."@en .
+
+lc:hasTreatment a rdf:Property, owl:ObjectProperty;
+                         rdfs:domain  lc:Indication ;
+                          rdfs:range  lc:Treatment;
+                          rdfs:label "has treatment"@en ;
+                          rdfs:comment "Links a medication-indication event to the Treatment regimen it belongs to."@en .
+
+## Datatype properties -- lc:Drug
+###################################
+lc:drugLabel    a   rdf:Property, owl:DatatypeProperty ;
+                         rdfs:domain  lc:Drug ;
+                         rdfs:range   xsd:string ;
+                         rdfs:label "drug label"@en ;
+                         rdfs:comment "Human-readable drug name."@en .
+
+lc:drugBankID   a   rdf:Property, owl:DatatypeProperty ;
+                         rdfs:domain  lc:Drug ;
+                         rdfs:range   xsd:string ;
+                         rdfs:label "DrugBank identifier"@en ;
+                         rdfs:comment "DrugBank accession identifier for the drug."@en .
+
+
+## Datatype properties -- lc:DrugDrugInteraction
+##################################################
+lc:ddi_description  a   rdf:Property, owl:DatatypeProperty ;
+                         rdfs:domain  lc:DrugDrugInteraction ;
+                         rdfs:range   xsd:string ;
+                         rdfs:label "DDI description"@en ;
+                         rdfs:comment "Free-text description of the drug-drug interaction."@en .
+
+
+## Datatype properties -- lc:UMLSAnnotation
+#########################################
+lc:annID    a   rdf:Property, owl:DatatypeProperty ;
+                         rdfs:domain  lc:UMLSAnnotation ;
+                         rdfs:range   xsd:string ;
+                         rdfs:label "annotation identifier"@en ;
+                         rdfs:comment "UMLS Concept Unique Identifier (CUI) for the annotated concept."@en .
+
+lc:annLabel a   rdf:Property, owl:DatatypeProperty ;
+                         rdfs:domain  lc:UMLSAnnotation ;
+                         rdfs:range   xsd:string ;
+                         rdfs:label "annotation label"@en ;
+                         rdfs:comment "Human-readable label of the annotated concept."@en .
+
+
+## Object properties -- lc:Drug
+#################################
+lc:externalLink a   rdf:Property, owl:ObjectProperty ;
+                         rdfs:domain  lc:Drug ;
+                         rdfs:label "external link"@en ;
+                         rdfs:comment "Link to the drug's entry on an external resource."@en .
+
+#owl:sameAs a   owl:AnnotationProperty, owl:ObjectProperty ;
+#                         rdfs:domain  lc:Drug ;
+#                         rdfs:range lc:Medication;
+#                         rdfs:label "same as"@en ;
+#                         rdfs:comment "Entities in the lc:Drug and lc:Medication classes are the same."@en .
+
+## Object properties -- lc:DrugDrugInteraction
+################################################
+lc:precipitant_drug a   rdf:Property, owl:ObjectProperty ;
+                         rdfs:domain  lc:DrugDrugInteraction ;
+                         rdfs:range   lc:Drug ;
+                         rdfs:label "precipitant drug"@en ;
+                         rdfs:comment "Links a DDI to the effector drug that causes the interaction."@en .
+
+lc:object_drug  a   rdf:Property, owl:ObjectProperty ;
+                         rdfs:domain  lc:DrugDrugInteraction ;
+                         rdfs:range   lc:Drug ;
+                         rdfs:label "object drug"@en ;
+                         rdfs:comment "Links a DDI to the affected drug whose effect is altered."@en .
+
+lc:precipitant_drug_cui a   rdf:Property, owl:ObjectProperty ;
+                         rdfs:domain  lc:DrugDrugInteraction ;
+                         rdfs:range   lc:UMLSAnnotation ;
+                         rdfs:label "precipitant drug CUI"@en ;
+                         rdfs:comment "Links a DDI to the UMLS Annotation of the precipitant drug."@en .
+
+lc:object_drug_cui  a   rdf:Property, owl:ObjectProperty ;
+                         rdfs:domain  lc:DrugDrugInteraction ;
+                         rdfs:range   lc:UMLSAnnotation ;
+                         rdfs:label "object drug CUI"@en ;
+                         rdfs:comment "Links a DDI to the UMLS Annotation of the object drug."@en .
+
+lc:effect   a   rdf:Property, owl:ObjectProperty ;
+                         rdfs:domain  lc:DrugDrugInteraction ;
+                         rdfs:range   xsd:string ;
+                         rdfs:label "effect"@en ;
+                         rdfs:comment "Links a DDI to the adverse event entity it produces."@en .
+
+lc:effect_cui   a   rdf:Property, owl:ObjectProperty ;
+                         rdfs:domain  lc:DrugDrugInteraction ;
+                         rdfs:range   lc:UMLSAnnotation ;
+                         rdfs:label "effect CUI"@en ;
+                         rdfs:comment "Links a DDI to the UMLS Annotation of the adverse event."@en .
+
+lc:impact   a   rdf:Property, owl:ObjectProperty ;
+                         rdfs:domain  lc:DrugDrugInteraction ;
+                         rdfs:range   xsd:string ;
+                         rdfs:label "impact"@en ;
+                         rdfs:comment "Links a DDI to an entity describing the magnitude of the interaction effect."@en .
+
+
+## Object properties -- lc:Treatment
+########################################
+lc:hasDDI   a   rdf:Property, owl:ObjectProperty ;
+                         rdfs:domain  lc:Treatment ;
+                         rdfs:range   lc:TreatmentDDI ;
+                         rdfs:label "has DDI"@en ;
+                         rdfs:comment "Links a Treatment to a drug-drug interaction event occurring within that treatment."@en .
+
+lc:hasDrug  a   rdf:Property, owl:ObjectProperty ;
+                         rdfs:domain  lc:Treatment ;
+                         rdfs:range   lc:Drug ;
+                         rdfs:label "has drug"@en ;
+                         rdfs:comment "Links a Treatment to a drug that is part of that treatment regimen."@en .
+
+
+## Datatype properties -- lc:TreatmentDDI
+###########################################
+lc:is_deduced   a   rdf:Property, owl:DatatypeProperty ;
+                         rdfs:domain  lc:TreatmentDDI ;
+                         rdfs:range   xsd:string ;
+                         rdfs:label "is deduced"@en ;
+                         rdfs:comment "Indicates whether this DDI was computationally deduced from the treatment context rather than directly asserted from the source database."@en .
+
+
+## External knowledge base alignments
+#####################################
+#  lc:Drug individuals are interlinked at instance level with external KBs
+#  via owl:sameAs in the RML mapping (drug_id_name.ttl, CUI_wikidata_dbpedia.ttl).
+#  The three owl:equivalentClass axioms below declare, at class level.
+#
+#  External drug classes used:
+#    dbo:Drug          http://dbpedia.org/ontology/Drug
+#    wd:Q12140         http://www.wikidata.org/entity/Q12140
+#    bio2rdf:Drug      http://bio2rdf.org/drugbank_vocabulary:Drug
+
+lc:Drug owl:equivalentClass dbo:Drug ;
+        owl:equivalentClass wd:Q12140 ;
+        owl:equivalentClass bio2rdf:Drug .
+
+#  lc:UMLSAnnotation individuals use the http://long-covid.eu/entity/{CUI} IRI scheme.
+#  skos:Concept individuals from the UMLS MRCONSO use the https://identifiers.org/umls:{CUI} IRI scheme.
+#  Both identify the same set of UMLS concepts, so the classes are declared equivalent.
+
+lc:UMLSAnnotation owl:equivalentClass skos:Concept .

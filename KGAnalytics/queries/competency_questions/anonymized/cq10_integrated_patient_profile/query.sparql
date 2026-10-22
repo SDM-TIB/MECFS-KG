@@ -1,0 +1,105 @@
+PREFIX lc: <http://long-covid.eu/vocab/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+# CQ10 - Which clinical observations, diagnoses, treatments, questionnaires, and
+# visits are associated with a patient?
+#
+# Fixed the reified diagnosis/medication direction (lc:IsDiagnosed / lc:Indication
+# joined via lc:hasPatient). Fixed the answer block: lc:hasAnswer does not exist
+# anywhere in the graph (0 occurrences) -- the human-readable answer label instead
+# comes from a two-key join (lc:hasQuestion + lc:hasAnswerCode) between the
+# per-response lc:Answered event and a separate, reused lc:Answer dictionary entity.
+# lc:Answered and lc:Questionnaire are patient-scoped, not visit-scoped in general
+# (a small majority of lc:Answered events DO carry lc:hasVisit -- see CQ3 -- but this
+# is not universal/reliable enough to key an "integrated profile" on), so the
+# questionnaire/answer block is joined directly off ?patient, and the Visit
+# dimension (via lc:Participates) is kept as its own separate, patient-anchored
+# optional block rather than implying visit-level granularity for questionnaire
+# answers.
+#
+# Symptom/diagnosis/medication/visit are each pre-aggregated per patient in their
+# own subquery (one row per patient) to avoid the combinatorial blow-up a plain
+# multi-OPTIONAL join would cause (see CQ9). The questionnaire/answer block is kept
+# as individual rows (not aggregated) to show real question/answer text, and is
+# capped with its own LIMIT for tractability -- a single patient can have on the
+# order of 1,000 answered questionnaire items.
+SELECT ?patient ?gender ?ageCategory ?symptoms ?diagnoses ?medications ?visits
+       ?questionnaireLabel ?questionLabel ?answerLabel
+WHERE {
+  {
+    SELECT DISTINCT ?patient WHERE {
+      ?patient a lc:Patient .
+      ?diagEvent a lc:IsDiagnosed ; lc:hasPatient ?patient .
+      ?indEvent a lc:Indication ; lc:hasPatient ?patient .
+    }
+    LIMIT 15
+  }
+
+  ?patient lc:gender ?gender ;
+           lc:ageCategory ?ageCategory .
+
+  OPTIONAL {
+    SELECT ?patient (GROUP_CONCAT(DISTINCT ?symptomLabel; separator="; ") AS ?symptoms)
+    WHERE {
+      ?patient lc:hasOnSetSymptom ?symptom .
+      ?symptom lc:symptomLabel ?symptomLabel .
+      FILTER(LANG(?symptomLabel) = "en")
+    }
+    GROUP BY ?patient
+  }
+
+  OPTIONAL {
+    SELECT ?patient (GROUP_CONCAT(DISTINCT ?diagnosisLabel; separator="; ") AS ?diagnoses)
+    WHERE {
+      ?diagEvent2 a lc:IsDiagnosed ; lc:hasPatient ?patient ; lc:isDiagnosed ?diagnosis .
+      ?diagnosis lc:umlsLabel ?diagnosisLabel .
+    }
+    GROUP BY ?patient
+  }
+
+  OPTIONAL {
+    SELECT ?patient (GROUP_CONCAT(DISTINCT ?medicationLabel; separator="; ") AS ?medications)
+    WHERE {
+      ?indEvent2 a lc:Indication ; lc:hasPatient ?patient ; lc:isIndicated ?medication .
+      ?medication lc:drugLabel ?medicationLabel .
+    }
+    GROUP BY ?patient
+  }
+
+  # Visit dimension: patient-anchored via lc:Participates, kept separate from the
+  # questionnaire/answer block below.
+  OPTIONAL {
+    SELECT ?patient (GROUP_CONCAT(DISTINCT ?visitDate; separator="; ") AS ?visits)
+    WHERE {
+      ?participation a lc:Participates ; lc:hasPatient ?patient ; lc:hasVisit ?visit .
+      ?visit lc:visitDate ?visitDate .
+    }
+    GROUP BY ?patient
+  }
+
+  # Questionnaire responses, joined directly off ?patient (not ?visit).
+  OPTIONAL {
+    SELECT ?patient ?questionnaireLabel ?questionLabel ?answerLabel
+    WHERE {
+      ?answered a lc:Answered ;
+                lc:hasPatient ?patient ;
+                lc:hasQuestionnaire ?questionnaire ;
+                lc:hasQuestion ?question ;
+                lc:hasAnswerCode ?code .
+      ?questionnaire lc:title ?questionnaireLabel .
+      ?question lc:questionLabel ?questionLabel .
+      FILTER(LANG(?questionLabel) = "en")
+      OPTIONAL {
+        ?answer a lc:Answer ;
+                lc:hasQuestion ?question ;
+                lc:hasAnswerCode ?code ;
+                lc:answerLabel ?answerLabel .
+        FILTER(LANG(?answerLabel) = "en")
+      }
+    }
+    LIMIT 500
+  }
+}
+ORDER BY ?patient
+LIMIT 1000

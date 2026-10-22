@@ -1,0 +1,62 @@
+PREFIX lc: <http://long-covid.eu/vocab/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+# CQ2 - Longitudinal analysis: how does a patient's clinical trajectory evolve across
+# successive visits?
+#
+# lc:hasVisit is never a direct Patient property; a patient's visits are recorded via
+# the reified lc:Participates event (?event a lc:Participates ; lc:hasPatient ?patient ;
+# lc:hasVisit ?visit). The subquery below restricts to patients with more than one
+# distinct visit -- the ONLY patients this competency question is about; a patient
+# with a single visit has no trajectory to observe.
+#
+# ?visitOrder is lc:Visit's own lc:visitOrder property: a zero-based,
+# chronologically-ordered visit ordinal per patient, sourced from the registry
+# export's "Container Index" field. This property was added to <TM_Visit> and
+# materialized into the graph after an earlier version of this query found the field
+# absent -- at that time only Terminblatt.csv (a small appointment-tracking
+# sub-export) was merged into Container_with_age_category.csv, covering just 709 of
+# 1,019 visits (69.6%). Pooling the same field across all 103 raw-export files that
+# carry it (every per-instrument questionnaire file, not just Terminblatt.csv) gave
+# complete, conflict-free coverage for all 1,019 visits, which is what
+# Container_with_age_category.csv (and therefore this property) is now built from --
+# see 2_processing_Q_PD.py's load_pooled_container_index(). Every lc:Visit now has
+# exactly one lc:visitOrder (verified live), so it is queried as a plain, mandatory
+# triple pattern rather than OPTIONAL.
+SELECT ?patient ?visit ?visitOrder ?visitDate ?diagnosisLabel ?medicationLabel
+WHERE {
+  {
+    SELECT ?patient WHERE {
+      ?p a lc:Participates ;
+         lc:hasPatient ?patient ;
+         lc:hasVisit ?v .
+    }
+    GROUP BY ?patient
+    HAVING (COUNT(DISTINCT ?v) > 1)
+  }
+
+  ?participation a lc:Participates ;
+                  lc:hasPatient ?patient ;
+                  lc:hasVisit ?visit .
+  ?visit lc:visitDate ?visitDate ;
+         lc:visitOrder ?visitOrder .
+
+  OPTIONAL {
+    ?diagEvent a lc:IsDiagnosed ;
+               lc:hasPatient ?patient ;
+               lc:hasVisit ?visit ;
+               lc:isDiagnosed ?diagnosis .
+    ?diagnosis lc:umlsLabel ?diagnosisLabel .
+  }
+
+  OPTIONAL {
+    ?indEvent a lc:Indication ;
+              lc:hasPatient ?patient ;
+              lc:hasVisit ?visit ;
+              lc:isIndicated ?medication .
+    ?medication lc:drugLabel ?medicationLabel .
+  }
+}
+ORDER BY ?patient ?visitOrder

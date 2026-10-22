@@ -1,0 +1,42 @@
+PREFIX lc: <http://long-covid.eu/vocab/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+# CQ7 - Are there known drug-drug interactions among the medications prescribed to a
+# patient?
+#
+# Fixed the reified-event direction: prescriptions are lc:Indication events (joined
+# via lc:hasPatient/lc:hasVisit/lc:hasTreatment, not direct Patient edges), and a
+# treatment's observed interactions hang off lc:hasDDI on the treatment.
+# lc:ddi_description is NOT a property of lc:TreatmentDDI -- it only lives on the
+# general-purpose reference facts (lc:PharmacodynamicsDDI / lc:PharmacokineticDDI),
+# which also carry precipitant_drug/object_drug. We OPTIONAL-join a patient's
+# observed TreatmentDDI to a matching reference DDI fact on
+# (precipitant_drug, object_drug) to recover a human-readable description where one
+# exists (verified: ~73% of TreatmentDDI pairs have a matching reference fact this
+# way, hence OPTIONAL rather than required).
+SELECT DISTINCT ?patient ?visit ?precipitantDrugLabel ?objectDrugLabel
+                ?effect ?impact ?is_deduced ?ddiDescription
+WHERE {
+  ?indication a lc:Indication ;
+              lc:hasPatient ?patient ;
+              lc:hasVisit ?visit ;
+              lc:hasTreatment ?treatment .
+  ?treatment lc:hasDDI ?treatmentDDI .
+  ?treatmentDDI lc:precipitant_drug ?precipitant_drug ;
+                lc:object_drug ?object_drug ;
+                lc:effect ?effect ;
+                lc:impact ?impact ;
+                lc:is_deduced ?is_deduced .
+
+  OPTIONAL { ?precipitant_drug lc:drugLabel ?precipitantDrugLabel }
+  OPTIONAL { ?object_drug lc:drugLabel ?objectDrugLabel }
+
+  OPTIONAL {
+    { ?refDDI a lc:PharmacodynamicsDDI } UNION { ?refDDI a lc:PharmacokineticDDI }
+    ?refDDI lc:precipitant_drug ?precipitant_drug ;
+            lc:object_drug ?object_drug ;
+            lc:ddi_description ?ddiDescription .
+  }
+}
+ORDER BY ?patient ?visit

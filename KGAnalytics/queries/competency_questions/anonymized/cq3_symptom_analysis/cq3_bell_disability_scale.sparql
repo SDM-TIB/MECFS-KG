@@ -1,0 +1,66 @@
+PREFIX lc: <http://long-covid.eu/vocab/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX ent: <http://long-covid.eu/entity/>
+
+# CQ3 - Which symptoms persist, improve, or worsen during follow-up?
+#
+# lc:hasOnSetSymptom is an onset-only attribute of lc:Patient (recorded once, never
+# re-assessed per visit), so it cannot by itself support a persist/improve/worsen
+# comparison. However, the "Bell Disability Scale" severity self-assessment
+# (ent:sonstFraBoBellAktuell_Question, "Current Bell Criteria", 0-10 where higher =
+# more severe) IS answered repeatedly, once per lc:Visit, via the reified lc:Answered
+# event, and lc:Answered DOES carry lc:hasVisit for the large majority of responses
+# (contrary to an earlier assumption that questionnaire answers are not visit-scoped
+# at all). 82 patients have this score recorded at 2+ distinct visit dates, which is
+# exactly the longitudinal signal this competency question needs, so this query
+# tracks each such patient's Bell score from their first to their last recorded
+# visit and classifies the change as persisted / improved / worsened.
+SELECT ?patient
+       ?firstVisitDate ?firstScore ?firstScoreLabel
+       ?lastVisitDate ?lastScore ?lastScoreLabel
+       ?trend
+WHERE {
+  {
+    SELECT ?patient (MIN(?visitDate) AS ?firstVisitDate) (MAX(?visitDate) AS ?lastVisitDate)
+    WHERE {
+      ?ev a lc:Answered ;
+          lc:hasPatient ?patient ;
+          lc:hasVisit ?visit ;
+          lc:hasQuestion ent:sonstFraBoBellAktuell_Question .
+      ?visit lc:visitDate ?visitDate .
+    }
+    GROUP BY ?patient
+    HAVING (MIN(?visitDate) != MAX(?visitDate))
+  }
+
+  ?evFirst a lc:Answered ;
+           lc:hasPatient ?patient ;
+           lc:hasQuestion ent:sonstFraBoBellAktuell_Question ;
+           lc:hasVisit ?visitFirst ;
+           lc:hasAnswerCode ?firstScore .
+  ?visitFirst lc:visitDate ?firstVisitDate .
+
+  ?evLast a lc:Answered ;
+          lc:hasPatient ?patient ;
+          lc:hasQuestion ent:sonstFraBoBellAktuell_Question ;
+          lc:hasVisit ?visitLast ;
+          lc:hasAnswerCode ?lastScore .
+  ?visitLast lc:visitDate ?lastVisitDate .
+
+  OPTIONAL {
+    ?answerFirst a lc:Answer ; lc:hasQuestion ent:sonstFraBoBellAktuell_Question ;
+                 lc:hasAnswerCode ?firstScore ; lc:answerLabel ?firstScoreLabel .
+    FILTER(LANG(?firstScoreLabel) = "en")
+  }
+  OPTIONAL {
+    ?answerLast a lc:Answer ; lc:hasQuestion ent:sonstFraBoBellAktuell_Question ;
+                lc:hasAnswerCode ?lastScore ; lc:answerLabel ?lastScoreLabel .
+    FILTER(LANG(?lastScoreLabel) = "en")
+  }
+
+  BIND(IF(?lastScore > ?firstScore, "worsened",
+       IF(?lastScore < ?firstScore, "improved", "persisted")) AS ?trend)
+}
+ORDER BY ?patient

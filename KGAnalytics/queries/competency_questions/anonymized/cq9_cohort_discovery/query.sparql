@@ -1,0 +1,60 @@
+PREFIX lc: <http://long-covid.eu/vocab/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+# CQ9 - Which patients have documented demographic, symptom, diagnosis, and
+# medication information, enabling cohort selection by combined criteria across
+# these domains?
+#
+# Fixed the reified-event direction for diagnosis (lc:IsDiagnosed) and medication
+# (lc:Indication), joined via lc:hasPatient rather than a two-hop chain hanging off
+# Patient (adapted from queries/Ariams_queries/002_patient_characterization).
+# Cohort membership requires ALL of: gender/ageCategory, an onset symptom, a
+# recorded diagnosis, and a recorded medication -- this is the generic template a
+# concrete cohort query is built from by placing FILTER/VALUES clauses on ?gender,
+# ?ageCategory, or the individual labels inside the symptoms/diagnoses/medications
+# sub-selects.
+#
+# A naive single WHERE block with all three one-to-many joins (symptom x diagnosis
+# x medication) sharing only ?patient produces a per-patient cross-product that, for
+# patients with many recorded items, blows up to a query that does not finish in a
+# reasonable time. Each dimension is instead pre-aggregated per patient in its own
+# subquery (one row per patient, labels concatenated) and the three aggregates are
+# then joined on ?patient -- linear instead of combinatorial.
+SELECT ?patient ?gender ?ageCategory ?symptoms ?diagnoses ?medications
+WHERE {
+  ?patient a lc:Patient ;
+           lc:gender ?gender ;
+           lc:ageCategory ?ageCategory .
+
+  {
+    SELECT ?patient (GROUP_CONCAT(DISTINCT ?symptomLabel; separator="; ") AS ?symptoms)
+    WHERE {
+      ?patient lc:hasOnSetSymptom ?symptom .
+      ?symptom lc:symptomLabel ?symptomLabel .
+      FILTER(LANG(?symptomLabel) = "en")
+    }
+    GROUP BY ?patient
+  }
+  {
+    SELECT ?patient (GROUP_CONCAT(DISTINCT ?diagnosisLabel; separator="; ") AS ?diagnoses)
+    WHERE {
+      ?diagEvent a lc:IsDiagnosed ;
+                 lc:hasPatient ?patient ;
+                 lc:isDiagnosed ?diagnosis .
+      ?diagnosis lc:umlsLabel ?diagnosisLabel .
+    }
+    GROUP BY ?patient
+  }
+  {
+    SELECT ?patient (GROUP_CONCAT(DISTINCT ?medicationLabel; separator="; ") AS ?medications)
+    WHERE {
+      ?indEvent a lc:Indication ;
+                lc:hasPatient ?patient ;
+                lc:isIndicated ?medication .
+      ?medication lc:drugLabel ?medicationLabel .
+    }
+    GROUP BY ?patient
+  }
+}
+ORDER BY ?gender ?ageCategory ?patient

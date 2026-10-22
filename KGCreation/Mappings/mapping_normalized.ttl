@@ -1,0 +1,393 @@
+@prefix rr: <http://www.w3.org/ns/r2rml#> .
+@prefix rml: <http://semweb.mmlab.be/ns/rml#> .
+@prefix csvw: <http://www.w3.org/ns/csvw#> .
+@prefix ql: <http://semweb.mmlab.be/ns/ql#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix schema: <http://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix lc: <http://long-covid.eu/vocab/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
+<TM_Visit>
+    a rr:TriplesMap;
+    rml:logicalSource [ rml:source "Container_with_age_category.csv";
+                rml:referenceFormulation ql:CSV
+                ];
+    rr:subjectMap [
+        rr:template "http://long-covid.eu/entity/{PatientID}";
+        rr:class lc:Patient
+    ];
+    rr:predicateObjectMap [
+        rr:predicateMap [
+            rr:template "http://long-covid.eu/vocab/Visit-{Container Index}_Type";
+        ];
+        rr:objectMap [
+        rml:reference "Typ";
+        # rr:datatype xsd:string
+        ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicateMap [
+            rr:template "http://long-covid.eu/vocab/Visit-{Container Index}_AgeCat";
+        ];
+        rr:objectMap [
+        rml:reference "AgeCategory";
+        # rr:datatype xsd:string
+        ]
+    ].
+
+
+<TM_hasOnSetSymptoms>
+    a rr:TriplesMap;
+    rml:logicalSource [ rml:source "Patient-Questionnaire/onsetInfektSympSonstigListe.csv";
+                rml:referenceFormulation ql:CSV
+                ];
+    rr:subjectMap [
+        rr:template "http://long-covid.eu/entity/{PatientID}";
+        rr:class lc:Patient
+    ];
+    rr:predicateObjectMap [
+        rr:predicate lc:Symptoms;
+        rr:objectMap [
+        rml:reference "onsetKrankheitsbeginnInfektSympt";
+        # rr:datatype xsd:string
+        ]
+    ].
+
+
+<TM_PatientOnset>
+    a rr:TriplesMap;
+    rml:logicalSource [ rml:source "../data/export-2025-03-28-MECFSR_MLCR-CHARITECFC_MRI_CodesResolved/Onset.csv" ;
+                        rml:referenceFormulation ql:CSV ] ;
+    rr:subjectMap [
+        rr:template "http://long-covid.eu/entity/{PatientID}_LCPatient";
+        rr:class lc:Patient ];
+    rr:predicateObjectMap [
+        rr:predicate lc:onsetDate;
+        rr:objectMap [
+        rml:reference "onsetKrankheitsbeginnExakt";]
+        # rr:datatype xsd:dateTime ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicate lc:onsetDatePrecision;
+        rr:objectMap [
+        rml:reference "onsetKrankheitsbeginnBekannt";
+        # rr:datatype xsd:string
+        ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicate lc:onsetAge;
+        rr:objectMap [
+        rml:reference "onsetKrankheitsbeginnExaktAGEForVariable";
+        # rr:datatype xsd:decimal
+        ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicate lc:onsetCourse;
+        rr:objectMap [
+        rml:reference "onsetWieWarKrankheitsbeginn";
+        # rr:datatype xsd:string
+        ]
+    ].
+
+<TM_PatientOnsetTrigger>
+    a rr:TriplesMap;
+    rml:logicalSource [ rml:source "Metadata/onset_triggers_long.csv" ;
+                        rml:referenceFormulation ql:CSV ] ;
+    rr:subjectMap [
+        rr:template "http://long-covid.eu/entity/{PatientID}_LCPatient";
+        rr:class lc:Patient ];
+    rr:predicateObjectMap [
+        rr:predicate lc:hasTrigger;
+        rr:objectMap [
+        rml:reference "TriggerType"; ]
+        # rr:datatype xsd:string ]
+    ].
+
+
+<TM_PatientData>
+    a rr:TriplesMap;
+    rml:logicalSource [ rml:source "Personenvariablen_with_age_category.csv";
+                rml:referenceFormulation ql:CSV
+                ];
+    rr:subjectMap [
+        rr:template "http://long-covid.eu/entity/{PatientID}";
+        rr:class lc:Patient
+    ];
+    rr:predicateObjectMap [
+        rr:predicate lc:birthDate;
+        rr:objectMap [
+        rml:reference "Geburtsdatum";
+        rr:datatype xsd:dateTime
+        ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicate lc:ageAtFirstVisit;
+        rr:objectMap [
+        rml:reference "AlterBeiExport";
+        rr:datatype xsd:int
+        ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicate lc:ageCategory;
+        rr:objectMap [
+        rml:reference "AgeCategory";
+        rr:datatype xsd:string
+        ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicate lc:gender;
+        rr:objectMap [
+        rml:reference "Geschlecht";
+        rr:datatype xsd:string
+        ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicate prov:wasAttributedTo;
+        rr:objectMap [
+        rml:reference "Site";
+        rr:datatype xsd:string
+        ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicate lc:register;
+        rr:objectMap [
+        rml:reference "Register";
+        rr:datatype xsd:string
+        ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicate lc:registrationDate;
+        rr:objectMap [
+        rml:reference "Erfassungsdatum";
+        rr:datatype xsd:dateTime
+        ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicate lc:modifiedDate;
+        rr:objectMap [
+        rml:reference "Geaendert am";
+        rr:datatype xsd:dateTime
+        ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicate lc:recordLinkage;
+        rr:objectMap [
+        rml:reference "RecordLinkage";
+        rr:datatype xsd:string
+        ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicate lc:psnproben;
+        rr:objectMap [
+        rml:reference "PSNProben";
+        rr:datatype xsd:string
+        ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicate lc:clinic_internal_patientID;
+        rr:objectMap [
+        rml:reference "Klinikinterne Patienten-ID";
+        rr:datatype xsd:string
+        ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicate lc:otherID;
+        rr:objectMap [
+        rml:reference "Sonstige-ID";
+        rr:datatype xsd:string
+        ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicate lc:studienID;
+        rr:objectMap [
+        rml:reference "zusaetzliche Studien-ID";
+        rr:datatype xsd:string
+        ]
+    ].
+
+
+<TM_answered_visits>
+    a rr:TriplesMap;
+    rml:logicalSource [ rml:source "Questions&Answers_visits.csv";
+                rml:referenceFormulation ql:CSV
+                ];
+    rr:subjectMap [
+        rr:template "http://long-covid.eu/entity/{PatientID}";
+        rr:class lc:Patient
+    ];
+    rr:predicateObjectMap [
+        rr:predicateMap [
+            rr:template "http://long-covid.eu/vocab/Visit-{VisitOrder}_Questionnaire-{idQuestionnaire}_Question-{field}_Answer";
+            ];
+        rr:objectMap [
+        rr:template "{code}_{Meaning (de)}";
+        rr:termType rr:Literal;
+        ]
+    ].
+
+
+<TM_answered>
+    a rr:TriplesMap;
+    rml:logicalSource [ rml:source "Questions&Answers.csv";
+                rml:referenceFormulation ql:CSV
+                ];
+    rr:subjectMap [
+        rr:template "http://long-covid.eu/entity/{PatientID}";
+        rr:class lc:Patient
+    ];
+    rr:predicateObjectMap [
+        rr:predicateMap [
+            rr:template "http://long-covid.eu/vocab/Questionnaire-{idQuestionnaire}_Question-{field}_Answer";
+            ];
+        rr:objectMap [
+        rr:template "{code}_{Meaning (de)}";
+        rr:termType rr:Literal;
+        ]
+    ].
+
+
+<TM_Indication>
+    a rr:TriplesMap;
+    rml:logicalSource [ rml:source "Patient-Questionnaire/medMedikamentenList.csv";
+                rml:referenceFormulation ql:CSV;
+                rml:iterator "$";
+                ];
+    rr:subjectMap [
+        rr:template "http://long-covid.eu/entity/{PatientID}";
+        rr:class lc:Patient
+    ];
+    rr:predicateObjectMap [
+        rr:predicateMap [
+            rr:template "http://long-covid.eu/vocab/Visit-{Container Index}_Medicament";
+            ];
+        rr:objectMap [
+        rml:reference "medMedikamente";
+        # rr:datatype xsd:string
+        ]
+    ].
+
+
+<TM_isDiagnosed>
+    a rr:TriplesMap;
+    rml:logicalSource [ rml:source "Patient-Questionnaire/DiaBTICDselection.csv";
+                rml:referenceFormulation ql:CSV
+                ];
+    rr:subjectMap [
+        rr:template "http://long-covid.eu/entity/{PatientID}";
+        rr:class lc:Patient
+    ];
+    rr:predicateObjectMap [
+        rr:predicateMap [
+        rr:template "http://long-covid.eu/vocab/Visit-{Container Index}_Diagnosis";
+        ];
+        rr:objectMap [
+        rr:template "http://long-covid.eu/entity/{DiaBICDcode}"
+        ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicateMap [
+        rr:template "http://long-covid.eu/vocab/Visit-{Container Index}_Diagnosis-{DiaBICDcode}_Status";
+        ];
+        rr:objectMap [
+        rr:template "http://long-covid.eu/entity/{DiaBStatusDiagnose}"
+        ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicateMap [
+        rr:template "http://long-covid.eu/vocab/Visit-{Container Index}_Diagnosis-{DiaBICDcode}_SupplementStatus";
+        ];
+        rr:objectMap [
+        rr:template "http://long-covid.eu/entity/{DiaBErgaenzungStatusDiagnose}"
+        ]
+    ].
+    
+
+<TM_DiagQualifierStatus>
+    a rr:TriplesMap;
+    rml:logicalSource [ rml:source "Patient-Questionnaire/DiagnoseBekannt.csv";
+                rml:referenceFormulation ql:CSV
+                ];
+    rr:subjectMap [
+        rr:template "http://long-covid.eu/entity/{PatientID}";
+        rr:class lc:Patient
+    ];
+    rr:predicateObjectMap [
+        rr:predicateMap [
+        rr:template "http://long-covid.eu/vocab/Visit-{Container Index}_StatusDiagnoseG933";
+        ];
+        rr:objectMap [
+        rml:reference "DiaBStatusDiagnoseG933";
+        # rr:datatype xsd:string
+        ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicateMap [
+        rr:template "http://long-covid.eu/vocab/Visit-{Container Index}_SupplementStatusDiagnoseG933";
+        ];
+        rr:objectMap [
+        rml:reference "DiaBErgaenzungStatusDiagnoseG933";
+        # rr:datatype xsd:string
+        ]
+    ].
+
+
+<TM_QuestionnaireCategory>
+    a rr:TriplesMap;
+    rml:logicalSource [ rml:source "Questions&Answers_categories.csv";
+                rml:referenceFormulation ql:CSV
+                ];
+    rr:subjectMap [
+        rr:template "http://long-covid.eu/entity/{PatientID}";
+        rr:class lc:Patient
+    ];
+    rr:predicateObjectMap [
+        rr:predicateMap [
+        rr:template "http://long-covid.eu/vocab/Questionnaire-{idQuestionnaire}_Category";
+        ];
+        rr:objectMap [
+        rml:reference "Category";
+        # rr:datatype xsd:string
+        ]
+    ].
+
+
+<TM_QuestionnaireCategory_visits>
+    a rr:TriplesMap;
+    rml:logicalSource [ rml:source "Questions&Answers_visits_categories.csv";
+                rml:referenceFormulation ql:CSV
+                ];
+    rr:subjectMap [
+        rr:template "http://long-covid.eu/entity/{PatientID}";
+        rr:class lc:Patient
+    ];
+    rr:predicateObjectMap [
+        rr:predicateMap [
+        rr:template "http://long-covid.eu/vocab/Visit-{VisitOrder}_Questionnaire-{idQuestionnaire}_Category";
+        ];
+        rr:objectMap [
+        rml:reference "Category";
+        # rr:datatype xsd:string
+        ]
+    ].
+
+
+<TM_IndicationTreatment>
+    a rr:TriplesMap;
+    rml:logicalSource [ rml:source "IndicationTreatment.csv";
+                rml:referenceFormulation ql:CSV
+                ];
+    rr:subjectMap [
+        rr:template "http://long-covid.eu/entity/{PatientID}";
+        rr:class lc:Patient
+    ];
+    rr:predicateObjectMap [
+        rr:predicateMap [
+        rr:template "http://long-covid.eu/vocab/Visit-{Container Index}_hasTreatment";
+        ];
+        rr:objectMap [
+        rr:template "http://long-covid.eu/entity/{TreatmentID}"
+        ]
+    ].

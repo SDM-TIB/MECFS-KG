@@ -1,0 +1,38 @@
+@prefix sh:  <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix lc:  <http://long-covid.eu/vocab/> .
+@prefix ent: <http://long-covid.eu/entity/> .
+
+lc:SF36AnswerShape
+    a sh:NodeShape ;
+    sh:target [
+        a sh:SPARQLTarget ;
+        sh:select """
+            PREFIX lc:  <http://long-covid.eu/vocab/>
+            PREFIX ent: <http://long-covid.eu/entity/>
+            SELECT ?this WHERE {
+                ?this a lc:Answered ;
+                      lc:hasQuestion ?question .
+                FILTER (?question IN (
+                    ent:SF36scoreD1KoerpFunk_Question,
+                    ent:SF36scoreD2KoerpRolle_Question,
+                    ent:SF36scoreD3EmoRolle_Question,
+                    ent:SF36scoreD4Vital_Question,
+                    ent:SF36scoreD5PhysWohl_Question,
+                    ent:SF36scoreD6SozFunk_Question,
+                    ent:SF36scoreD7KoerpSchmerz_Question,
+                    ent:SF36scoreD8AlgGes_Question,
+                    ent:SF36scoreD9VeraendGes_Question,
+                    ent:SF36scoreD10KoerpSummS_Question,
+                    ent:SF36scoreD11PhysSummS_Question
+                ))
+            }
+        """ ;
+    ] ;
+    sh:property [
+        sh:path ( lc:hasAnswerCode [ sh:inversePath lc:hasAnswerCode ] lc:answerLabel ) ;
+        sh:datatype xsd:decimal ;
+        sh:minInclusive 0 ;
+        sh:maxInclusive 100 ;
+        sh:message "SF-36 score must be a number between 0 and 100." ;
+    ] .

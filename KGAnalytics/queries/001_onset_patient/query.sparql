@@ -1,0 +1,18 @@
+PREFIX lc:   <http://long-covid.eu/vocab/>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+
+# Q1 — Patient onset characterization (demographics + onset info)
+SELECT DISTINCT ?patient ?gender ?ageCategory ?ageAtFirstVisit
+                ?onsetDate ?onsetAge ?onsetCourse ?statusDiagnoseG933
+WHERE {
+    ?patient a lc:Patient .
+    ?patient lc:onsetDate ?onsetDate .
+    ?patient lc:ageCategory ?ageCategory .
+    ?patient lc:ageAtFirstVisit ?ageAtFirstVisit .
+    ?patient lc:onsetAge ?onsetAge .
+    ?patient lc:onsetCourse ?onsetCourse .
+    ?patient lc:gender ?gender .
+    ?patient lc:statusDiagnoseG933 ?statusDiagnoseG933 .
+}

@@ -1,0 +1,15 @@
+PREFIX lc: <http://long-covid.eu/vocab/>
+PREFIX ent: <http://long-covid.eu/entity/>
+
+# Patients with Depressed Mood, F32.0 Diagnosis, and DB00370 Drug
+select ?patient ?visit ?treatment where {
+    ?indication a lc:Indication .
+    ?patient a lc:Patient .
+    ?indication lc:hasPatient ?patient .
+    ?indication lc:hasTreatment ?treatment .
+    ?indication lc:hasVisit ?visit .
+    ?indication lc:isIndicated ent:DB00370 .
+    ?patient    lc:hasOnSetSymptom  ent:C0344315 .
+    ?IsDiagnosed lc:hasVisit ?visit .
+    ?IsDiagnosed lc:isDiagnosed ent:F32.0 .
+}

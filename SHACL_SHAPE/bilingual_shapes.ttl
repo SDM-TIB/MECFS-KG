@@ -1,0 +1,132 @@
+@prefix sh:     <http://www.w3.org/ns/shacl#> .
+@prefix xsd:    <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs:   <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix lc:     <http://long-covid.eu/vocab/> .
+@prefix lcS:    <http://long-covid.eu/shapes/> .
+
+#  lc:Diagnosis — translation quality checks
+
+lcS:DiagnosisTranslationShape
+    a sh:NodeShape ;
+    sh:targetClass lc:Diagnosis ;
+
+    # Exactly one German label
+    sh:property [
+        sh:path     rdfs:label ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:datatype xsd:string ;
+        sh:message  "lc:Diagnosis must have exactly one rdfs:label (German ICD label)." ;
+    ] ;
+
+    # Exactly one English UMLS label
+    sh:property [
+        sh:path     lc:umlsLabel ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:datatype xsd:string ;
+        sh:message  "lc:Diagnosis must have exactly one lc:umlsLabel (English UMLS label)." ;
+    ] .
+
+
+#  lc:Symptoms — translation quality checks
+#    lc:symptomLabel@de,en <= label_de,label_en   (can be many per language)
+#    rdfs:label   <= umls_label
+
+lcS:SymptomsTranslationShape
+    a sh:NodeShape ;
+    sh:targetClass lc:Symptoms ;
+
+    # At least one German lc:symptomLabel (@de)
+    sh:property [
+        sh:path                  lc:symptomLabel ;
+        sh:qualifiedMinCount     1 ;
+        sh:qualifiedValueShape   [ sh:languageIn ("de") ] ;
+        sh:message               "lc:Symptoms must have at least one lc:symptomLabel with language tag @de." ;
+    ] ;
+
+    # At least one English lc:symptomLabel (@en)
+    sh:property [
+        sh:path                  lc:symptomLabel ;
+        sh:qualifiedMinCount     1 ;
+        sh:qualifiedValueShape   [ sh:languageIn ("en") ] ;
+        sh:message               "lc:Symptoms must have at least one lc:symptomLabel with language tag @en." ;
+    ] ;
+
+    # Exactly one UMLS rdfs:label (English, no language tag)
+    sh:property [
+        sh:path     rdfs:label ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:datatype xsd:string ;
+        sh:message  "lc:Symptoms must have exactly one rdfs:label (UMLS English label)." ;
+    ] .
+
+
+#  lc:Medication — translation quality checks
+
+lcS:MedicationTranslationShape
+    a sh:NodeShape ;
+    sh:targetClass lc:Medication ;
+    
+    # At least one German lc:drugName (@de)
+    sh:property [
+        sh:path                  lc:drugName ;
+        sh:qualifiedMinCount     1 ;
+        sh:qualifiedValueShape   [ sh:languageIn ("de") ] ;
+        sh:message               "lc:Medication must have at least one lc:drugName with language tag @de" ;
+    ] ;
+
+    # At least one English lc:drugName (@en)
+    sh:property [
+        sh:path                  lc:drugName ;
+        sh:qualifiedMinCount     1 ;
+        sh:qualifiedValueShape   [ sh:languageIn ("en") ] ;
+        sh:message               "lc:Medication must have at least one lc:drugName with language tag @en." ;
+    ] .
+    
+    
+#  lc:Answer — translation quality checks
+ 
+lcS:AnswerTranslationShape
+    a sh:NodeShape ;
+    sh:targetClass lc:Answer ;
+ 
+    # At least one English lc:answerLabel (@en)
+    sh:property [
+        sh:path                  lc:answerLabel ;
+        sh:qualifiedMinCount     1 ;
+        sh:qualifiedValueShape   [ sh:languageIn ("en") ] ;
+        sh:message               "lc:Answer must have at least one lc:answerLabel with language tag @en." ;
+    ] ;
+ 
+    # At least one German lc:answerLabel (@de)
+    sh:property [
+        sh:path                  lc:answerLabel ;
+        sh:qualifiedMinCount     1 ;
+        sh:qualifiedValueShape   [ sh:languageIn ("de") ] ;
+        sh:message               "lc:Answer must have at least one lc:answerLabel with language tag @de." ;
+    ] .
+ 
+ 
+#  lc:Question — translation quality checks
+ 
+lcS:QuestionTranslationShape
+    a sh:NodeShape ;
+    sh:targetClass lc:Question ;
+ 
+    # At least one English lc:questionLabel (@en)
+    sh:property [
+        sh:path                  lc:questionLabel ;
+        sh:qualifiedMinCount     1 ;
+        sh:qualifiedValueShape   [ sh:languageIn ("en") ] ;
+        sh:message               "lc:Question must have at least one lc:questionLabel with language tag @en." ;
+    ] ;
+ 
+    # At least one German lc:questionLabel (@de)
+    sh:property [
+        sh:path                  lc:questionLabel ;
+        sh:qualifiedMinCount     1 ;
+        sh:qualifiedValueShape   [ sh:languageIn ("de") ] ;
+        sh:message               "lc:Question must have at least one lc:questionLabel with language tag @de." ;
+    ] .

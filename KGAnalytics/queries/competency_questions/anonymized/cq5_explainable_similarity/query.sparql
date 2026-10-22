@@ -1,0 +1,43 @@
+PREFIX lc: <http://long-covid.eu/vocab/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+# CQ5 - Which semantic paths explain the similarity between two patients through
+# shared symptoms, diagnoses, or treatments?
+#
+# The original query already filtered on a shared symptom (?symptom1 = ?symptom2)
+# but never actually compared diagnosis/medication between the two patients, even
+# though the CQ text claims a multi-dimension explanation. Fixed the reified
+# diagnosis/medication direction (lc:IsDiagnosed / lc:Indication joined via
+# lc:hasPatient) and included two ASK-style EXISTS checks so each returned pair also
+# states whether it also shares a diagnosis and/or a medication -- giving a
+# genuine multi-path explanation (symptom is the required anchor; diagnosis/
+# medication overlap is surfaced, not required). The shared-symptom self-join is
+# pre-limited in its own subquery for tractability, the same fix applied to CQ4.
+SELECT ?patient1 ?patient2 ?sharedSymptomLabel ?alsoSharesDiagnosis ?alsoSharesMedication
+WHERE {
+  {
+    SELECT ?patient1 ?patient2 ?symptom WHERE {
+      ?patient1 lc:hasOnSetSymptom ?symptom .
+      ?patient2 lc:hasOnSetSymptom ?symptom .
+      FILTER(STR(?patient1) < STR(?patient2))
+    }
+    LIMIT 100
+  }
+  ?symptom lc:symptomLabel ?sharedSymptomLabel .
+  FILTER(LANG(?sharedSymptomLabel) = "en")
+
+  BIND(
+    EXISTS {
+      ?ev1 a lc:IsDiagnosed ; lc:hasPatient ?patient1 ; lc:isDiagnosed ?diagnosis .
+      ?ev2 a lc:IsDiagnosed ; lc:hasPatient ?patient2 ; lc:isDiagnosed ?diagnosis .
+    } AS ?alsoSharesDiagnosis
+  )
+  BIND(
+    EXISTS {
+      ?ind1 a lc:Indication ; lc:hasPatient ?patient1 ; lc:isIndicated ?medication .
+      ?ind2 a lc:Indication ; lc:hasPatient ?patient2 ; lc:isIndicated ?medication .
+    } AS ?alsoSharesMedication
+  )
+}
+ORDER BY ?patient1 ?patient2

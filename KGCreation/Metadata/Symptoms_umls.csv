@@ -1,0 +1,131 @@
+label_de,label_en,cui,umls_label
+Kopfschmerzen,headache,C0018681,Headache
+Gliederschmerzen,body ache,C0281856,Generalized aches and pains
+Erkältungssymptome (nicht genauer spezifiziert),Cold symptoms (not specified),C0863093,Cold symptoms
+Belastungsabhängiges Herzklopfen,Exercise-induced palpitations,C4727920,Exercise induced palpitation
+Peritonsillarabszess,Peritonsillar abscess,C0031157,Peritonsillar Abscess
+Hepatomegalie,Hepatomegaly,C0019209,Hepatomegaly
+Schüttelfrost,chills,C0085593,Chills
+Nackenschmerzen,neck pain,C0007859,Neck Pain
+Rhinitis,Rhinitis,C0035455,Rhinitis
+Rückenschmerzen,back pain,C0004604,Back Pain
+Gewichtsverlust,weight loss,C1262477,Weight Loss
+Konzentrationseinschränkungen,concentration limitations,C0424099,limited concentration
+Muskelzittern,muscle tremors,C0235082,"Tremor, Muscle"
+orthostatische Dysregulation,orthostatische Dysregulation,C3203485,Orthostatic dysregulation
+Dispnoe,Dyspnea,C0013404,Dyspnea
+Schmerzen Brust,Chest pain,C0008031,Chest pain
+Schwindel,dizziness,C0012833,Dizziness
+Apathie,Apathy,C0085632,Apathy
+Schnupfen,runny nose,C1260880,Rhinorrhea
+Husten,cough,C0010200,Coughing
+Kurzatmigkeit,shortness of breath,C0013404,Dyspnea
+Appetitlosigkeit,loss of appetite,C1971624,Loss of appetite (finding)
+Muskelschmerzen,muscle pain,C0231528,Myalgia
+Augenschmerzen,eye pain,C0151827,Eye pain
+Übelkeit,nausea,C0027497,Nausea
+Schlafprobleme,sleep problems,C0700201,Dyssomnias
+Konjunktivitis,Conjunctivitis,C0009763,Conjunctivitis
+Hämaturie,hematuria,C0018965,Hematuria
+Geräuschempfindlichkeit,noise sensitivity,C5848378,Auditory sensitivity
+Schluckunfähigkeit,dysphagia,C0011168,Deglutition Disorders
+Kieferklemme,jaw clamp,C0041105,Trismus
+Sensibilitätsstörungen,sensory disturbances,C0152027,Sensory Disorders
+Herzrasen,palpitations,C0030252,Palpitations
+Gewichtszunahme,weight gain,C0043094,Weight Gain
+periorbitale Ödeme,periorbital edema,C0151205,Periorbital edema
+subfebrile Temperatur,subfebrile temperature,C4324354,Subfebrile
+Tonsillitis,Tonsillitis,C0040425,Tonsillitis
+Gelenkschmerzen,joint pain,C0003862,Arthralgia
+Nachtschweiß,night sweats,C0028081,Night sweats
+Haarausfall,hair loss,C0002170,Alopecia
+Otitis media,Otitis media,C0029882,Otitis Media
+Synkope,Syncope,C0039070,Syncope
+Bauchschmerzen,abdominal pain,C0000737,Abdominal Pain
+Kreislaufdysregulation,circulatory dysregulation,C3203485,Orthostatic dysregulation
+Engegefühl in der Brust,tightness in the chest,C0232292,Chest tightness
+Lichtempfindlichkeit,light sensitivity,C0085636,Photophobia
+Schmerzen beim Atmen,Pain when breathing,C0423729,Chest pain on breathing
+Bewusstseinsverlust und/oder Blackout,Loss of consciousness and/or blackout,C0041657,Unconscious State
+Erbrechen,vomiting,C0042963,Vomiting
+Druchfall,Diarrhea,C0011991,Diarrhea
+Benommenheit,light-headedness,C0220870,Lightheadedness
+Verlust des Geschmackssinns,loss of taste,C2364111,Ageusia
+Kurzatmigkeit / Atemnot in Ruhe,Shortness of breath / difficulty breathing at rest,C0743330,Rest Dyspnea
+Herzpochen,heart palpitations,C0030252,Palpitations
+Verlust des Geruchssinns,loss of sense of smell,C0003126,Anosmia
+Veränderter Geschmackssinn,Altered sense of taste,C0013378,Dysgeusia
+Kurzatmigkeit / Atemnot bei Belastung,Shortness of breath / difficulty breathing during exertion,C0231807,Dyspnea on exertion
+Taubheitsgefühl,numbness,C0028643,Numbness
+Ohrenschmerzen,earache,C0013456,Earache
+Veränderter Geruchssinn,Altered sense of smell,C1510410,Sense of smell altered
+Atemunabhängige Brustschmerzen,Breast pain unrelated to breathing,C0008031,Chest Pain
+"""COVID-Zehen"" (violett, rosa, bläulich)",COVID toes,C5419463,Pseudo-chilblains on toes
+verminderte Belastbarkeit,reduced resilience,C4060541,Impaired resilience
+Fieber,fever,C0015967,Fever
+Fatigue,Fatigue,C0015672,Fatigue
+Halsschmerzen,sore throat,C0242429,Sore Throat
+Lymphknotenschwellung,swollen lymph nodes,C4282165,Swollen Lymph Node
+gastroenterologische Symptome,gastroenterological symptoms,C0426576,Gastrointestinal symptom
+dermatologische Symptome,dermatological symptoms,C0037274,Dermatologic disorders
+pulmologische Symptome,pulmonary symptoms,C0037090,"Signs and Symptoms, Respiratory"
+Splenomegalie,Splenomegaly,C0038002,Splenomegaly
+Konzentrationsstörung,concentration disorder,C5441786,Impaired concentration
+Bindehautentzündung/ -rötung,Conjunctivitis/redness,C0009763,Conjunctivitis
+Kribbeln,tingling,C2242996,Has tingling sensation
+Durchfall,diarrhea,C0011991,Diarrhea
+Migräne mit Sehausfall,Migraine with visual disturbances,C0154723,Migraine with aura
+Vergesslichkeit,forgetfulness,C0542476,Forgetful
+geschwollene Zunge,swollen tongue,C0236068,Tongue swelling
+Hautausschlag,skin rash,C5779628,Skin rash
+Lungenschmerzen,lung pain,C3805066,Pulmonary pain
+Brain fog,Brain fog,C5828618,long COVID brain fog
+Lungenentzündung,pneumonia,C0032285,Pneumonia
+Kraftlosigkeit,weakness,C0004093,Asthenia
+veränderter Visus,altered visual acuity,C3277708,Altered visual acuity
+Durchblutungsstörungen,circulatory disorders,C0728936,Disorder of circulatory system
+starker Pulsanstieg,sharp increase in pulse rate,C0039231,Tachycardia
+Blässe,paleness,C0241137,Pallor of skin
+heiße Fußsohlen,hot soles of the feet,C0857326,Hot feeling in feet
+Polydipsie,polydipsia,C0085602,Polydipsia
+Polyurie,polyuria,C0032617,Polyuria
+Bewegungsunfähigkeit Fuß,Immobility of the foot,C0562000,Unable to move foot
+Doppelbilder,double images,C0012569,Diplopia
+Haut schält sich an Händen und Füßen,Skin peeling on hands and feet,C0237849,Peeling of skin
+Herzstechen,heartache,C0423636,Cardiac pain
+Exsikkose,dehydration,C0011175,Dehydration
+schmerzhafte Augenbewegungen,painful eye movements,C2721644,Painful eye movement
+Tremor,Tremor,C0040822,Tremor
+Gedächtnisprobleme,memory problems,C0542476,Forgetful
+Myocarditis,Myocarditis,C0027059,Myocarditis
+Schweregefühl Gliedmaßen,Heaviness in the limbs,C0235721,Heaviness in limbs
+Wortfindungsstörungen,word-finding difficulties,C0454643,Word finding difficulty (disorder)
+Lärmempfindlichkeit,noise sensitivity,C5848378,Auditory sensitivity
+Schweissausbrüche,sweating,C0038990,Sweating
+Hitzeunverträglichkeit,heat intolerance,C0231274,Intolerant of heat
+Grippegefühl/ Krankheitsgefühl,Flu-like symptoms/ feeling ill,C4553950,Flu Like Symptoms
+Nahrungsmittelunverträglichkeit,food intolerance,C0149696,Food intolerance (disorder)
+Migräne,migraine,C0149931,Migraine Disorders
+Gelenkergüsse,joint effusions,C1253936,Hydrarthrosis
+Augenlidschwellung,eyelid swelling,C0560024,Swelling of eyelid
+Leistungsminderung,reduction in performance,C2130179,decreased functioning ability
+Zahnschmerzen,toothache,C0040460,Toothache
+Kieferschmerzen,jaw pain,C0236000,Jaw pain
+Lähmung,paralysis,C0522224,Paralysed
+Dyspnoe,Dyspnea,C0013404,Dyspnea
+Müdigkeit,fatigue,C0015672,Fatigue
+erhöhtes Schlafbedürfnis,increased need for sleep,C5780526,Increased need for sleep
+Ohrenrauschen,tinnitus,C0040264,Tinnitus
+Muskelschwäche,muscle weakness,C0151786,Muscle Weakness
+Nesselsucht,hives,C0042109,Urticaria
+Ptosis,Ptosis,C0033377,Ptosis
+Pollakisurie,Pollakisuria,C0042023,Increased frequency of micturition
+Sodbrennen,heartburn,C0018834,Heartburn
+Bluthusten,hemoptysis,C0019079,Hemoptysis
+Temperaturregulationsstörung,thermoregulatory disorder,C2364040,Impaired Thermoregulation
+Koordinationsstörungen,coordination disorder,C0563243,Coordination problem
+Abgeschlagenheit,fatigue,C0015672,Fatigue
+Angst,anxiety,C0003467,Anxiety
+Gedrückte Stimmung,depressed mood,C0344315,Depressed mood
+Abduzensparese,Abducens palsy,C4551519,Abducens Nerve Palsy
+Halluzinationen,Hallucinations,C0018524,Hallucinations

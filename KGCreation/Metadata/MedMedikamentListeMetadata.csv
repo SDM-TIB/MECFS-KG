@@ -1,0 +1,284 @@
+drugbank_id,drugbankLabel,name,label_de
+DB00005,Etanercept,etanercept,Etanercept
+DB00046,Insulin lispro,insulin lispro,Insulin lispro (Humalog)
+DB00047,Insulin glargine,insulin glargine,Insulin glargin (Lantus)
+DB00051,Adalimumab,adalimumab,Adalimumab
+DB00052,Somatotropin,somatropin,Somatropin
+DB00085,Pancrelipase,pancreatin,Pankreatin
+DB00158,Folic acid,folic acid,Folsäure
+DB00163,Vitamin E,vitamin e,Vitamin E
+DB00166,Lipoic acid,alpha-lipoic acid,alpha-Liponsäure
+DB00175,Pravastatin,pravastatin,Pravastatin
+DB00178,Ramipril,ramipril,Ramipril (Delix)
+DB00186,Lorazepam,lorazepam,Lorazepam (Tavor)
+DB00193,Tramadol,tramadol,Tramadol
+DB00207,Azithromycin,azithromycin,Azithromycin
+DB00211,Midodrine,midodrine,Midodrin
+DB00213,Pantoprazole,pantoprazole,Pantoprazol
+DB00215,Citalopram,citalopram,Citalopram (SSRI)
+DB00216,Eletriptan,eletriptan,Eletriptan
+DB00227,Lovastatin,lovastatin,Lovastatin
+DB00230,Pregabalin,pregabalin,Pregabalin
+DB00252,Phenytoin,phenytoin,Phenytoin
+DB00254,Doxycycline,doxycycline,Doxycyclin
+DB00264,Metoprolol,metoprolol,Metoprolol
+DB00273,Topiramate,topiramate,Topiramat
+DB00281,Lidocaine,lidocaine,Lidocain (Klasse 1b)
+DB00285,Venlafaxine,venlafaxine,Venlafaxin (SSNRI)
+DB00289,Atomoxetine,atomoxetine,Atomoxetin
+DB00301,Flucloxacillin,flucloxacillin,Flucloxacillin
+DB00302,Tranexamic acid,tranexamic acid,Tranexamsäure
+DB00304,Desogestrel,desogestrel,Desogestrel
+DB00313,Valproic acid,valproate,Valproat
+DB00315,Zolmitriptan,zolmitriptan,Zolmitriptan
+DB00316,Acetaminophen,paracetamol,Paracetamol (Nicht-Opioide)
+DB00318,Codeine,codeine,Codein
+DB00321,Amitriptyline,amitriptyline,Amitriptylin (TZA)
+DB00327,Hydromorphone,hydromorphone,Hydromorphon (Opioid)
+DB00328,Indomethacin,indomethacin,Indometacin (NSAR)
+DB00331,Metformin,metformin,Metformin
+DB00335,Atenolol,atenolol,Atenolol
+DB00338,Omeprazole,omeprazole,Omeprazol
+DB00341,Cetirizine,cetirizine,Cetirizin
+DB00359,Sulfadiazine,sulfadiazine,Sulfadiazin
+DB00367,Levonorgestrel,levonorgestrel,Levonorgestrel
+DB00370,Mirtazapine,mirtazapine,Mirtazapin (NaSSA)
+DB00381,Amlodipine,amlodipine,Amlodipin
+DB00389,Carbimazole,carbimazole,Carbimazol
+DB00390,Digoxin,digoxin,Digoxin (Lanicor)
+DB00396,Progesterone,progesterone,Progesteron
+DB00417,Phenoxymethylpenicillin,penicillin v,Penicillin V
+DB00421,Spironolactone,spironolactone,Spironolacton
+DB00422,Methylphenidate,methylphenidate,Methylphenidat
+DB00438,Ceftazidime,ceftazidime,Ceftazidim
+DB00443,Betamethasone,betamethasone,Bethamethason
+DB00451,Levothyroxine,l-thyroxine,L-Thyroxin (T4)
+DB00451,Levothyroxine,levothyroxine,Levothyroxin (T3)
+DB00451,Levothyroxine,thyroxine,l thyroxin
+DB00455,Loratadine,loratadine,Loratadin
+DB00471,Montelukast,montelukast,Montelukast
+DB00472,Fluoxetine,fluoxetine,Fluoxetin (SSRI)
+DB00476,Duloxetine,duloxetine,duloxetin
+DB00482,Celecoxib,celecoxib,Celecoxib
+DB00493,Cefotaxime,cefotaxime,Cefotaxim
+DB00502,Haloperidol,haloperidol,Haloperidol (Haldol)
+DB00512,Vancomycin,vancomycin,Vancomycin
+DB00518,Albendazole,albendazole,Albendazol
+DB00531,Cyclophosphamide,cyclophosphamide,Cyclophosphamid
+DB00537,Ciprofloxacin,ciprofloxacin,Ciprofloxacin
+DB00542,Benazepril,benazepril,Benazapril
+DB00545,Pyridostigmine,pyridostigmine,Pyridostigmin
+DB00555,Lamotrigine,lamotrigine,Lamotrigin
+DB00563,Methotrexate,methotrexate,Methotrexat
+DB00564,Carbamazepine,carbamazepine,Carbamazepin
+DB00569,Fondaparinux,fondaparinux,Fondaparinux (Arixtra)
+DB00571,Propranolol,propranolol,Propranolol (Klasse 2)
+DB00586,Diclofenac,diclofenac,Diclofenac (NSAR) (Voltaren)
+DB00593,Ethosuximide,ethosuximide,Ethosuximid
+DB00612,Bisoprolol,bisoprolol,Bisoprolol
+DB00641,Simvastatin,simvastatin,Simvastatin
+DB00656,Trazodone,trazodone,Trazodon
+DB00661,Verapamil,verapamil,Verapamil (Klasse 4)
+DB00669,Sumatriptan,sumatriptan,Sumatriptan
+DB00683,Midazolam,midazolam,Midazolam (Dormicum)
+DB00687,Fludrocortisone,fludrocortisone,Fludrocortison
+DB00695,Furosemide,furosemide,Furosemid (Lasix)
+DB00700,Eplerenone,eplerenone,Eplerenon
+DB00700,Eplerenone,eplerenone,Epleronon
+DB00704,Naltrexone,naltrexone,Naltrexon
+DB00726,Trimipramine,trimipramine,Trimipramin (TZA)
+DB00726,Trimipramine,trimipramine,Trimipramin
+DB00787,Aciclovir,aciclovir,Aciclovir
+DB06594,Agomelatine,agomelatine,Agomelatin
+DB14488,Ferrous gluconate,iron gluconate,Eisen-II-Gluconat
+DB04841,Flunarizine,Flunarizine,Flunarizin
+DB00140,Riboflavin,Riboflavin,Migravent
+DB16691,Nirmatrelvir,nirmatrelvir_ritonavir,Nirmatrelvir/Ritonavir
+DB00503,Ritonavir,nirmatrelvir_ritonavir,Nirmatrelvir/Ritonavir
+DB09512,Simethicone,Simethicone,Simeticon
+DB01593,Zinc,Zinc,Zink
+DB00394,Beclomethasone dipropionate,beclometason/formoterol,Beclometason/ Formoterol
+DB00983,Formoterol,beclometason/formoterol,Beclometason/ Formoterol
+DB00734,Risperidone,risperidone,Risperidon
+DB00736,Esomeprazole,esomeprazole,Esomeprazol
+DB00741,Hydrocortisone,hydrocortisone,Hydrokortison
+DB00752,Tranylcypromine,tranylcypromine,Tranylcypromin (MAO-Hemmer)
+DB00758,Clopidogrel,clopidogrel,Clopidogrel (Plavix)
+DB00763,Methimazole,thiamazole,Thiamazol
+DB00764,Mometasone,mometasone,Mometason
+DB00784,Mefenamic acid,mefenamic acid,Mefenaminsäure (Parkemed)
+DB00788,Naproxen,naproxen,Naproxen (NSAR)
+DB00798,Gentamicin,gentamicin,Gentamixin
+DB00829,Diazepam,diazepam,Diazepam (Valium)
+DB00833,Cefaclor,cefaclor,Cefaclor
+DB00836,Loperamide,loperamide,Loperamid
+DB00860,Prednisolone,prednisolone,Prednisolon (Decortin H)
+DB00863,Ranitidine,ranitidine,Ranitidin
+DB00881,Quinapril,quinapril,Quinapril
+DB00897,Triazolam,triazolam,Triazolam (Halcyon)
+DB00904,Ondansetron,ondansetron,Ondansetron
+DB00911,Tinidazole,tinidazole,Tinidazol
+DB00918,Almotriptan,almotriptan,Almotriptan
+DB00920,Ketotifen,ketotifen,Ketotifen
+DB00927,Famotidine,famotidine,Famotidin
+DB00938,Salmeterol,salmeterol,Salmeterol
+DB00945,Acetylsalicylic acid,aspirin,Apirin
+DB00945,Acetylsalicylic acid,acetylsalicylic acid,Acetylsalicylsäure (NSAR) (Aspirin)
+DB00950,Fexofenadine,fexofenadine,Fexofenadin
+DB00952,Naratriptan,naratriptan,Naratriptan
+DB00953,Rizatriptan,rizatriptan,Rizatriptan
+DB00959,Methylprednisolone,methylprednisolone,Methylprednisolon
+DB00966,Telmisartan,telmisartan,telmisartan
+DB00967,Desloratadine,desloratadine,Desloratadin
+DB00973,Ezetimibe,ezetimibe,Ezetimib
+DB00977,Ethinylestradiol,ethinyl estradiol,Ethinylestradiol
+DB00982,Isotretinoin,isotretinoin,Isotretinoin (Roaccutane)
+DB00983,Formoterol,formoterol,Formoterol
+DB00985,Dimenhydrinate,dimenhydrinate,Dimenhydrinat (Vomex A)
+DB00996,Gabapentin,gabapentin,Gabapentin
+DB00998,Frovatriptan,frovatriptan,Frovatriptan
+DB00999,Hydrochlorothiazide,hydrochlorothiazide,Hydrochlorothiazid (Esidrix)
+DB01001,Albuterol,salbutamol,Salbutamol
+DB01003,Cromoglicic acid,cromoglicic acid,Cromoglicinsäure
+DB01016,Glyburide,glibenclamide,Glibenclamid
+DB01017,Minocycline,minocycline,Minozyklin
+DB01018,Guanfacine,guanfacine,Guanfacin
+DB01022,Phylloquinone,vitamin k,Vitamin K
+DB01050,Ibuprofen,ibuprofen,Ibuprofen (NSAR)
+DB01053,Benzylpenicillin,penicillin g,Penicillin G
+DB01060,Amoxicillin,amoxicillin,Amoxicillin
+DB01065,Melatonin,melatonin,Melatonin
+DB01069,Promethazine,promethazine,Promethazin
+DB01075,Diphenhydramine,diphenhydramine,Diphenhydramin
+DB01098,Rosuvastatin,rosuvastatin,Rosuvastatin
+DB01104,Sertraline,sertraline,Sertralin (SSRI)
+DB01109,Heparin,heparin,Heparin
+DB01112,Cefuroxime,cefuroxime,Cefuroxim
+DB01118,Amiodarone,amiodarone,Amiodaron (Klasse 3) (Cordarex)
+DB01137,Levofloxacin,levofloxacin,Levofloxacin
+DB01142,Doxepin,doxepin,Doxepin
+DB01171,Moclobemide,moclobemide,Moclobemid (MAO-Hemmer)
+DB01174,Phenobarbital,phenobarbital,Phenobarbital (Luminal)
+DB01175,Escitalopram,escitalopram,Escitalopram (SSRI)
+DB01184,Domperidone,domperidone,Domperidon
+DB01195,Flecainide,flecainide,Flecainid (Klasse 1)
+DB01198,Zopiclone,zopiclone,Zopiclon (Ximovan)
+DB01202,Levetiracetam,levetiracetam,Levetiracetam
+DB01211,Clarithromycin,clarithromycin,Clarithomycin
+DB01211,Clarithromycin,clarithromycin,Clarithromycin
+DB01212,Ceftriaxone,ceftriaxone,Ceftriaxon
+DB01222,Budesonide,budesonide,Budesonid
+DB01224,Quetiapine,quetiapine,Quetiapin
+DB01225,Enoxaparin,enoxaparin,Enoxaparin (Clexane)
+DB01233,Metoclopramide,metoclopramide,Metoclopramid (Paspertin)
+DB01234,Dexamethasone,dexamethasone,Dexamethason (Fortecortin)
+DB01238,Aripiprazole,aripiprazole,Aripiprazol
+DB01239,Chlorprothixene,chlorprothixene,Chlorprothixen
+DB01242,Clomipramine,clomipramine,Clomipramin (TZA)
+DB01255,Lisdexamfetamine,lisdexamfetamine,Lisdexamfetamin
+DB01261,Sitagliptin,sitagliptin,Sitagliptin (Januvia)
+DB01288,Fenoterol,fenoterol,Fenoterol
+DB01306,Insulin aspart,insulin aspart,Insulin aspart
+DB01323,St. John's Wort,st. john's wort,Johanniskraut
+DB01327,Cefazolin,cefazolin,Cefazolin
+DB01413,Cefepime,cefepime,Cefepim
+DB01416,Cefpodoxime,cefpodoxime,Cefpodoxim
+DB01576,Dextroamphetamine,dexamphetamine,Dexamphetamin
+DB01628,Etoricoxib,etoricoxib,Etoricoxib (NSAR)
+DB04665,Coumarin,coumarin,Cumarine (Marcumar)
+DB04861,Nebivolol,nebivolol,Nebivolol
+DB04918,Ceftobiprole,ceftobiprole,Ceftobiprol
+DB06204,Tapentadol,tapentadol,Tapentadol
+DB06228,Rivaroxaban,rivaroxaban,Rivaroxaban (Xarelto)
+DB06605,Apixaban,apixaban,Apixaban
+DB06655,Liraglutide,liraglutide,Liraglutid (Victoza)
+DB06694,Xylometazoline,xylometazoline,Xylometazolin
+DB06715,Potassium Iodide,potassium iodide,Kaliumiodid
+DB09029,Secukinumab,secukinumab,Secukinumab
+DB09038,Empagliflozin,empagliflozin,Empagliflozin (Jardiance)
+DB09061,Cannabidiol,cannabidiol,Cannabidiol
+DB09082,Vilanterol,vilanterol,Vilanterol
+DB09083,Ivabradine,ivabradine,Ivabradin
+DB09123,Dienogest,dienogest,Dienogest
+DB09287,Polyethylene glycol,macrogol,Macrogol
+DB09300,Butylscopolamine,butylscopolamine,Butylscopolamin (Buscopan)
+DB10515,Carrot,carrot,acarizax
+DB11094,Vitamin D,vitamin d,Vitamin D
+DB11614,Rupatadine,rupatadine,Rupatadin
+DB11742,Ebastine,ebastine,Ebastin
+DB11783,Imidapril,imidapril,Imidapril
+DB12159,Dupilumab,dupilumab,Dupilumab
+DB12754,Iodide,iodide,Jodid
+DB13014,Hypericin,hypericin,Hypericin
+DB13867,Fluticasone,fluticasone,Fluticason
+DB13919,Candesartan,candesartan,Candesartan (Atacand)
+DB14098,Cobalamin,vitamin b12,Vitamin B12
+DB14681,Cortisone,cortisone,Cortison
+DB14726,Dabigatran,dabigatran,Dabigatran (Pradaxa)
+DB00394,beclomethasone,beclomethasone,Beclometason
+DB00394,Beclomethasone dipropionate,beclomethasone/formoterol,Beclometason/Formoterol
+DB00983,Formoterol,beclomethasone/formoterol,Beclometason/Formoterol
+DB00470_DB09061,bedrocan,bedrocan,Bedrocan
+DB00083,botulinum toxin,botulinum toxin,Botulinumtoxin
+DB09255,certoparin sodium,certoparin sodium,Certoparin natrium
+DB00169,cholecalciferol 1000 iu,cholecalciferol 1000 iu,Colecalciferol 1000 I.E.
+DB01190,clinamycin,clinamycin,Clinamycin
+DB00000,contraception,contraception,Kontrazeption
+DB00603,contraception 3-month injection,contraception 3-month injection,Kontrazeption 3-Monats-Spritze
+DB00741,cortisone ointment,cortisone ointment,Cortisonsalbe
+DB00394_DB01222_DB13867,cortisone spray,cortisone spray,Kortison-Spray
+DB13867,fluticasone,fluticasone,Fluticasone
+DB09037,cosentyx,cosentyx,cosentyx
+DB01015_DB00440,cotrimoxazole,cotrimoxazole,Cotrimoxazol
+DB01015,sulfamethoxazole,sulfamethoxazole,Sulfamethoxazole
+DB00440,Trimethoprim,Trimethoprim,Trimethoprim
+DB00080,dapromycin,dapromycin,Dapromycin
+DB00035,desmopressin acetate,desmopressin acetate,Desmopressinacetat
+DB06253,dimetindene maleate,dimetindene maleate,Dimetindenmaleat
+DB00422,equasym,equasym,Equasym
+DB13956,Estradiol valerate,estradiol valerate/dienogest,Estradiolvalerat/Dienogest
+DB09123,Dienogest,estradiol valerate/dienogest,Estradiolvalerat/Dienogest
+DB08975,etilefrine hydrochloride,etilefrine hydrochloride,Etilefrin hydrochlorid
+DB09178,from the tongue,from the tongue,Tilidin
+DB00028,gamunex,gamunex,Gamunex
+DB00332,ipratropium bromide inhalation solution,ipratropium bromide inhalation solution,Ipratropiumbromid-Inhalat (Atrovent)
+DB00545,it is fitting,it is fitting,Mestinon
+DB01211,melperon,melperon,Melperon
+DB00977_DB00367,microgynon,microgynon,microgynon
+DB00030,neutral ph insulin,neutral ph insulin,NPH-Insulin
+DB00184,nicotine patch,nicotine patch,Nikotinpflaster
+DB04817,novalgin,novalgin,Novalgin (Metamizol/Nicht-Opioid)
+DB01224,opripramol,opripramol,Opripramol (TZA) (Insidon)
+DB10404,oralair,oralair,Oralair
+DB06204,palexia,palexia,Palexia (Opioid)
+DB01621,pampers,pampers,Pipamperon
+DB01053,penicillin,penicillin,Penicillin
+DB01126,propiverin,propiverin,Propiverin
+DB00177,Valsartan,sacubitril/valsartan,Sacubitril/Valsartan (Entresto)
+DB09292,Sacubitril,sacubitril/valsartan,Sacubitril/Valsartan (Entresto)
+DB09292,sacubitril,sacubitril,Sacubitril
+DB00177,valsartan,valsartan,Valsartan
+DB00938,Salmeterol,salmeterol/fluticasone,Salmeterol/ Fluticason
+DB13867,Fluticasone,salmeterol/fluticasone,Salmeterol/ Fluticason
+DB13867_DB00871,short-acting beta2-agonist,short-acting beta2-agonist,Short-Acting Beta2-Agonist (SABA)
+DB00871,terbutaline,terbutaline,Terbutaline
+DB01418,sodium cromoglycate,sodium cromoglycate,Natriumcromoglicat
+DB10404_DB10400_DB10401_DB05368_DB13904,sublingual immunotherapy,sublingual immunotherapy,Sublinguale Immunotherapie (SLIT)
+DB10404,anthoxanthum odoratum pollen,anthoxanthum odoratum pollen,Anthoxanthum odoratum pollen
+DB10400,dermatophagoides farinae,dermatophagoides farinae,Dermatophagoides farinae
+DB10401,dermatophagoides pteronyssinus,dermatophagoides pteronyssinus,Dermatophagoides pteronyssinus
+DB05368,ragweed pollen extract,ragweed pollen extract,Ragweed pollen extract
+DB13904,cat dander extract,cat dander extract,Cat dander extract
+DB01235,L-Dopa,L-Dopa,L-Dopa
+DB00973,Ezitimib,Ezitimib,Ezitimib
+DB00945_DB00316_DB00201,thomapyrin,thomapyrin,Thomapyrin
+DB00201,caffeine,caffeine,Caffeine
+DB01409,tiotropium bromide,tiotropium bromide,Tiotropiumbromid  (Spiriva)
+DB00264_DB00571_DB01136_DB00612_DB00187_DB01456_DB12212_DB00373_DB00334_DB01235,ß-blockers,ß-blockers,ß-Blocker
+DB00571,Propranolol,Propranolol,Propranolol
+DB01136,Carvedilol,Carvedilol,Carvedilol
+DB00187,Esmolol,Esmolol,Esmolol
+DB12212,Landiolol,Landiolol,Landiolol
+DB00373,Timolol,Timolol,Timolol
+DB01193,Acebutolol,Acebutolol,Acebutolol
+DB00687,Fludrocortisone,Fludrocortisone,Astonin

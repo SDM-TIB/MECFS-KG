@@ -1,0 +1,162 @@
+@prefix rr: <http://www.w3.org/ns/r2rml#> .
+@prefix rml: <http://semweb.mmlab.be/ns/rml#> .
+@prefix ql: <http://semweb.mmlab.be/ns/ql#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix schema: <http://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix lc: <http://long-covid.eu/vocab/> .
+
+<ClassHierarchy_PKDDI>
+	rml:logicalSource [ rml:source "../Metadata/PK_DDI.csv";
+						rml:referenceFormulation ql:CSV
+						];
+	rr:subjectMap [
+		rr:template "http://long-covid.eu/vocab/PharmacokineticDDI"
+	];
+	rr:predicateObjectMap [
+		rr:predicate rdfs:subClassOf ;
+		rr:objectMap [
+			rr:template "http://long-covid.eu/vocab/DrugDrugInteraction" 
+		]
+	].
+
+<NonSymmetricDDI_drug_drugDrugInteraction_non-symmetric>
+	rml:logicalSource [ rml:source "../Metadata/PK_DDI.csv";
+						rml:referenceFormulation ql:CSV
+						];
+	rr:subjectMap [
+		rr:template "http://long-covid.eu/entity/{EffectorDrugID}_interactsWith_{AffectedDrugID}_with_{Adverse events}_effect";
+		rr:class lc:PharmacokineticDDI
+	];
+	rr:predicateObjectMap [
+		rr:predicate lc:precipitant_drug;
+		rr:objectMap [
+			rr:template "http://long-covid.eu/entity/{EffectorDrugID}"
+		]
+	];
+	rr:predicateObjectMap [
+		rr:predicate lc:object_drug;
+		rr:objectMap [
+			rr:template "http://long-covid.eu/entity/{AffectedDrugID}"
+		]
+	];
+	rr:predicateObjectMap [
+		rr:predicate lc:effect;
+		rr:objectMap [
+			rml:reference "Adverse events"
+		]
+	];
+	rr:predicateObjectMap [
+		rr:predicate lc:impact;
+		rr:objectMap [
+			rml:reference "Impact"
+		]
+	];
+	rr:predicateObjectMap [
+		rr:predicate lc:precipitant_drug_cui;
+		rr:objectMap [
+			rr:template "http://long-covid.eu/entity/{CUI_1}"
+		]
+	];
+	rr:predicateObjectMap [
+		rr:predicate lc:object_drug_cui;
+		rr:objectMap [
+			rr:template "http://long-covid.eu/entity/{CUI_2}"
+		]
+	];
+	rr:predicateObjectMap [
+		rr:predicate lc:effect_cui;
+		rr:objectMap [
+			rr:template "http://long-covid.eu/entity/{CUI_AdverseEvent}"
+		]
+	];
+	rr:predicateObjectMap [
+		rr:predicate lc:ddi_description;
+		rr:objectMap [
+			rml:reference "Interaction";
+		]
+	];
+	rr:predicateObjectMap [
+		rr:predicate prov:has_provenance;
+		rr:objectMap [
+			rr:constant "http://long-covid.eu/entity/DrugBank"
+		]
+	].
+
+<Drug1_Annotation_drug_drugDrugInteraction_non-symmetric>
+	rml:logicalSource [ rml:source "../Metadata/PK_DDI.csv";
+						rml:referenceFormulation ql:CSV
+						];
+	rr:subjectMap [
+		rr:template "http://long-covid.eu/entity/{CUI_1}";
+		rr:class lc:UMLSAnnotation
+	];
+	rr:predicateObjectMap [
+		rr:predicate lc:annID;
+		rr:objectMap [
+			rml:reference "CUI_1"
+		]
+	];
+	rr:predicateObjectMap [
+		rr:predicate lc:annLabel;
+		rr:objectMap [
+			rml:reference "EffectorDrugLabel"
+		]
+	];
+	rr:predicateObjectMap [
+		rr:predicate prov:has_provenance;
+		rr:objectMap [
+			rr:constant "http://long-covid.eu/entity/UMLS"
+		]
+	].
+
+<Drug2_Annotation_drug_drugDrugInteraction_non-symmetric>
+	rml:logicalSource [ rml:source "../Metadata/PK_DDI.csv";
+						rml:referenceFormulation ql:CSV
+						];
+	rr:subjectMap [
+		rr:template "http://long-covid.eu/entity/{CUI_2}";
+		rr:class lc:UMLSAnnotation
+	];
+	rr:predicateObjectMap [
+		rr:predicate lc:annID;
+		rr:objectMap [
+			rml:reference "CUI_2"
+		]
+	];
+	rr:predicateObjectMap [
+		rr:predicate lc:annLabel;
+		rr:objectMap [
+			rml:reference "AffectedDrugLabel"
+		]
+	];
+	rr:predicateObjectMap [
+		rr:predicate prov:has_provenance;
+		rr:objectMap [
+			rr:constant "http://long-covid.eu/entity/UMLS"
+		]
+	].
+
+<Effect_Annotation_DDI_non-symmetric>
+	rml:logicalSource [ rml:source "../Metadata/PK_DDI.csv";
+						rml:referenceFormulation ql:CSV
+						];
+	rr:subjectMap [
+		rr:template "http://long-covid.eu/entity/{CUI_AdverseEvent}";
+		rr:class lc:UMLSAnnotation
+	];
+	rr:predicateObjectMap [
+		rr:predicate lc:annLabel;
+		rr:objectMap [
+			rml:reference "Adverse events"
+		]
+	];
+	rr:predicateObjectMap [
+		rr:predicate prov:has_provenance;
+		rr:objectMap [
+			rr:constant "http://long-covid.eu/entity/UMLS"
+		]
+	].

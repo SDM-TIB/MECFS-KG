@@ -1,0 +1,813 @@
+CUI,Label,DBpedia,Wikidata,DBpedia_type,Wikidata_type
+C0000737,abdominal pain,http://dbpedia.org/resource/Abdominal_pain,http://www.wikidata.org/entity/Q81938,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0000946,acebutolol,http://dbpedia.org/resource/Acebutolol,http://www.wikidata.org/entity/Q418857,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0000956,acenocoumarol,http://dbpedia.org/resource/Acenocoumarol,http://www.wikidata.org/entity/Q304088,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0000970,acetaminophen,http://dbpedia.org/resource/Paracetamol,http://www.wikidata.org/entity/Q57055,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0001144,acne vulgaris,http://dbpedia.org/resource/Acne_vulgaris,http://www.wikidata.org/entity/Q79928,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0001309,acute atopic conjunctivitis,http://dbpedia.org/resource/Acute_(medicine),http://www.wikidata.org/entity/Q18554033,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0001367,acyclovir,http://dbpedia.org/resource/Aciclovir,http://www.wikidata.org/entity/Q147101,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0001546,adjustment disorders,http://dbpedia.org/resource/Adjustment_disorder,http://www.wikidata.org/entity/Q317158,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0001818,agoraphobia,http://dbpedia.org/resource/Agoraphobia,http://www.wikidata.org/entity/Q174589,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0001911,albendazole,http://dbpedia.org/resource/Albendazole,http://www.wikidata.org/entity/Q27102154,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0001916,albinism,http://dbpedia.org/resource/Albinism,http://www.wikidata.org/entity/Q2017741,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0001927,albuterol,http://dbpedia.org/resource/Salbutamol,http://www.wikidata.org/entity/Q410358,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0002063,alkalosis,http://dbpedia.org/resource/Alkalosis,http://www.wikidata.org/entity/Q27674848,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0002170,alopecia,http://dbpedia.org/resource/Hair_loss,http://www.wikidata.org/entity/Q2697787,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0002598,amiodarone,http://dbpedia.org/resource/Amiodarone,http://www.wikidata.org/entity/Q410061,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0002600,amitriptyline,http://dbpedia.org/resource/Amitriptyline,http://www.wikidata.org/entity/Q58397,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0002645,amoxicillin,http://dbpedia.org/resource/Amoxicillin,http://www.wikidata.org/entity/Q201928,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0003110,anomalies of jaw-cranial base relationship,http://dbpedia.org/resource/Congenital_disorder,http://www.wikidata.org/entity/Q57522933,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0003123,anorexia,http://dbpedia.org/resource/Anorexia_nervosa,http://www.wikidata.org/entity/Q131749,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0003126,anosmia,http://dbpedia.org/resource/Anosmia,http://www.wikidata.org/entity/Q567576,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0003467,anxiety,http://dbpedia.org/resource/Anxiety,http://www.wikidata.org/entity/Q54867878,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0003469,anxiety disorders,http://dbpedia.org/resource/Anxiety_disorder,http://www.wikidata.org/entity/Q544006,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0003803,arnold chiari malformation,http://dbpedia.org/resource/Arnold–Chiari_malformation,http://www.wikidata.org/entity/Q1071707,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0003860,arteritis,http://dbpedia.org/resource/Arteritis,http://www.wikidata.org/entity/Q170990,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0003862,arthralgia,http://dbpedia.org/resource/Arthralgia,,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0004057,aspirin,http://dbpedia.org/resource/Aspirin,http://www.wikidata.org/entity/Q18216,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0004093,asthenia,http://dbpedia.org/resource/Weakness,http://www.wikidata.org/entity/Q620760,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0004096,asthma,http://dbpedia.org/resource/Asthma,http://www.wikidata.org/entity/Q35869,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0004106,astigmatism,http://dbpedia.org/resource/Astigmatism,http://www.wikidata.org/entity/Q177895,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0004147,atenolol,http://dbpedia.org/resource/Atenolol,http://www.wikidata.org/entity/Q411325,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0004352,autistic disorder,http://dbpedia.org/resource/Autism,http://www.wikidata.org/entity/Q4826020,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0004604,back pain,http://dbpedia.org/resource/Back_pain,http://www.wikidata.org/entity/Q24726502,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0004906,beclomethasone dipropionate,http://dbpedia.org/resource/Beclometasone_dipropionate,http://www.wikidata.org/entity/Q421475,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0005308,betamethasone,http://dbpedia.org/resource/Betamethasone,http://www.wikidata.org/entity/Q416132,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0006050,botulinum toxin type a,http://dbpedia.org/resource/Botulinum_toxin,http://www.wikidata.org/entity/Q4095199,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0006107,brain concussion,http://dbpedia.org/resource/Concussion,http://www.wikidata.org/entity/Q2581333,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0006111,brain diseases,http://dbpedia.org/resource/Central_nervous_system_disease,http://www.wikidata.org/entity/Q576349,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0006644,caffeine,http://dbpedia.org/resource/Caffeine,http://www.wikidata.org/entity/Q60235,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0006863,cannabidiol,http://dbpedia.org/resource/Cannabidiol,http://www.wikidata.org/entity/Q422917,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0006949,carbamazepine,http://dbpedia.org/resource/Carbamazepine,http://www.wikidata.org/entity/Q410412,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0006983,carbimazole,http://dbpedia.org/resource/Carbimazole,http://www.wikidata.org/entity/Q414013,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0007537,cefaclor,http://dbpedia.org/resource/Cefaclor,http://www.wikidata.org/entity/Q415167,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0007546,cefazolin,http://dbpedia.org/resource/Cefazolin,http://www.wikidata.org/entity/Q415739,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0007554,cefotaxime,http://dbpedia.org/resource/Cefotaxime,http://www.wikidata.org/entity/Q27106109,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0007559,ceftazidime,http://dbpedia.org/resource/Ceftazidime,http://www.wikidata.org/entity/Q808845,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0007561,ceftriaxone,http://dbpedia.org/resource/Ceftriaxone,http://www.wikidata.org/entity/Q421713,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0007562,cefuroxime,http://dbpedia.org/resource/Cefuroxime,http://www.wikidata.org/entity/Q413728,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0007570,celiac disease,http://dbpedia.org/resource/Coeliac_disease,http://www.wikidata.org/entity/Q11088,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0007859,neck pain,http://dbpedia.org/resource/Neck_pain,http://www.wikidata.org/entity/Q81938,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0008031,chest pain,http://dbpedia.org/resource/Chest_pain,http://www.wikidata.org/entity/Q2032041,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0008290,chlorprothixene,http://dbpedia.org/resource/Chlorprothixene,http://www.wikidata.org/entity/Q423809,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0008318,cholecalciferol,http://dbpedia.org/resource/Cholecalciferol,http://www.wikidata.org/entity/Q139347,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0008475,chondromalacia patellae,http://dbpedia.org/resource/Chondromalacia_patellae,http://www.wikidata.org/entity/Q1076086,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0008677,"bronchitis, chronic",http://dbpedia.org/resource/Chronic_obstructive_pulmonary_disease,http://www.wikidata.org/entity/Q173022,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0008681,chronic ethmoidal sinusitis,http://dbpedia.org/resource/Chronic_condition,http://www.wikidata.org/entity/Q18558104,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0008711,chronic rhinitis,http://dbpedia.org/resource/Chronic_condition,http://www.wikidata.org/entity/Q18557885,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0008712,chronic sphenoidal sinusitis,http://dbpedia.org/resource/Chronic_condition,http://www.wikidata.org/entity/Q18553937,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0008809,ciprofloxacin,http://dbpedia.org/resource/Ciprofloxacin,http://www.wikidata.org/entity/Q256602,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0008845,citalopram,http://dbpedia.org/resource/Citalopram,http://www.wikidata.org/entity/Q409672,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0008947,clindamycin,http://dbpedia.org/resource/Clindamycin,http://www.wikidata.org/entity/Q422273,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0009010,clomipramine,http://dbpedia.org/resource/Clomipramine,http://www.wikidata.org/entity/Q58713,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0009081,congenital clubfoot,http://dbpedia.org/resource/Congenital_disorder,http://www.wikidata.org/entity/Q1162164,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0009214,codeine,http://dbpedia.org/resource/Codeine,http://www.wikidata.org/entity/Q27882110,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0009447,common variable immunodeficiency,http://dbpedia.org/resource/Common_variable_immunodeficiency,http://www.wikidata.org/entity/Q1472818,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0009763,conjunctivitis,http://dbpedia.org/resource/Conjunctivitis,http://www.wikidata.org/entity/Q167844,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0009806,constipation,http://dbpedia.org/resource/Constipation,http://www.wikidata.org/entity/Q178436,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0010137,cortisone,http://dbpedia.org/resource/Cortisone,http://www.wikidata.org/entity/Q423185,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0010200,coughing,http://dbpedia.org/resource/Cough,http://www.wikidata.org/entity/Q905750,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0010206,coumarin,http://dbpedia.org/resource/Coumarin,http://www.wikidata.org/entity/Q111812,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0010346,crohn disease,http://dbpedia.org/resource/Crohn's_disease,http://www.wikidata.org/entity/Q1472,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0010481,cushing syndrome,http://dbpedia.org/resource/Cushing's_syndrome,http://www.wikidata.org/entity/Q219102,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0010583,cyclophosphamide,http://dbpedia.org/resource/Cyclophosphamide,http://www.wikidata.org/entity/Q408524,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0010823,cytomegalovirus infections,http://dbpedia.org/resource/Cytomegalovirus,http://www.wikidata.org/entity/Q2076966,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0011168,deglutition disorders,http://dbpedia.org/resource/Swallowing,http://www.wikidata.org/entity/Q7314317,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0011175,dehydration,http://dbpedia.org/resource/Dehydration,http://www.wikidata.org/entity/Q194290,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0011603,dermatitis,http://dbpedia.org/resource/Dermatitis,http://www.wikidata.org/entity/Q229256,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0011615,"dermatitis, atopic",http://dbpedia.org/resource/Atopic_dermatitis,http://www.wikidata.org/entity/Q268667,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0011701,desmopressin,http://dbpedia.org/resource/Desmopressin,http://www.wikidata.org/entity/Q241006,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0011777,dexamethasone,http://dbpedia.org/resource/Dexamethasone,http://www.wikidata.org/entity/Q422252,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0011812,dextroamphetamine,http://dbpedia.org/resource/Dextroamphetamine,http://www.wikidata.org/entity/Q1706418,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0011848,diabetes insipidus,http://dbpedia.org/resource/Diabetes_insipidus,http://www.wikidata.org/entity/Q220551,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0011991,diarrhea,http://dbpedia.org/resource/Diarrhea,http://www.wikidata.org/entity/Q40878,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0012010,diazepam,http://dbpedia.org/resource/Diazepam,http://www.wikidata.org/entity/Q210402,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0012091,diclofenac,http://dbpedia.org/resource/Diclofenac,http://www.wikidata.org/entity/Q244408,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0012265,digoxin,http://dbpedia.org/resource/Digoxin,http://www.wikidata.org/entity/Q422222,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0012306,hydromorphone,http://dbpedia.org/resource/Hydromorphone,http://www.wikidata.org/entity/Q303646,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0012381,dimenhydrinate,http://dbpedia.org/resource/Dimenhydrinate,http://www.wikidata.org/entity/Q420439,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0012522,diphenhydramine,http://dbpedia.org/resource/Diphenhydramine,http://www.wikidata.org/entity/Q413486,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0012569,diplopia,http://dbpedia.org/resource/Diplopia,http://www.wikidata.org/entity/Q1097302,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0012586,dipyrone,http://dbpedia.org/resource/Metamizole,http://www.wikidata.org/entity/Q422761,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0012715,iron metabolism disorders,http://dbpedia.org/resource/Iron_metabolism_disorder,http://www.wikidata.org/entity/Q6072985,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0012716,disorder of magnesium metabolism,http://dbpedia.org/resource/Disease,http://www.wikidata.org/entity/Q6072985,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0012767,tooth eruption disorder,http://dbpedia.org/resource/Tooth_eruption,http://www.wikidata.org/entity/Q15178060,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0012833,dizziness,http://dbpedia.org/resource/Dizziness,http://www.wikidata.org/entity/Q55781809,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0013015,domperidone,http://dbpedia.org/resource/Domperidone,http://www.wikidata.org/entity/Q424238,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0013085,doxepin,http://dbpedia.org/resource/Doxepin,http://www.wikidata.org/entity/Q416791,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0013090,doxycycline,http://dbpedia.org/resource/Doxycycline,http://www.wikidata.org/entity/Q422442,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0013378,dysgeusia,http://dbpedia.org/resource/Dysgeusia,http://www.wikidata.org/entity/Q653971,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0013390,dysmenorrhea,http://dbpedia.org/resource/Dysmenorrhea,http://www.wikidata.org/entity/Q816422,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0013404,dyspnea,http://dbpedia.org/resource/Dyspnea,http://www.wikidata.org/entity/Q407308,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0013428,dysuria,http://dbpedia.org/resource/Dysuria,http://www.wikidata.org/entity/Q778731,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0013456,earache,http://dbpedia.org/resource/Earache_Records,http://www.wikidata.org/entity/Q2640637,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0013473,eating disorders,http://dbpedia.org/resource/Eating_disorder,http://www.wikidata.org/entity/Q373822,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0013720,ehlers-danlos syndrome,http://dbpedia.org/resource/Ehlers–Danlos_syndrome,http://www.wikidata.org/entity/Q1141499,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0014175,endometriosis,http://dbpedia.org/resource/Endometriosis,http://www.wikidata.org/entity/Q205764,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0014378,enterovirus infections,http://dbpedia.org/resource/Enterovirus,http://www.wikidata.org/entity/Q19000403,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0014457,eosinophilia,http://dbpedia.org/resource/Eosinophilia,http://www.wikidata.org/entity/Q505142,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0014591,epistaxis,http://dbpedia.org/resource/Nosebleed,,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0015011,ethinyl estradiol,http://dbpedia.org/resource/Ethinyl_estradiol,http://www.wikidata.org/entity/Q415563,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0015043,ethosuximide,http://dbpedia.org/resource/Ethosuximide,http://www.wikidata.org/entity/Q421567,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0015620,famotidine,http://dbpedia.org/resource/Famotidine,http://www.wikidata.org/entity/Q411159,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0015672,fatigue,http://dbpedia.org/resource/Fatigue_(medical),http://www.wikidata.org/entity/Q4684712,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0015840,fenoterol,http://dbpedia.org/resource/Fenoterol,http://www.wikidata.org/entity/Q420188,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0015967,fever,http://dbpedia.org/resource/Fever,http://www.wikidata.org/entity/Q3073142,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0016053,fibromyalgia,http://dbpedia.org/resource/Fibromyalgia,http://www.wikidata.org/entity/Q540571,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0016229,flecainide,http://dbpedia.org/resource/Flecainide,http://www.wikidata.org/entity/Q421381,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0016267,floxacillin,http://dbpedia.org/resource/Flucloxacillin,http://www.wikidata.org/entity/Q1994556,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0016280,fludrocortisone,http://dbpedia.org/resource/Fludrocortisone,http://www.wikidata.org/entity/Q2697578,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0016295,flunarizine,http://dbpedia.org/resource/Flunarizine,http://www.wikidata.org/entity/Q416237,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0016365,fluoxetine,http://dbpedia.org/resource/Fluoxetine,http://www.wikidata.org/entity/Q422244,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0016410,folic acid,http://dbpedia.org/resource/Folic_acid,,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0016508,congenital foot deformity,http://dbpedia.org/resource/Hip_dysplasia,http://www.wikidata.org/entity/Q54945820,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0016655,"fractures, multiple",http://dbpedia.org/resource/Bone_fracture,http://www.wikidata.org/entity/Q55083281,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0016842,congenital pectus excavatum,http://dbpedia.org/resource/Hip_dysplasia,http://www.wikidata.org/entity/Q8074470,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0016860,furosemide,http://dbpedia.org/resource/Furosemide,http://www.wikidata.org/entity/Q388801,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0017551,gilbert disease (disorder),http://dbpedia.org/resource/Gilbert's_syndrome,http://www.wikidata.org/entity/Q752216,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0017628,glyburide,http://dbpedia.org/resource/Glibenclamide,http://www.wikidata.org/entity/Q420626,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0018524,hallucinations,http://dbpedia.org/resource/Hallucination,http://www.wikidata.org/entity/Q649340,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0018546,haloperidol,http://dbpedia.org/resource/Haloperidol,http://www.wikidata.org/entity/Q251347,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0018621,hay fever,http://dbpedia.org/resource/Hay_Fever_(play),http://www.wikidata.org/entity/Q272436,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0018681,headache,http://dbpedia.org/resource/Headache,http://www.wikidata.org/entity/Q16545548,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0018798,congenital heart defects,http://dbpedia.org/resource/Congenital_heart_defect,http://www.wikidata.org/entity/Q939364,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0018834,heartburn,http://dbpedia.org/resource/Heartburn,,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0018965,hematuria,http://dbpedia.org/resource/Hematuria,http://www.wikidata.org/entity/Q1534492,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0018991,hemiplegia,http://dbpedia.org/resource/Hemiparesis,http://www.wikidata.org/entity/Q304497,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0019079,hemoptysis,http://dbpedia.org/resource/Hemoptysis,http://www.wikidata.org/entity/Q45316891,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0019134,heparin,http://dbpedia.org/resource/Heparin,http://www.wikidata.org/entity/Q190016,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0019209,hepatomegaly,http://dbpedia.org/resource/Hepatomegaly,http://www.wikidata.org/entity/Q55787563,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0020261,hydrochlorothiazide,http://dbpedia.org/resource/Hydrochlorothiazide,http://www.wikidata.org/entity/Q423930,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0020268,hydrocortisone,http://dbpedia.org/resource/Cortisol,http://www.wikidata.org/entity/Q190875,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0020302,hydrophthalmos,http://dbpedia.org/resource/Hydrophthalmos,http://www.wikidata.org/entity/Q1640324,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0020453,hyperesthesia,http://dbpedia.org/resource/Hyperesthesia,http://www.wikidata.org/entity/Q1638131,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0020490,hyperopia,http://dbpedia.org/resource/Hyperopia,http://www.wikidata.org/entity/Q177254,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0020517,hypersensitivity,http://dbpedia.org/resource/Hypersensitivity,http://www.wikidata.org/entity/Q42982,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0020524,disorders of excessive somnolence,http://dbpedia.org/resource/Sleep_disorder,http://www.wikidata.org/entity/Q1347256,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0020621,hypokalemia,http://dbpedia.org/resource/Hypokalemia,http://www.wikidata.org/entity/Q794086,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0020630,hypophosphatasia,http://dbpedia.org/resource/Hypophosphatasia,http://www.wikidata.org/entity/Q1313510,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0020635,hypopituitarism,http://dbpedia.org/resource/Hypopituitarism,http://www.wikidata.org/entity/Q922411,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0020651,"hypotension, orthostatic",http://dbpedia.org/resource/Hypotension,http://www.wikidata.org/entity/Q1541975,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0020676,hypothyroidism,http://dbpedia.org/resource/Hypothyroidism,http://www.wikidata.org/entity/Q16501,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0020740,ibuprofen,http://dbpedia.org/resource/Ibuprofen,http://www.wikidata.org/entity/Q186969,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0021051,immunologic deficiency syndromes,http://dbpedia.org/resource/Immunodeficiency,http://www.wikidata.org/entity/Q3043160,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0021246,indomethacin,http://dbpedia.org/resource/Indometacin,http://www.wikidata.org/entity/Q409231,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0021345,infectious mononucleosis,http://dbpedia.org/resource/Infectious_mononucleosis,http://www.wikidata.org/entity/Q207367,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0021603,sleep initiation and maintenance disorders,http://dbpedia.org/resource/Sleep,http://www.wikidata.org/entity/Q54972453,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0022104,irritable bowel syndrome,http://dbpedia.org/resource/Irritable_bowel_syndrome,http://www.wikidata.org/entity/Q838966,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0022265,isotretinoin,http://dbpedia.org/resource/Isotretinoin,http://www.wikidata.org/entity/Q287029,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0022408,arthropathy,http://dbpedia.org/resource/Arthropathy,http://www.wikidata.org/entity/Q708176,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0022642,ketotifen,http://dbpedia.org/resource/Ketotifen,http://www.wikidata.org/entity/Q2458673,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0022650,kidney calculi,http://dbpedia.org/resource/Kidney_stone,http://www.wikidata.org/entity/Q9377,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0022951,lactose intolerance,http://dbpedia.org/resource/Lactose_intolerance,http://www.wikidata.org/entity/Q219223,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0023566,levonorgestrel,http://dbpedia.org/resource/Levonorgestrel,http://www.wikidata.org/entity/Q416950,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0023570,levodopa,http://dbpedia.org/resource/L-DOPA,http://www.wikidata.org/entity/Q300989,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0023660,lidocaine,http://dbpedia.org/resource/Lidocaine,http://www.wikidata.org/entity/Q216935,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0023791,thioctic acid,http://dbpedia.org/resource/Lipoic_acid,http://www.wikidata.org/entity/Q312229,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0023992,loperamide,http://dbpedia.org/resource/Loperamide,http://www.wikidata.org/entity/Q423751,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0024002,lorazepam,http://dbpedia.org/resource/Lorazepam,http://www.wikidata.org/entity/Q408265,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0024027,lovastatin,http://dbpedia.org/resource/Lovastatin,http://www.wikidata.org/entity/Q417740,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0024198,lyme disease,http://dbpedia.org/resource/Lyme_disease,http://www.wikidata.org/entity/Q201989,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0024523,malabsorption syndrome,http://dbpedia.org/resource/Malabsorption,http://www.wikidata.org/entity/Q3281335,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0025152,mefenamic acid,http://dbpedia.org/resource/Mefenamic_acid,http://www.wikidata.org/entity/Q284321,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0025219,melatonin,http://dbpedia.org/resource/Melatonin,http://www.wikidata.org/entity/Q180912,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0025289,meningitis,http://dbpedia.org/resource/Meningitis,http://www.wikidata.org/entity/Q48143,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0025598,metformin,http://dbpedia.org/resource/Metformin,http://www.wikidata.org/entity/Q19484,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0025644,methimazole,http://dbpedia.org/resource/Methimazole,http://www.wikidata.org/entity/Q419663,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0025677,methotrexate,http://dbpedia.org/resource/Methotrexate,http://www.wikidata.org/entity/Q422232,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0025810,methylphenidate,http://dbpedia.org/resource/Methylphenidate,http://www.wikidata.org/entity/Q422112,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0025815,methylprednisolone,http://dbpedia.org/resource/Methylprednisolone,http://www.wikidata.org/entity/Q417222,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0025853,metoclopramide,http://dbpedia.org/resource/Metoclopramide,http://www.wikidata.org/entity/Q421095,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0025859,metoprolol,http://dbpedia.org/resource/Metoprolol,http://www.wikidata.org/entity/Q409468,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0026056,midazolam,http://dbpedia.org/resource/Midazolam,http://www.wikidata.org/entity/Q423071,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0026078,midodrine,http://dbpedia.org/resource/Midodrine,http://www.wikidata.org/entity/Q415051,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0026187,minocycline,http://dbpedia.org/resource/Minocycline,http://www.wikidata.org/entity/Q415336,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0026266,mitral valve insufficiency,http://dbpedia.org/resource/Mitral_insufficiency,http://www.wikidata.org/entity/Q268292,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0026267,mitral valve prolapse syndrome,http://dbpedia.org/resource/Mitral_valve_prolapse,http://www.wikidata.org/entity/Q620760,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0026603,motion sickness,http://dbpedia.org/resource/Motion_sickness,http://www.wikidata.org/entity/Q309067,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0026936,mycoplasma infections,http://dbpedia.org/resource/Mycoplasma,http://www.wikidata.org/entity/Q24788496,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0027059,myocarditis,http://dbpedia.org/resource/Myocarditis,http://www.wikidata.org/entity/Q186235,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0027066,myoclonus,http://dbpedia.org/resource/Myoclonus,http://www.wikidata.org/entity/Q1424895,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0027092,myopia,http://dbpedia.org/resource/Myopia,http://www.wikidata.org/entity/Q168403,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0027235,ipratropium,http://dbpedia.org/resource/Ipratropium_bromide,http://www.wikidata.org/entity/Q23050139,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0027360,naltrexone,http://dbpedia.org/resource/Naltrexone,http://www.wikidata.org/entity/Q409587,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0027396,naproxen,http://dbpedia.org/resource/Naproxen,http://www.wikidata.org/entity/Q1215575,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0027497,nausea,http://dbpedia.org/resource/Nausea,http://www.wikidata.org/entity/Q18968158,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0027868,neuromuscular diseases,http://dbpedia.org/resource/Neuromuscular_disease,http://www.wikidata.org/entity/Q2246789,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0027962,melanocytic nevus,http://dbpedia.org/resource/Melanocytic_nevus,http://www.wikidata.org/entity/Q5160447,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0028040,nicotine,http://dbpedia.org/resource/Nicotine,http://www.wikidata.org/entity/Q28086552,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0028081,night sweats,http://dbpedia.org/resource/Night_sweats,http://www.wikidata.org/entity/Q57521475,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0028084,nightmares,http://dbpedia.org/resource/Nightmare,http://www.wikidata.org/entity/Q57521485,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0028643,numbness,http://dbpedia.org/resource/Hypoesthesia,http://www.wikidata.org/entity/Q7069608,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0028734,nocturia,http://dbpedia.org/resource/Nocturia,http://www.wikidata.org/entity/Q28562918,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0028754,obesity,http://dbpedia.org/resource/Obesity,http://www.wikidata.org/entity/Q12174,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0028768,obsessive-compulsive disorder,http://dbpedia.org/resource/Obsessive–compulsive_disorder,http://www.wikidata.org/entity/Q178190,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0028949,oligomenorrhea,http://dbpedia.org/resource/Oligomenorrhea,http://www.wikidata.org/entity/Q1970295,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0028978,omeprazole,http://dbpedia.org/resource/Omeprazole,http://www.wikidata.org/entity/Q422210,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0029421,osteochondritis dissecans,http://dbpedia.org/resource/Osteochondritis_dissecans,http://www.wikidata.org/entity/Q127556,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0029513,other and unspecified ovarian cysts,http://dbpedia.org/resource/Ovarian_cyst,http://www.wikidata.org/entity/Q1402851,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0029537,other chest pain,http://dbpedia.org/resource/Chest_pain,http://www.wikidata.org/entity/Q2032041,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0029560,other conjunctivitis,http://dbpedia.org/resource/Conjunctivitis,http://www.wikidata.org/entity/Q167844,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0029587,other eating disorders,http://dbpedia.org/resource/Eating_disorder,http://www.wikidata.org/entity/Q51718774,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0029635,other hyperalimentation,http://dbpedia.org/resource/Overnutrition,http://www.wikidata.org/entity/Q16956975,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0029640,other impaction of intestine,http://dbpedia.org/resource/Fecal_impaction,http://www.wikidata.org/entity/Q18557943,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0029706,other peripheral vertigo,http://dbpedia.org/resource/Peripheral_nervous_system,http://www.wikidata.org/entity/Q18558240,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0029741,other specified disorders of muscle,http://dbpedia.org/resource/Genitourinary_system,http://www.wikidata.org/entity/Q2053759,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0029831,other specified strabismus,http://dbpedia.org/resource/Strabismus,http://www.wikidata.org/entity/Q2053759,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0029882,otitis media,http://dbpedia.org/resource/Otitis_media,http://www.wikidata.org/entity/Q223254,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0030193,pain,http://dbpedia.org/resource/Pain,http://www.wikidata.org/entity/Q81938,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0030196,pain in limb,http://dbpedia.org/resource/Pain,http://www.wikidata.org/entity/Q37062409,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0030252,palpitations,http://dbpedia.org/resource/Palpitations,,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0030593,pars planitis,http://dbpedia.org/resource/Intermediate_uveitis,http://www.wikidata.org/entity/Q18554368,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0030827,penicillin g,http://dbpedia.org/resource/Benzylpenicillin,http://www.wikidata.org/entity/Q258450,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0030840,penicillin v,http://dbpedia.org/resource/Phenoxymethylpenicillin,http://www.wikidata.org/entity/Q422215,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0031157,peritonsillar abscess,http://dbpedia.org/resource/Peritonsillar_abscess,http://www.wikidata.org/entity/Q164655,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0031412,phenobarbital,http://dbpedia.org/resource/Phenobarbital,http://www.wikidata.org/entity/Q407241,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0031507,phenytoin,http://dbpedia.org/resource/Phenytoin,http://www.wikidata.org/entity/Q410400,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0031572,"phobia, social",http://dbpedia.org/resource/Phobia,http://www.wikidata.org/entity/Q281928,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0031862,vitamin k1,http://dbpedia.org/resource/Phylloquinone,http://www.wikidata.org/entity/Q186093,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0031968,pipothiazine,http://dbpedia.org/resource/Pipotiazine,http://www.wikidata.org/entity/Q567927,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0032002,pituitary diseases,http://dbpedia.org/resource/Pituitary_gland,http://www.wikidata.org/entity/Q7199538,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0032285,pneumonia,http://dbpedia.org/resource/Pneumonia,http://www.wikidata.org/entity/Q12192,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0032302,mycoplasma pneumonia,http://dbpedia.org/resource/Mycoplasma_pneumonia,http://www.wikidata.org/entity/Q10591185,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0032460,polycystic ovary syndrome,http://dbpedia.org/resource/Polycystic_ovary_syndrome,http://www.wikidata.org/entity/Q500816,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0032483,polyethylene glycols,http://dbpedia.org/resource/Polyethylene,http://www.wikidata.org/entity/Q410083,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0032617,polyuria,http://dbpedia.org/resource/Polyuria,http://www.wikidata.org/entity/Q15974799,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0032816,post-traumatic headache,http://dbpedia.org/resource/Posttraumatic_stress_disorder,http://www.wikidata.org/entity/Q202387,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0032831,potassium iodide,http://dbpedia.org/resource/Potassium_iodide,http://www.wikidata.org/entity/Q121874,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0032950,prednisolone,http://dbpedia.org/resource/Prednisolone,http://www.wikidata.org/entity/Q11426176,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0033308,progesterone,http://dbpedia.org/resource/Progesterone,http://www.wikidata.org/entity/Q26963,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0033377,ptosis,http://dbpedia.org/resource/Ptosis_(eyelid),http://www.wikidata.org/entity/Q622427,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0033405,promethazine,http://dbpedia.org/resource/Promethazine,http://www.wikidata.org/entity/Q422970,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0033497,propranolol,http://dbpedia.org/resource/Propranolol,http://www.wikidata.org/entity/Q423364,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0033845,pseudotumor cerebri,http://dbpedia.org/resource/Idiopathic_intracranial_hypertension,http://www.wikidata.org/entity/Q741208,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0033860,psoriasis,http://dbpedia.org/resource/Psoriasis,http://www.wikidata.org/entity/Q179945,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0033893,tension headache,http://dbpedia.org/resource/Tension_headache,http://www.wikidata.org/entity/Q16545548,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0034152,henoch-schoenlein purpura,http://dbpedia.org/resource/Henoch–Schönlein_purpura,http://www.wikidata.org/entity/Q1035319,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0034261,pyridostigmine,http://dbpedia.org/resource/Pyridostigmine,http://www.wikidata.org/entity/Q419472,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0034665,ranitidine,http://dbpedia.org/resource/Ranitidine,http://www.wikidata.org/entity/Q423037,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0034734,raynaud disease,http://dbpedia.org/resource/Raynaud's_phenomenon,http://www.wikidata.org/entity/Q1053824,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0034951,refractive errors,http://dbpedia.org/resource/Refractive_error,http://www.wikidata.org/entity/Q470427,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0035022,tick-borne relapsing fever,http://dbpedia.org/resource/Relapsing_fever,http://www.wikidata.org/entity/Q18554419,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0035204,respiration disorders,http://dbpedia.org/resource/Respiration_(physiology),http://www.wikidata.org/entity/Q912751,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0035258,restless legs syndrome,http://dbpedia.org/resource/Restless_legs_syndrome,http://www.wikidata.org/entity/Q916280,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0035455,rhinitis,http://dbpedia.org/resource/Rhinitis,http://www.wikidata.org/entity/Q114085,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0036420,localized scleroderma,http://dbpedia.org/resource/Morphea,http://www.wikidata.org/entity/Q3324389,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0036439,"scoliosis, unspecified",http://dbpedia.org/resource/Scoliosis,http://www.wikidata.org/entity/Q174857,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0037090,"signs and symptoms, respiratory",http://dbpedia.org/resource/Medical_sign,http://www.wikidata.org/entity/Q1385411,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0037274,dermatologic disorders,http://dbpedia.org/resource/Dermatology,http://www.wikidata.org/entity/Q7314317,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0037663,growth hormone,http://dbpedia.org/resource/Growth_hormone,http://www.wikidata.org/entity/Q28556396,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0037789,specific reading disorder,http://dbpedia.org/resource/Sensitivity_and_specificity,http://www.wikidata.org/entity/Q17077617,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0037982,spironolactone,http://dbpedia.org/resource/Spironolactone,http://www.wikidata.org/entity/Q422188,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0038002,splenomegaly,http://dbpedia.org/resource/Splenomegaly,http://www.wikidata.org/entity/Q1129121,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0038273,stereotypic movement disorder,http://dbpedia.org/resource/Stereotypic_movement_disorder,http://www.wikidata.org/entity/Q2845978,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0038436,post-traumatic stress disorder,http://dbpedia.org/resource/Posttraumatic_stress_disorder,http://www.wikidata.org/entity/Q202387,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0038675,sulfadiazine,http://dbpedia.org/resource/Sulfadiazine,http://www.wikidata.org/entity/Q2555060,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0038689,sulfamethoxazole,http://dbpedia.org/resource/Sulfamethoxazole,http://www.wikidata.org/entity/Q415843,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0038990,sweating,http://dbpedia.org/resource/Perspiration,http://www.wikidata.org/entity/Q7654216,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0039070,syncope,http://dbpedia.org/resource/Syncope_(medicine),http://www.wikidata.org/entity/Q33295552,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0039231,tachycardia,http://dbpedia.org/resource/Tachycardia,http://www.wikidata.org/entity/Q6311816,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0039542,terbutaline,http://dbpedia.org/resource/Terbutaline,http://www.wikidata.org/entity/Q424340,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0040034,thrombocytopenia,http://dbpedia.org/resource/Thrombocytopenia,http://www.wikidata.org/entity/Q585285,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0040128,thyroid diseases,http://dbpedia.org/resource/Thyroid_disease,http://www.wikidata.org/entity/Q6673122,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0040165,levothyroxine,http://dbpedia.org/resource/Levothyroxine,http://www.wikidata.org/entity/Q773449,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0040188,tic disorder,http://dbpedia.org/resource/Tic_disorder,http://www.wikidata.org/entity/Q1077139,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0040233,timolol,http://dbpedia.org/resource/Timolol,http://www.wikidata.org/entity/Q413994,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0040263,tinidazole,http://dbpedia.org/resource/Tinidazole,http://www.wikidata.org/entity/Q1321320,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0040264,tinnitus,http://dbpedia.org/resource/Tinnitus,http://www.wikidata.org/entity/Q21082504,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0040332,tobacco dependence,http://dbpedia.org/resource/Tobacco,http://www.wikidata.org/entity/Q152100,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0040335,encounter due to tobacco use,http://dbpedia.org/resource/Encounter_(magazine),http://www.wikidata.org/entity/Q18553444,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0040425,tonsillitis,http://dbpedia.org/resource/Tonsillitis,http://www.wikidata.org/entity/Q186470,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0040460,toothache,http://dbpedia.org/resource/Toothache,http://www.wikidata.org/entity/Q143925,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0040610,tramadol,http://dbpedia.org/resource/Tramadol,http://www.wikidata.org/entity/Q407592,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0040613,tranexamic acid,http://dbpedia.org/resource/Tranexamic_acid,http://www.wikidata.org/entity/Q418666,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0040778,tranylcypromine,http://dbpedia.org/resource/Tranylcypromine,http://www.wikidata.org/entity/Q420885,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0040805,trazodone,http://dbpedia.org/resource/Trazodone,http://www.wikidata.org/entity/Q411457,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0040822,tremor,http://dbpedia.org/resource/Tremor,http://www.wikidata.org/entity/Q5883653,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0040879,triazolam,http://dbpedia.org/resource/Triazolam,http://www.wikidata.org/entity/Q412143,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0041041,trimethoprim,http://dbpedia.org/resource/Trimethoprim,http://www.wikidata.org/entity/Q422665,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0041056,trimipramine,http://dbpedia.org/resource/Trimipramine,http://www.wikidata.org/entity/Q423498,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0041105,trismus,http://dbpedia.org/resource/Trismus,http://www.wikidata.org/entity/Q11838430,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0041657,unconscious state,http://dbpedia.org/resource/Unconscious_State,http://www.wikidata.org/entity/Q1570013,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0041667,underweight,http://dbpedia.org/resource/Underweight,,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0041672,undifferentiated somatoform disorder,http://dbpedia.org/resource/Somatization_disorder,http://www.wikidata.org/entity/Q936549,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0041806,unspecified disorder of immune mechanism,http://dbpedia.org/resource/Disease,http://www.wikidata.org/entity/Q18554701,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0042023,increased frequency of micturition,http://dbpedia.org/resource/Frequency,http://www.wikidata.org/entity/Q105726,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0042029,urinary tract infection,http://dbpedia.org/resource/Urinary_tract_infection,http://www.wikidata.org/entity/Q55779861,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0042109,urticaria,http://dbpedia.org/resource/Urticaria,http://www.wikidata.org/entity/Q187440,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0042291,valproic acid,http://dbpedia.org/resource/Valproate,http://www.wikidata.org/entity/Q240642,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0042313,vancomycin,http://dbpedia.org/resource/Vancomycin,http://www.wikidata.org/entity/Q424027,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0042523,verapamil,http://dbpedia.org/resource/Verapamil,http://www.wikidata.org/entity/Q410291,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0042850,vitamin b deficiency,http://dbpedia.org/resource/B_vitamins,http://www.wikidata.org/entity/Q184084,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0042866,vitamin d,http://dbpedia.org/resource/Vitamin_D,http://www.wikidata.org/entity/Q27161510,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0042870,vitamin d deficiency,http://dbpedia.org/resource/Vitamin_D,http://www.wikidata.org/entity/Q7936970,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0042874,vitamin e,http://dbpedia.org/resource/Vitamin_E,http://www.wikidata.org/entity/Q45317422,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0042963,vomiting,http://dbpedia.org/resource/Vomiting,http://www.wikidata.org/entity/Q1857905,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0042974,von willebrand disease,http://dbpedia.org/resource/Von_Willebrand_disease,http://www.wikidata.org/entity/Q709360,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0043094,weight gain,http://dbpedia.org/resource/Weight_gain,http://www.wikidata.org/entity/Q424165,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0043481,zinc,http://dbpedia.org/resource/Zinc,http://www.wikidata.org/entity/Q190077,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0049506,mirtazapine,http://dbpedia.org/resource/Mirtazapine,http://www.wikidata.org/entity/Q421930,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0051696,amlodipine,http://dbpedia.org/resource/Amlodipine,http://www.wikidata.org/entity/Q411347,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0052796,azithromycin,http://dbpedia.org/resource/Azithromycin,http://www.wikidata.org/entity/Q165399,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0053091,benazepril,http://dbpedia.org/resource/Benazepril,http://www.wikidata.org/entity/Q592802,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0053799,bisoprolol,http://dbpedia.org/resource/Bisoprolol,http://www.wikidata.org/entity/Q412515,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0054201,budesonide,http://dbpedia.org/resource/Budesonide,http://www.wikidata.org/entity/Q422212,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0054836,carvedilol,http://dbpedia.org/resource/Carvedilol,http://www.wikidata.org/entity/Q412534,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0055003,cefepime,http://dbpedia.org/resource/Cefepime,http://www.wikidata.org/entity/Q2552927,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0055011,cefpodoxime,http://dbpedia.org/resource/Cefpodoxime,http://www.wikidata.org/entity/Q415173,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0055147,cetirizine,http://dbpedia.org/resource/Cetirizine,http://www.wikidata.org/entity/Q423075,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0055856,clarithromycin,http://dbpedia.org/resource/Clarithromycin,http://www.wikidata.org/entity/Q118551,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0057144,daptomycin,http://dbpedia.org/resource/Daptomycin,http://www.wikidata.org/entity/Q418747,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0057558,desogestrel,http://dbpedia.org/resource/Desogestrel,http://www.wikidata.org/entity/Q415304,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0057916,dienogest,http://dbpedia.org/resource/Dienogest,http://www.wikidata.org/entity/Q139160,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0058895,ebastine,http://dbpedia.org/resource/Ebastine,http://www.wikidata.org/entity/Q2327739,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0059623,estradiol valerate,http://dbpedia.org/resource/Estradiol_valerate,http://www.wikidata.org/entity/Q5401768,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0060277,ferrous gluconate,http://dbpedia.org/resource/Iron(II)_gluconate,http://www.wikidata.org/entity/Q27290556,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0060657,formoterol,http://dbpedia.org/resource/Formoterol,http://www.wikidata.org/entity/Q637247,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0060926,gabapentin,http://dbpedia.org/resource/Gabapentin,http://www.wikidata.org/entity/Q410352,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0061851,ondansetron,http://dbpedia.org/resource/Ondansetron,http://www.wikidata.org/entity/Q410011,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0063220,hypericin,http://dbpedia.org/resource/Hypericin,http://www.wikidata.org/entity/Q425409,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0063654,"insulin, leu(b25)-",http://dbpedia.org/resource/Insulin,http://www.wikidata.org/entity/Q27140613,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0064636,lamotrigine,http://dbpedia.org/resource/Lamotrigine,http://www.wikidata.org/entity/Q410346,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0065180,loratadine,http://dbpedia.org/resource/Loratadine,http://www.wikidata.org/entity/Q424049,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0065864,medroxyprogesterone acetate,http://dbpedia.org/resource/Medroxyprogesterone_acetate,http://www.wikidata.org/entity/Q2823834,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0066673,moclobemide,http://dbpedia.org/resource/Moclobemide,http://www.wikidata.org/entity/Q421934,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0068475,nebivolol,http://dbpedia.org/resource/Nebivolol,http://www.wikidata.org/entity/Q418130,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0070166,clopidogrel,http://dbpedia.org/resource/Clopidogrel,http://www.wikidata.org/entity/Q410237,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0072857,quinapril,http://dbpedia.org/resource/Quinapril,http://www.wikidata.org/entity/Q596022,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0072973,ramipril,http://dbpedia.org/resource/Ramipril,http://www.wikidata.org/entity/Q412666,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0073393,risperidone,http://dbpedia.org/resource/Risperidone,http://www.wikidata.org/entity/Q412443,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0073992,salmeterol,http://dbpedia.org/resource/Salmeterol,http://www.wikidata.org/entity/Q424333,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0074393,sertraline,http://dbpedia.org/resource/Sertraline,,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0074554,simvastatin,http://dbpedia.org/resource/Simvastatin,http://www.wikidata.org/entity/Q670131,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0075632,sumatriptan,http://dbpedia.org/resource/Sumatriptan,http://www.wikidata.org/entity/Q416978,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0076823,atomoxetine,http://dbpedia.org/resource/Atomoxetine,http://www.wikidata.org/entity/Q417240,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0076829,topiramate,http://dbpedia.org/resource/Topiramate,http://www.wikidata.org/entity/Q221174,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0078569,venlafaxine,http://dbpedia.org/resource/Venlafaxine,http://www.wikidata.org/entity/Q898407,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0078643,xylometazoline,http://dbpedia.org/resource/Xylometazoline,http://www.wikidata.org/entity/Q31030,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0078847,zopiclone,http://dbpedia.org/resource/Zopiclone,http://www.wikidata.org/entity/Q220426,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0079466,guanfacine,http://dbpedia.org/resource/Guanfacine,http://www.wikidata.org/entity/Q5613599,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0079950,other diseases of larynx,http://dbpedia.org/resource/Ileum,http://www.wikidata.org/entity/Q9637,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0081876,pantoprazole,http://dbpedia.org/resource/Pantoprazole,http://www.wikidata.org/entity/Q286846,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0082607,fluticasone,http://dbpedia.org/resource/Fluticasone,http://www.wikidata.org/entity/Q1002165,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0085096,peripheral vascular diseases,http://dbpedia.org/resource/Peripheral_artery_disease,http://www.wikidata.org/entity/Q26695607,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0085215,"ovarian failure, premature",http://dbpedia.org/resource/Premature_ovarian_failure,http://www.wikidata.org/entity/Q22467774,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0085542,pravastatin,http://dbpedia.org/resource/Pravastatin,http://www.wikidata.org/entity/Q1240093,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0085593,chills,http://dbpedia.org/resource/The_Chills,http://www.wikidata.org/entity/Q54878697,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0085602,polydipsia,http://dbpedia.org/resource/Polydipsia,http://www.wikidata.org/entity/Q929963,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0085614,first degree atrioventricular block,http://dbpedia.org/resource/First-degree_atrioventricular_block,http://www.wikidata.org/entity/Q3640986,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0085632,apathy,http://dbpedia.org/resource/Apathy,http://www.wikidata.org/entity/Q46545345,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0085636,photophobia,http://dbpedia.org/resource/Photophobia,http://www.wikidata.org/entity/Q281289,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0086140,dextran,http://dbpedia.org/resource/Dextran,http://www.wikidata.org/entity/Q423123,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0086543,cataract,http://dbpedia.org/resource/Cataract,http://www.wikidata.org/entity/Q127724,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0101588,adenovirus e3 proteins,http://dbpedia.org/resource/Adenoviridae,http://www.wikidata.org/entity/Q24719544,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0116569,esmolol,http://dbpedia.org/resource/Esmolol,http://www.wikidata.org/entity/Q418139,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0121243,"clpb protein, e coli",http://dbpedia.org/resource/CLPB,http://www.wikidata.org/entity/Q25419,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0123091,quetiapine,http://dbpedia.org/resource/Quetiapine,http://www.wikidata.org/entity/Q408535,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0149514,acute bronchitis,http://dbpedia.org/resource/Acute_bronchitis,http://www.wikidata.org/entity/Q173022,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0149516,chronic sinusitis,http://dbpedia.org/resource/Sinusitis,http://www.wikidata.org/entity/Q18558104,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0149696,food intolerance (disorder),http://dbpedia.org/resource/Food_intolerance,http://www.wikidata.org/entity/Q326648,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0149875,primary dysmenorrhea,http://dbpedia.org/resource/Primary_care,http://www.wikidata.org/entity/Q816422,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0149931,migraine disorders,http://dbpedia.org/resource/Migraine,http://www.wikidata.org/entity/Q133823,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0151205,periorbital edema,http://dbpedia.org/resource/Periorbital_puffiness,http://www.wikidata.org/entity/Q16964509,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0151482,megaloblastic anemia due to folate deficiency,http://dbpedia.org/resource/Megaloblastic_anemia,http://www.wikidata.org/entity/Q18554661,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0151786,muscle weakness,http://dbpedia.org/resource/Muscle_weakness,http://www.wikidata.org/entity/Q3508576,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0151827,eye pain,http://dbpedia.org/resource/Human_eye,http://www.wikidata.org/entity/Q81938,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0152025,polyneuropathy,http://dbpedia.org/resource/Polyneuropathy,http://www.wikidata.org/entity/Q1502312,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0152027,sensory disorders,http://dbpedia.org/resource/Sensory_system,http://www.wikidata.org/entity/Q7314317,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0152093,hypermobility syndrome,http://dbpedia.org/resource/Hypermobility_(joints),http://www.wikidata.org/entity/Q1110590,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0154038,benign neoplasm of thyroid gland,http://dbpedia.org/resource/Benign_tumor,http://www.wikidata.org/entity/Q826522,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0154208,disorder of endocrine ovary,http://dbpedia.org/resource/Disease,http://www.wikidata.org/entity/Q7113244,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0154411,moderate recurrent major depression,http://dbpedia.org/resource/Moderation,http://www.wikidata.org/entity/Q42844,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0154565,non-organic sleep disorder,http://dbpedia.org/resource/Organic_unit,http://www.wikidata.org/entity/Q177190,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0154702,monoplegia of lower limb,http://dbpedia.org/resource/Monoplegia,http://www.wikidata.org/entity/Q133105,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0154723,migraine with aura,http://dbpedia.org/resource/Migraine,http://www.wikidata.org/entity/Q18553762,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0154724,cerebral cyst,http://dbpedia.org/resource/Cerebrum,http://www.wikidata.org/entity/Q23599318,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0155001,subjective visual disturbance,http://dbpedia.org/resource/Subjectivity,http://www.wikidata.org/entity/Q18554191,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0155535,other abnormal auditory perceptions,http://dbpedia.org/resource/Abnormal_psychology,http://www.wikidata.org/entity/Q55604472,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0155679,acute pericarditis,http://dbpedia.org/resource/Acute_pericarditis,http://www.wikidata.org/entity/Q18554925,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0155692,other acute myocarditis,http://dbpedia.org/resource/Myocarditis,http://www.wikidata.org/entity/Q18556126,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0155808,other acute sinusitis,http://dbpedia.org/resource/Sinusitis,http://www.wikidata.org/entity/Q18554422,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0155829,enlargement of tonsil or adenoid,http://dbpedia.org/resource/Hypertrophy,http://www.wikidata.org/entity/Q180569,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0155840,hypertrophy of nasal turbinates,http://dbpedia.org/resource/Nasal_concha,http://www.wikidata.org/entity/Q216211,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0155880,intrinsic asthma,http://dbpedia.org/resource/Motivation,http://www.wikidata.org/entity/Q18558110,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0156146,crohn's disease of small intestine,http://dbpedia.org/resource/Crohn's_disease,http://www.wikidata.org/entity/Q1472,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0156202,calculus of gallbladder with other cholecystitis,http://dbpedia.org/resource/Calculus_(medicine),http://www.wikidata.org/entity/Q18555210,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0157917,pauciarticular juvenile rheumatoid arthritis,http://dbpedia.org/resource/Juvenile_idiopathic_arthritis,http://www.wikidata.org/entity/Q861224,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0158317,patellar tendonitis,http://dbpedia.org/resource/Patellar_tendinitis,http://www.wikidata.org/entity/Q1755457,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0158515,acquired deformity of pelvis,http://dbpedia.org/resource/Acquired_disorder,http://www.wikidata.org/entity/Q55082479,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0158728,other congenital valgus deformities of feet,http://dbpedia.org/resource/Congenital_disorder,http://www.wikidata.org/entity/Q55787044,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0159914,temporomandibular joint dislocation,http://dbpedia.org/resource/Temporomandibular_joint,http://www.wikidata.org/entity/Q50351399,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0162316,iron deficiency anemia,http://dbpedia.org/resource/Iron-deficiency_anemia,http://www.wikidata.org/entity/Q954674,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0162539,igg deficiency disorder,http://dbpedia.org/resource/IgG_deficiency,http://www.wikidata.org/entity/Q17094243,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0165703,imidapril,http://dbpedia.org/resource/Imidapril,http://www.wikidata.org/entity/Q1041804,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0172584,"ftsz84 protein, e coli",http://dbpedia.org/resource/Protein,http://www.wikidata.org/entity/Q25419,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0205882,"infections, parvovirus",http://dbpedia.org/resource/Infection,http://www.wikidata.org/entity/Q3367106,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0206460,enoxaparin,http://dbpedia.org/resource/Enoxaparin_sodium,http://www.wikidata.org/entity/Q416516,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0213771,tiotropium,http://dbpedia.org/resource/Tiotropium_bromide,http://www.wikidata.org/entity/Q424316,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0216784,valsartan,http://dbpedia.org/resource/Valsartan,http://www.wikidata.org/entity/Q155472,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0220870,lightheadedness,http://dbpedia.org/resource/Lightheadedness,http://www.wikidata.org/entity/Q57823162,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0221468,vitamin d-dependent rickets,http://dbpedia.org/resource/Vitamin,http://www.wikidata.org/entity/Q183392,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0231274,intolerant of heat,http://dbpedia.org/resource/Lactose_intolerance,http://www.wikidata.org/entity/Q16949811,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0231528,myalgia,http://dbpedia.org/resource/Myalgia,http://www.wikidata.org/entity/Q223663,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0231807,dyspnea on exertion,http://dbpedia.org/resource/Dyspnea,http://www.wikidata.org/entity/Q7139585,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0232292,chest tightness,http://dbpedia.org/resource/Chest_pain,http://www.wikidata.org/entity/Q592177,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0232492,upper abdominal pain,http://dbpedia.org/resource/Maxilla,http://www.wikidata.org/entity/Q81938,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0232940,secondary physiologic amenorrhea,http://dbpedia.org/resource/Secondary_sex_characteristic,http://www.wikidata.org/entity/Q334655,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0235046,paraesthesia skin,http://dbpedia.org/resource/Paresthesia,http://www.wikidata.org/entity/Q18558032,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0235082,"tremor, muscle",http://dbpedia.org/resource/Tremor,http://www.wikidata.org/entity/Q5883653,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0235721,heaviness in limbs,http://dbpedia.org/resource/Weight,http://www.wikidata.org/entity/Q18557964,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0236000,jaw pain,http://dbpedia.org/resource/Jaw,,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0236068,tongue swelling,http://dbpedia.org/resource/Tongue,http://www.wikidata.org/entity/Q979168,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0236792,asperger syndrome,http://dbpedia.org/resource/Asperger_syndrome,http://www.wikidata.org/entity/Q161790,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0236800,panic disorder with agoraphobia,http://dbpedia.org/resource/Panic_disorder,http://www.wikidata.org/entity/Q741713,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0236801,"phobia, specific",http://dbpedia.org/resource/Phobia,http://www.wikidata.org/entity/Q2015728,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0236818,selective mutism,http://dbpedia.org/resource/Selective_mutism,http://www.wikidata.org/entity/Q377493,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0236993,other sleep disorders,http://dbpedia.org/resource/Sleep_disorder,http://www.wikidata.org/entity/Q54972453,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0237849,peeling of skin,http://dbpedia.org/resource/Skin,http://www.wikidata.org/entity/Q17120550,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0238176,hypervitaminosis b6,http://dbpedia.org/resource/Hypervitaminosis_A,http://www.wikidata.org/entity/Q423927,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0240066,iron deficiency,http://dbpedia.org/resource/Iron_deficiency,http://www.wikidata.org/entity/Q17008739,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0241137,pallor of skin,http://dbpedia.org/resource/Pallor,http://www.wikidata.org/entity/Q2336398,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0242429,sore throat,http://dbpedia.org/resource/Sore_throat,http://www.wikidata.org/entity/Q2085267,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0242490,enthesopathy,http://dbpedia.org/resource/Enthesopathy,http://www.wikidata.org/entity/Q52844,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0243025,hantavirus pulmonary syndrome,http://dbpedia.org/resource/Hantavirus_pulmonary_syndrome,http://www.wikidata.org/entity/Q6137239,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0245561,duloxetine,http://dbpedia.org/resource/Duloxetine,http://www.wikidata.org/entity/Q411932,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0248719,telmisartan,http://dbpedia.org/resource/Telmisartan,http://www.wikidata.org/entity/Q733186,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0257190,ivabradine,http://dbpedia.org/resource/Ivabradine,http://www.wikidata.org/entity/Q27158823,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0259347,"ac-odv-e66 protein, autographa californica nucleopolyhedrovirus",http://dbpedia.org/resource/Protein,http://www.wikidata.org/entity/Q2419445,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0260463,personal history of certain other diseases,http://dbpedia.org/resource/Personal_History,http://www.wikidata.org/entity/Q29584380,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0260464,personal history of infectious and parasitic diseases,http://dbpedia.org/resource/Personal_History,http://www.wikidata.org/entity/Q1601794,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0260470,personal history of diseases of the respiratory system,http://dbpedia.org/resource/Personal_History,http://www.wikidata.org/entity/Q3286546,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0260471,personal history of diseases of the digestive system,http://dbpedia.org/resource/Personal_History,http://www.wikidata.org/entity/Q18553363,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0260485,personal history of allergy to other antibiotic agents,http://dbpedia.org/resource/Personal_History,http://www.wikidata.org/entity/Q433854,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0260506,family history of malignant neoplasm of gastrointestinal tract,http://dbpedia.org/resource/Family,http://www.wikidata.org/entity/Q18556166,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0260526,encounter due to family history of diabetes mellitus,http://dbpedia.org/resource/Encounter_(magazine),http://www.wikidata.org/entity/Q12206,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0260698,other postprocedural status,http://dbpedia.org/resource/List_of_surgical_procedures,http://www.wikidata.org/entity/Q980709,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0261950,other and unspecified vaccines and biological substances causing adverse effects in therapeutic use,http://dbpedia.org/resource/Vaccine,http://www.wikidata.org/entity/Q1402851,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0263361,psoriasis vulgaris,http://dbpedia.org/resource/Psoriasis,http://www.wikidata.org/entity/Q179945,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0263978,disorder of soft tissue,http://dbpedia.org/resource/Disease,http://www.wikidata.org/entity/Q18553680,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0264221,disorder of upper respiratory system,http://dbpedia.org/resource/Disease,http://www.wikidata.org/entity/Q3276159,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0264222,acute upper respiratory infection,http://dbpedia.org/resource/Acute_(medicine),http://www.wikidata.org/entity/Q3276159,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0265122,disorder of pericardium,http://dbpedia.org/resource/Disease,http://www.wikidata.org/entity/Q18553502,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0265615,congenital deformity of hip joint,http://dbpedia.org/resource/Congenital_disorder,http://www.wikidata.org/entity/Q28792725,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0267613,disorder of appendix,http://dbpedia.org/resource/Disease,http://www.wikidata.org/entity/Q18555993,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0268799,acquired renal cystic disease,http://dbpedia.org/resource/Immunodeficiency,http://www.wikidata.org/entity/Q16819853,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0270477,recurrent major depression in remission,http://dbpedia.org/resource/Relapse,http://www.wikidata.org/entity/Q42844,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0270549,generalized anxiety disorder,http://dbpedia.org/resource/Generalized_anxiety_disorder,http://www.wikidata.org/entity/Q845224,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0270736,essential tremor,http://dbpedia.org/resource/Essential_tremor,http://www.wikidata.org/entity/Q693519,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0270850,idiopathic generalized epilepsy,http://dbpedia.org/resource/Idiopathic_generalized_epilepsy,http://www.wikidata.org/entity/Q5532415,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0275804,streptococcal tonsillitis,http://dbpedia.org/resource/Streptococcal_pharyngitis,http://www.wikidata.org/entity/Q186470,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0281856,generalized aches and pains,http://dbpedia.org/resource/Generalization,http://www.wikidata.org/entity/Q16256979,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0282350,sexual abuse,http://dbpedia.org/resource/Sexual_abuse,http://www.wikidata.org/entity/Q3743620,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0282386,levofloxacin,http://dbpedia.org/resource/Levofloxacin,http://www.wikidata.org/entity/Q424193,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0292818,ritonavir,http://dbpedia.org/resource/Ritonavir,http://www.wikidata.org/entity/Q422618,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0293359,insulin lispro,http://dbpedia.org/resource/Insulin_lispro,http://www.wikidata.org/entity/Q3492616,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0296800,fexofenadine,http://dbpedia.org/resource/Fexofenadine,http://www.wikidata.org/entity/Q415122,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0297635,rizatriptan,http://dbpedia.org/resource/Rizatriptan,http://www.wikidata.org/entity/Q212171,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0298130,montelukast,http://dbpedia.org/resource/Montelukast,http://www.wikidata.org/entity/Q417767,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0299792,aripiprazole,http://dbpedia.org/resource/Aripiprazole,http://www.wikidata.org/entity/Q411188,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0315421,"salmonella ii 4,12:g,z62:-",http://dbpedia.org/resource/Salmonellosis,http://www.wikidata.org/entity/Q326648,https://dbpedia.org/ontology/Species,
+C0316729,salmonella iiib 38:(k):z55,http://dbpedia.org/resource/Salmonella,http://www.wikidata.org/entity/Q27281565,https://dbpedia.org/ontology/Species,
+C0317103,salmonella iiib 47:r:z53:(z60),http://dbpedia.org/resource/Salmonella,http://www.wikidata.org/entity/Q326648,https://dbpedia.org/ontology/Species,
+C0317205,salmonella iiib 50:z10:z:(z56),http://dbpedia.org/resource/Salmonella,http://www.wikidata.org/entity/Q54871863,https://dbpedia.org/ontology/Species,
+C0317442,salmonella v 66:z65:-,http://dbpedia.org/resource/Salmonella,http://www.wikidata.org/entity/Q54995864,https://dbpedia.org/ontology/Species,
+C0338480,common migraine,http://dbpedia.org/resource/Migraine,http://www.wikidata.org/entity/Q133823,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0338483,migraine with prolonged aura,http://dbpedia.org/resource/Migraine,http://www.wikidata.org/entity/Q18553762,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0338908,mixed anxiety and depressive disorder,http://dbpedia.org/resource/Multiracial,http://www.wikidata.org/entity/Q544006,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0338959,atypical anorexia nervosa,http://dbpedia.org/resource/Atypical_depression,http://www.wikidata.org/entity/Q131749,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0338960,atypical bulimia nervosa,http://dbpedia.org/resource/Atypical_depression,http://www.wikidata.org/entity/Q180913,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0339004,hyperkinetic conduct disorder,http://dbpedia.org/resource/Attention_deficit_hyperactivity_disorder,http://www.wikidata.org/entity/Q596474,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0341102,gastroesophageal reflux disease without esophagitis,http://dbpedia.org/resource/Gastroesophageal_reflux_disease,http://www.wikidata.org/entity/Q223591,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0341106,eosinophilic esophagitis,http://dbpedia.org/resource/Eosinophilic_esophagitis,http://www.wikidata.org/entity/Q2057356,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0342115,non-toxic uninodular goiter,http://dbpedia.org/resource/Toxicity,http://www.wikidata.org/entity/Q18554462,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0342571,constitutional tall stature,http://dbpedia.org/resource/Gigantism,http://www.wikidata.org/entity/Q1622541,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0342744,fructose metabolism disorder,http://dbpedia.org/resource/Fructose,http://www.wikidata.org/entity/Q45317175,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0344315,depressed mood,http://dbpedia.org/resource/Depression_(mood),http://www.wikidata.org/entity/Q188638,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0347539,superficial injury of scalp,http://dbpedia.org/resource/Fascia,http://www.wikidata.org/entity/Q9622,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0348186,"herpesviral infection, unspecified",http://dbpedia.org/resource/Herpesviridae,http://www.wikidata.org/entity/Q734512,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0348190,zoster without complication,http://dbpedia.org/resource/Shingles,http://www.wikidata.org/entity/Q182155,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0348426,benign neoplasm of meninges,http://dbpedia.org/resource/Benign_tumor,http://www.wikidata.org/entity/Q369157,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0348444,other specified nontoxic goiter,http://dbpedia.org/resource/Toxicity,http://www.wikidata.org/entity/Q18554462,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0348474,deficiency of other specified b group vitamins,http://dbpedia.org/resource/Vitamin_B6,http://www.wikidata.org/entity/Q266008,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0348475,deficiency of other specified nutrient elements,http://dbpedia.org/resource/Deficiency_(medicine),http://www.wikidata.org/entity/Q2053759,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0348481,other specified hyperalimentation,http://dbpedia.org/resource/Overnutrition,http://www.wikidata.org/entity/Q16956975,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0348485,other lactose intolerance,http://dbpedia.org/resource/Lactose_intolerance,http://www.wikidata.org/entity/Q219223,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0348486,other disorders of intestinal carbohydrate absorption,http://dbpedia.org/resource/Disease,http://www.wikidata.org/entity/Q45314343,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0348489,other sphingolipidosis,http://dbpedia.org/resource/Sphingolipidoses,http://www.wikidata.org/entity/Q2309612,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0348494,other hyperlipidemia,http://dbpedia.org/resource/Hyperlipidemia,http://www.wikidata.org/entity/Q1079120,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0348547,other chorioretinal inflammations,http://dbpedia.org/resource/Choroid,http://www.wikidata.org/entity/Q18554348,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0348569,other disorders of refraction,http://dbpedia.org/resource/Eye_movement,http://www.wikidata.org/entity/Q470427,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0348570,visual disturbances and blindness (h53-h54),http://dbpedia.org/resource/Vision_disorder,http://www.wikidata.org/entity/Q54817240,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0348571,other visual disturbances,http://dbpedia.org/resource/Vision_disorder,http://www.wikidata.org/entity/Q18554191,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0348621,other and unspecified atrioventricular block,http://dbpedia.org/resource/Atrioventricular_block,http://www.wikidata.org/entity/Q300121,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0348623,other and unspecified right bundle-branch block,http://dbpedia.org/resource/Right_bundle_branch_block,http://www.wikidata.org/entity/Q180375,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0348635,cerebral infarction due to unspecified occlusion or stenosis of cerebral arteries,http://dbpedia.org/resource/Cerebral_infarction,http://www.wikidata.org/entity/Q1209150,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0348686,other acute lower respiratory infections (j20-j22),http://dbpedia.org/resource/Acute_(medicine),http://www.wikidata.org/entity/Q2859739,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0348689,other allergic rhinitis,http://dbpedia.org/resource/Allergic_rhinitis,http://www.wikidata.org/entity/Q272436,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0348693,other specified chronic obstructive pulmonary disease,http://dbpedia.org/resource/Chronic_obstructive_pulmonary_disease,http://www.wikidata.org/entity/Q199804,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0348724,other forms of stomatitis,http://dbpedia.org/resource/Polymorphism_(biology),http://www.wikidata.org/entity/Q47166290,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0348729,other acute gastritis,http://dbpedia.org/resource/Pain,http://www.wikidata.org/entity/Q183130,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0348730,other gastritis,http://dbpedia.org/resource/Gastritis,http://www.wikidata.org/entity/Q183130,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0348751,other specified diseases of liver,http://dbpedia.org/resource/Disease,http://www.wikidata.org/entity/Q54946093,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0348774,other problems related to lifestyle,http://dbpedia.org/resource/Lifestyle_(sociology),http://www.wikidata.org/entity/Q626503,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0348819,mixed asthma,http://dbpedia.org/resource/Multiracial,http://www.wikidata.org/entity/Q35869,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0348931,other specified diabetes mellitus with other specified complications,http://dbpedia.org/resource/Diabetes_mellitus,http://www.wikidata.org/entity/Q2053759,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0348978,herpesviral vesicular dermatitis,http://dbpedia.org/resource/Herpesviridae,http://www.wikidata.org/entity/Q1613885,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0349026,benign neoplasm of peripheral nerves and autonomic nervous system,http://dbpedia.org/resource/Benign_tumor,http://www.wikidata.org/entity/Q18555138,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0349077,pericardial effusion - noninflammatory,http://dbpedia.org/resource/Pericardial_effusion,http://www.wikidata.org/entity/Q1306218,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0349114,mental and behavioral disorders due to use of cannabinoids: harmful use,http://dbpedia.org/resource/Mental_disorder,http://www.wikidata.org/entity/Q209647,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0349164,"mental and behavioral disorders due to use of tobacco, harmful use",http://dbpedia.org/resource/Mental_disorder,http://www.wikidata.org/entity/Q18553444,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0349212,"bipolar affective disorder, current episode mild or moderate depression",http://dbpedia.org/resource/Bipolar_disorder,http://www.wikidata.org/entity/Q18966903,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0349214,"bipolar affective disorder, currently in remission",http://dbpedia.org/resource/Bipolar_disorder,http://www.wikidata.org/entity/Q131755,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0349216,other depressive episodes,http://dbpedia.org/resource/Major_depressive_disorder,http://www.wikidata.org/entity/Q42844,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0349217,"depressive episode, unspecified",http://dbpedia.org/resource/Major_depressive_episode,http://www.wikidata.org/entity/Q42844,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0349219,"recurrent depressive disorder, current episode mild",http://dbpedia.org/resource/Major_depressive_disorder,http://www.wikidata.org/entity/Q42844,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0349234,other specified anxiety disorders,http://dbpedia.org/resource/Anxiety_disorder,http://www.wikidata.org/entity/Q2053759,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0349236,predominantly obsessional thoughts or ruminations,http://dbpedia.org/resource/Thought,http://www.wikidata.org/entity/Q6048309,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0349237,predominantly compulsive acts [obsessional rituals],http://dbpedia.org/resource/Compulsive_behavior,http://www.wikidata.org/entity/Q24112688,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0349238,mixed obsessional thoughts and acts,http://dbpedia.org/resource/Mixed_(United_Kingdom_ethnicity_category),http://www.wikidata.org/entity/Q6048309,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0349241,other reactions to severe stress,http://dbpedia.org/resource/Electrophilic_aromatic_substitution,http://www.wikidata.org/entity/Q45317490,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0349242,"reaction to severe stress, unspecified",http://dbpedia.org/resource/Emotion,http://www.wikidata.org/entity/Q55789462,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0349244,dissociative motor disorder,http://dbpedia.org/resource/Functional_weakness,http://www.wikidata.org/entity/Q2627467,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0349247,mixed dissociative [conversion] disorders,http://dbpedia.org/resource/Multiracial,http://www.wikidata.org/entity/Q2627467,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0349249,other somatoform disorders,http://dbpedia.org/resource/Somatic_symptom_disorder,http://www.wikidata.org/entity/Q51718774,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0349281,other habit and impulse disorders,http://dbpedia.org/resource/Habit,http://www.wikidata.org/entity/Q36529775,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0349324,other developmental disorders of speech and language,http://dbpedia.org/resource/Developmental_disorder,http://www.wikidata.org/entity/Q51718774,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0349336,childhood emotional disorder,http://dbpedia.org/resource/Childhood,http://www.wikidata.org/entity/Q1313510,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0349337,childhood phobic anxiety disorder,http://dbpedia.org/resource/Childhood,http://www.wikidata.org/entity/Q175854,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0349339,other childhood emotional disorders,http://dbpedia.org/resource/Childhood,http://www.wikidata.org/entity/Q51718774,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0349350,unspecified behavioral and emotional disorders with onset usually occurring in childhood and adolescence,http://dbpedia.org/resource/Behavior,http://www.wikidata.org/entity/Q55345908,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0360564,mometasone,http://dbpedia.org/resource/Mometasone_furoate,http://www.wikidata.org/entity/Q28208887,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0362825,rat epithelium ab.ige:acnc:pt:ser:qn,http://dbpedia.org/resource/Rat,http://www.wikidata.org/entity/Q26018,https://dbpedia.org/class/yago/Organism100004475,http://www.wikidata.org/entity/Q3736076
+C0376175,bell palsy,http://dbpedia.org/resource/Bell's_palsy,http://www.wikidata.org/entity/Q1135338,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0377265,levetiracetam,http://dbpedia.org/resource/Levetiracetam,http://www.wikidata.org/entity/Q417227,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0392048,postural kyphosis,http://dbpedia.org/resource/Kyphosis,http://www.wikidata.org/entity/Q478389,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0395986,other chronic sinusitis,http://dbpedia.org/resource/Sinusitis,http://www.wikidata.org/entity/Q18558104,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0401149,chronic constipation,http://dbpedia.org/resource/Chronic_condition,http://www.wikidata.org/entity/Q178436,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0405578,gigantism and acromegaly,http://dbpedia.org/resource/Gigantism,http://www.wikidata.org/entity/Q189580,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0423636,cardiac pain,http://dbpedia.org/resource/Heart,http://www.wikidata.org/entity/Q81938,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0423729,chest pain on breathing,http://dbpedia.org/resource/Chest_pain,http://www.wikidata.org/entity/Q7487276,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0424099,reduced concentration,http://dbpedia.org/resource/Redox,http://www.wikidata.org/entity/Q54906945,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0426576,gastrointestinal symptom,http://dbpedia.org/resource/Gastrointestinal_disease,http://www.wikidata.org/entity/Q186676,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0428977,bradycardia,http://dbpedia.org/resource/Bradycardia,,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0451817,dietary selenium deficiency,http://dbpedia.org/resource/Diet_(nutrition),http://www.wikidata.org/entity/Q26987394,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0451818,dietary zinc deficiency,http://dbpedia.org/resource/Diet_(nutrition),http://www.wikidata.org/entity/Q26987394,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0451819,simple obesity,http://dbpedia.org/resource/Herbalism,http://www.wikidata.org/entity/Q12174,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0454643,word finding difficulty (disorder),http://dbpedia.org/resource/Anomic_aphasia,http://www.wikidata.org/entity/Q3409827,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0476405,lung function testing abnormal,http://dbpedia.org/resource/Lung,http://www.wikidata.org/entity/Q18554099,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0476481,chronic intractable pain,http://dbpedia.org/resource/Chronic_pain,http://www.wikidata.org/entity/Q57518034,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0476486,generalized enlarged lymph nodes,http://dbpedia.org/resource/Generalised_epilepsy,http://www.wikidata.org/entity/Q725345,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0476504,abnormal immunological findings in csf,http://dbpedia.org/resource/Abnormality_(behavior),http://www.wikidata.org/entity/Q126223,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0477300,other iron deficiency anemias,http://dbpedia.org/resource/Iron-deficiency_anemia,http://www.wikidata.org/entity/Q7070519,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0477301,other dietary vitamin b12 deficiency anemia,http://dbpedia.org/resource/Diet_(nutrition),http://www.wikidata.org/entity/Q32786207,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0477318,other specified disorders of white blood cells,http://dbpedia.org/resource/Disease,http://www.wikidata.org/entity/Q890200,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0477369,episodic and paroxysmal disorders (g40-g47),http://dbpedia.org/resource/Episodic_memory,http://www.wikidata.org/entity/Q32038804,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0477371,other epilepsy,http://dbpedia.org/resource/Epilepsy,http://www.wikidata.org/entity/Q41571,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0477373,other forms of migraine,http://dbpedia.org/resource/Neuronal_ceroid_lipofuscinosis,http://www.wikidata.org/entity/Q47166290,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0477374,other specified headache syndromes,http://dbpedia.org/resource/Headache,http://www.wikidata.org/entity/Q2053759,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0477424,other specified disorders of central nervous system,http://dbpedia.org/resource/Genitourinary_system,http://www.wikidata.org/entity/Q47273,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0477506,other specified nonscarring hair loss,http://dbpedia.org/resource/Noncicatricial_alopecia,http://www.wikidata.org/entity/Q2697787,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0477545,other juvenile arthritis,http://dbpedia.org/resource/Childhood_arthritis,http://www.wikidata.org/entity/Q861224,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0477601,other and unspecified kyphosis,http://dbpedia.org/resource/Kyphosis,http://www.wikidata.org/entity/Q478389,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0477632,other dorsalgia,http://dbpedia.org/resource/Back_pain,http://www.wikidata.org/entity/Q29585129,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0477730,other and unspecified hydronephrosis,http://dbpedia.org/resource/Hydronephrosis,http://www.wikidata.org/entity/Q730877,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0477732,"obstructive and reflux uropathy, unspecified",http://dbpedia.org/resource/Obstructive_lung_disease,http://www.wikidata.org/entity/Q2013137,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0477751,other cystitis,http://dbpedia.org/resource/Urinary_tract_infection,http://www.wikidata.org/entity/Q246084,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0478007,other malformations of cerebral vessels,http://dbpedia.org/resource/Congenital_disorder,http://www.wikidata.org/entity/Q191570,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0478067,other reduction defects of upper limb(s),http://dbpedia.org/resource/Reduction_(orthopedic_surgery),http://www.wikidata.org/entity/Q55787046,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0478119,other and unspecified abdominal pain,http://dbpedia.org/resource/Abdominal_pain,http://www.wikidata.org/entity/Q1402851,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0478124,other and unspecified skin changes,http://dbpedia.org/resource/Skin_(TV_series),http://www.wikidata.org/entity/Q1422034,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0478129,other and unspecified lack of coordination,http://dbpedia.org/resource/Ataxia,http://www.wikidata.org/entity/Q30568174,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0478130,other and unspecified symptoms and signs involving the nervous and musculoskeletal systems,http://dbpedia.org/resource/Symptom,http://www.wikidata.org/entity/Q1402851,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0478135,other amnesia,http://dbpedia.org/resource/Amnesia,http://www.wikidata.org/entity/Q11072,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0478137,other and unspecified disturbances of smell and taste,http://dbpedia.org/resource/Disturbance_(ecology),http://www.wikidata.org/entity/Q1402851,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0478148,other chronic pain,http://dbpedia.org/resource/Chronic_pain,http://www.wikidata.org/entity/Q81938,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0478161,"abnormal immunological finding in serum, unspecified",http://dbpedia.org/resource/Abnormality_(behavior),http://www.wikidata.org/entity/Q620918,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0478391,injury of muscles and tendons of unspecified body region,http://dbpedia.org/resource/Sports_injury,http://www.wikidata.org/entity/Q21422569,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0478589,encounter for persons with potential health hazards related to socioeconomic and psychosocial circumstances,http://dbpedia.org/resource/Random_encounter,http://www.wikidata.org/entity/Q51782128,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0478629,"family history of other endocrine, nutritional and metabolic diseases",http://dbpedia.org/resource/Family,http://www.wikidata.org/entity/Q51781928,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0478635,personal history of other specified conditions,http://dbpedia.org/resource/Personal_History,http://www.wikidata.org/entity/Q29584380,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0484238,ipomoea batatas ab.ige:acnc:pt:ser:qn,http://dbpedia.org/resource/Sweet_potato,http://www.wikidata.org/entity/Q778,https://dbpedia.org/class/yago/Organism100004475,http://www.wikidata.org/entity/Q3736076
+C0494200,benign neoplasm of brain and other parts of central nervous system,http://dbpedia.org/resource/Benign_tumor,http://www.wikidata.org/entity/Q18553651,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0494266,other specified immunodeficiencies,http://dbpedia.org/resource/Immunodeficiency,http://www.wikidata.org/entity/Q2053759,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0494284,type 1 diabetes mellitus without complication,http://dbpedia.org/resource/Diabetes_mellitus,http://www.wikidata.org/entity/Q4198677,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0494314,other and unspecified adrenocortical insufficiency,http://dbpedia.org/resource/Adrenal_insufficiency,http://www.wikidata.org/entity/Q18553874,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0494319,"short stature, not elsewhere classified",http://dbpedia.org/resource/Short_stature,http://www.wikidata.org/entity/Q18554238,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0494397,mild depressive episode,http://dbpedia.org/resource/Mild_ale,http://www.wikidata.org/entity/Q42844,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0494398,moderate depressive episode,http://dbpedia.org/resource/Moderation,http://www.wikidata.org/entity/Q42844,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0494399,severe depressive episode without psychotic symptoms,http://dbpedia.org/resource/Major_depressive_episode,http://www.wikidata.org/entity/Q18966903,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0494427,specific disorder of arithmetical skills,http://dbpedia.org/resource/Sensitivity_and_specificity,http://www.wikidata.org/entity/Q742672,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0494559,diseases of inner ear,http://dbpedia.org/resource/Ileum,http://www.wikidata.org/entity/Q212344,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0494659,other chronic obstructive pulmonary disease,http://dbpedia.org/resource/Chronic_obstructive_pulmonary_disease,http://www.wikidata.org/entity/Q199804,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0494660,predominantly allergic asthma,http://dbpedia.org/resource/Asthma,http://www.wikidata.org/entity/Q18558124,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0494797,"fatty (change of) liver, not elsewhere classified",http://dbpedia.org/resource/Fatty_acid,http://www.wikidata.org/entity/Q21117411,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0494831,other atopic dermatitis,http://dbpedia.org/resource/Atopic_dermatitis,http://www.wikidata.org/entity/Q268667,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0494856,other nonscarring hair loss,http://dbpedia.org/resource/Noncicatricial_alopecia,http://www.wikidata.org/entity/Q2697787,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0494956,infantile idiopathic scoliosis,http://dbpedia.org/resource/Infant,http://www.wikidata.org/entity/Q18966127,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0494994,"neuralgia and neuritis, unspecified",http://dbpedia.org/resource/Neuralgia,http://www.wikidata.org/entity/Q2307256,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0495111,excessive and frequent menstruation with regular cycle,http://dbpedia.org/resource/Menstruation,http://www.wikidata.org/entity/Q12171,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0495587,atresia and stenosis of ureter,http://dbpedia.org/resource/Atresia,http://www.wikidata.org/entity/Q18554664,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0495673,"splenomegaly, not elsewhere classified",http://dbpedia.org/resource/Splenomegaly,http://www.wikidata.org/entity/Q18554238,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0495709,abnormal levels of other serum enzymes,http://dbpedia.org/resource/Abnormality_(behavior),http://www.wikidata.org/entity/Q675010,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0495710,abnormal level of unspecified serum enzyme,http://dbpedia.org/resource/Abnormality_(behavior),http://www.wikidata.org/entity/Q55443276,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0495712,other abnormal immunological findings in serum,http://dbpedia.org/resource/Abnormality_(behavior),http://www.wikidata.org/entity/Q126223,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0495714,other specified abnormal immunological findings in serum,http://dbpedia.org/resource/Abnormality_(behavior),http://www.wikidata.org/entity/Q2053759,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0496570,observation for suspected mental and behavioral disorders,http://dbpedia.org/resource/Observation,http://www.wikidata.org/entity/Q334401,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0496699,problem related to life management difficulty,http://dbpedia.org/resource/Problem_solving,http://www.wikidata.org/entity/Q211115,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0496708,family history of certain disabilities and chronic diseases (leading to disablement),http://dbpedia.org/resource/Family,http://www.wikidata.org/entity/Q2319892,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0496722,"personal history of endocrine, nutritional and metabolic diseases",http://dbpedia.org/resource/Personal_History,http://www.wikidata.org/entity/Q51781928,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0496723,personal history of diseases of the nervous system and sense organs,http://dbpedia.org/resource/Personal_History,http://www.wikidata.org/entity/Q1345738,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0496724,personal history of other diseases and conditions,http://dbpedia.org/resource/Personal_History,http://www.wikidata.org/entity/Q29586114,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0496946,neoplasm of uncertain or unknown behavior of pineal gland,http://dbpedia.org/resource/Neoplasm,,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0497127,weakness/tiredness general,http://dbpedia.org/resource/Weakness,http://www.wikidata.org/entity/Q317977,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0497337,breathing problem other,http://dbpedia.org/resource/Respiratory_system,http://www.wikidata.org/entity/Q14864089,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0497342,throat symptom/complaint,http://dbpedia.org/resource/Pharynx,http://www.wikidata.org/entity/Q1473099,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0497366,change in color of skin,http://dbpedia.org/resource/Menopause,http://www.wikidata.org/entity/Q133696,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0522224,paralysed,http://dbpedia.org/resource/Paralysis,http://www.wikidata.org/entity/Q29810360,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0528166,zolmitriptan,http://dbpedia.org/resource/Zolmitriptan,http://www.wikidata.org/entity/Q218820,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0534301,rupatadine,http://dbpedia.org/resource/Rupatadine,http://www.wikidata.org/entity/Q423450,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0538927,celecoxib,http://dbpedia.org/resource/Celecoxib,http://www.wikidata.org/entity/Q408801,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0540623,naratriptan,http://dbpedia.org/resource/Naratriptan,http://www.wikidata.org/entity/Q421315,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0542476,forgetful,http://dbpedia.org/resource/Forgetting,,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0547030,visual disturbance,http://dbpedia.org/resource/Vision_disorder,http://www.wikidata.org/entity/Q18554191,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0549397,deviated nasal septum,http://dbpedia.org/resource/Nasal_septum_deviation,http://www.wikidata.org/entity/Q500634,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0549682,phyllostachys pubescens ab.ige:acnc:pt:ser:qn,http://dbpedia.org/resource/Phyllostachys_edulis,http://www.wikidata.org/entity/Q16570127,https://dbpedia.org/class/yago/Organism100004475,http://www.wikidata.org/entity/Q3736076
+C0553604,myotonic disorders,http://dbpedia.org/resource/Myotonia,http://www.wikidata.org/entity/Q9390341,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0560024,swelling of eyelid,http://dbpedia.org/resource/Swelling_(medical),http://www.wikidata.org/entity/Q979168,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0563243,poor coordination,http://dbpedia.org/resource/Poverty,http://www.wikidata.org/entity/Q1269351,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0579400,salmonella antarctica,http://dbpedia.org/resource/Salmonella,http://www.wikidata.org/entity/Q326648,https://dbpedia.org/ontology/Species,
+C0579986,disturbance of activity and attention,http://dbpedia.org/resource/Hyperkinetic_disorder,http://www.wikidata.org/entity/Q424221,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0595957,medical encounter for allergen desensitization,http://dbpedia.org/resource/Medicine,http://www.wikidata.org/entity/Q54897647,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0623097,cardura e10,http://dbpedia.org/resource/Doxazosin,http://www.wikidata.org/entity/Q54907385,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0657912,pregabalin,http://dbpedia.org/resource/Pregabalin,http://www.wikidata.org/entity/Q412174,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0678189,"hyperlipidemia, group a",http://dbpedia.org/resource/Hyperlipidemia,http://www.wikidata.org/entity/Q1079120,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0700201,dyssomnias,http://dbpedia.org/resource/Dyssomnia,,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0700639,"pyloric stenosis, hypertrophic",http://dbpedia.org/resource/Pyloric_stenosis,http://www.wikidata.org/entity/Q18554354,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0717550,candesartan,http://dbpedia.org/resource/Candesartan,http://www.wikidata.org/entity/Q415970,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0717758,etanercept,http://dbpedia.org/resource/Etanercept,http://www.wikidata.org/entity/Q415343,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0728936,disorder of circulatory system,http://dbpedia.org/resource/Disease,http://www.wikidata.org/entity/Q11068,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0743330,resting dyspnea,http://dbpedia.org/resource/Dyspnea,http://www.wikidata.org/entity/Q835950,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0751362,narcolepsy-cataplexy syndrome,http://dbpedia.org/resource/Narcolepsy,http://www.wikidata.org/entity/Q189561,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0751908,vestibular neuronitis,http://dbpedia.org/resource/Labyrinthitis,http://www.wikidata.org/entity/Q1571398,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0754647,frovatriptan,http://dbpedia.org/resource/Frovatriptan,http://www.wikidata.org/entity/Q410195,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0754659,dutasteride,http://dbpedia.org/resource/Dutasteride,http://www.wikidata.org/entity/Q424760,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0759933,eletriptan,http://dbpedia.org/resource/Eletriptan,http://www.wikidata.org/entity/Q415032,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0770343,pancrelipase,http://dbpedia.org/resource/Pancrelipase,http://www.wikidata.org/entity/Q7130425,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0795635,"insulin, regular, human",http://dbpedia.org/resource/Insulin,http://www.wikidata.org/entity/Q2893248,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0803614,escherichia coli f41:prthr:pt:tsmi:ord:if,http://dbpedia.org/resource/Escherichia_coli,http://www.wikidata.org/entity/Q25419,https://dbpedia.org/class/yago/Organism100004475,http://www.wikidata.org/entity/Q3736076
+C0813171,st. john's wort extract,http://dbpedia.org/resource/Hypericum_perforatum,http://www.wikidata.org/entity/Q26308312,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0837151,transient dissociate [conversion] disorders occurring in childhood and adolescence,http://dbpedia.org/resource/Homelessness,http://www.wikidata.org/entity/Q18556048,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0837156,"somatoform autonomic dysfunction, lower gastrointestinal tract",http://dbpedia.org/resource/Somatic_symptom_disorder,http://www.wikidata.org/entity/Q31861950,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0837177,spastic hemiplegic cerebral palsy,http://dbpedia.org/resource/Spastic,http://www.wikidata.org/entity/Q7573994,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0838482,"ankylosing spondylitis, multiple sites in spine",http://dbpedia.org/resource/Ankylosing_spondylitis,http://www.wikidata.org/entity/Q52849,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0838984,"immobility syndrome (paraplegic), ankle and foot",http://dbpedia.org/resource/Syndrome,http://www.wikidata.org/entity/Q18555298,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0851578,sleep disorders,http://dbpedia.org/resource/Sleep_disorder,http://www.wikidata.org/entity/Q177190,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0857326,hot feeling in feet,http://dbpedia.org/resource/Temperature,http://www.wikidata.org/entity/Q21986460,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0863093,cold symptoms,http://dbpedia.org/resource/Common_cold,http://www.wikidata.org/entity/Q1385411,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0869050,"vascular headache, not elsewhere classified in icd10cm",http://dbpedia.org/resource/Vascular_headache,http://www.wikidata.org/entity/Q18554238,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0869083,"other specified congenital malformation syndromes, not elsewhere classified in icd10cm",http://dbpedia.org/resource/Congenital_disorder,http://www.wikidata.org/entity/Q18554238,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0869098,"other adverse food reactions, not elsewhere classified in icd10cm",http://dbpedia.org/resource/Adverse_food_reaction,http://www.wikidata.org/entity/Q4686722,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0877792,"sleep disorders, circadian rhythm",http://dbpedia.org/resource/Circadian_rhythm_sleep_disorder,http://www.wikidata.org/entity/Q208353,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0905464,landiolol,http://dbpedia.org/resource/Landiolol,http://www.wikidata.org/entity/Q6484656,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0907402,insulin glargine,http://dbpedia.org/resource/Insulin_glargine,http://www.wikidata.org/entity/Q417317,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0908935,desloratadine,http://dbpedia.org/resource/Desloratadine,http://www.wikidata.org/entity/Q418060,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0914729,almotriptan,http://dbpedia.org/resource/Almotriptan,http://www.wikidata.org/entity/Q409729,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0920350,autoimmune thyroiditis,http://dbpedia.org/resource/Autoimmune_thyroiditis,http://www.wikidata.org/entity/Q187842,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0936227,abnormal weight loss (finding),http://dbpedia.org/resource/Weight_loss,http://www.wikidata.org/entity/Q1137463,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0937846,esomeprazole,http://dbpedia.org/resource/Esomeprazole,http://www.wikidata.org/entity/Q553223,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0961485,eplerenone,http://dbpedia.org/resource/Eplerenone,http://www.wikidata.org/entity/Q423804,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0965129,rosuvastatin,http://dbpedia.org/resource/Rosuvastatin,http://www.wikidata.org/entity/Q415159,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0971637,agomelatine,http://dbpedia.org/resource/Agomelatine,http://www.wikidata.org/entity/Q395229,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0972314,etoricoxib,http://dbpedia.org/resource/Etoricoxib,http://www.wikidata.org/entity/Q631202,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C0977147,"immunoglobulin g, human 100 mg/ml injection",http://dbpedia.org/resource/Immunoglobulin_G,http://www.wikidata.org/entity/Q28852424,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C1098510,fondaparinux,http://dbpedia.org/resource/Fondaparinux,http://www.wikidata.org/entity/Q27077698,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C1099456,escitalopram,http://dbpedia.org/resource/Escitalopram,http://www.wikidata.org/entity/Q423757,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C1100584,ceftobiprole,http://dbpedia.org/resource/Ceftobiprole,http://www.wikidata.org/entity/Q5057301,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C1122087,adalimumab,http://dbpedia.org/resource/Adalimumab,http://www.wikidata.org/entity/Q348260,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C1142985,ezetimibe,http://dbpedia.org/resource/Ezetimibe,http://www.wikidata.org/entity/Q417997,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C1253936,hydrarthrosis,http://dbpedia.org/resource/Intermittent_hydrarthrosis,http://www.wikidata.org/entity/Q1499629,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C1260404,primary hypercoagulable state,http://dbpedia.org/resource/Primary_election,http://www.wikidata.org/entity/Q1570013,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C1260880,rhinorrhea,http://dbpedia.org/resource/Rhinorrhea,,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C1261325,family history of malignant neoplasm of breast,http://dbpedia.org/resource/Family,http://www.wikidata.org/entity/Q128581,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C1262477,weight decreased,http://dbpedia.org/resource/Weight,http://www.wikidata.org/entity/Q29642619,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C1265012,salmonella iiib 38:z61:[z53],http://dbpedia.org/resource/Salmonella,http://www.wikidata.org/entity/Q326648,https://dbpedia.org/ontology/Species,
+C1270972,mild cognitive disorder,http://dbpedia.org/resource/Mild_cognitive_impairment,http://www.wikidata.org/entity/Q3065932,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C1367453,nr4a1 gene,http://dbpedia.org/resource/Nerve_growth_factor_IB,http://www.wikidata.org/entity/Q12063746,http://dbpedia.org/ontology/Gene,http://www.wikidata.org/entity/Q863908
+C1391407,c.pregnancy; conditions in r73.0,http://dbpedia.org/resource/Pregnancy,http://www.wikidata.org/entity/Q27476776,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C1419456,rnu12-2p gene,http://dbpedia.org/resource/Gene,http://www.wikidata.org/entity/Q50273922,http://dbpedia.org/ontology/Gene,http://www.wikidata.org/entity/Q863908
+C1442839,hypervitaminosis d,http://dbpedia.org/resource/Hypervitaminosis_D,http://www.wikidata.org/entity/Q1641171,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C1448539,"l20 ribosomal protein, bacteria",http://dbpedia.org/resource/Ribosomal_protein_L20_leader,http://www.wikidata.org/entity/Q24770553,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C1450503,p18-i10 peptide,http://dbpedia.org/resource/Peptide,http://www.wikidata.org/entity/Q4236472,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C1456408,liraglutide,http://dbpedia.org/resource/Liraglutide,http://www.wikidata.org/entity/Q2526479,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C1510410,sense of smell altered,http://dbpedia.org/resource/Olfaction,http://www.wikidata.org/entity/Q14865366,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C1515463,8q22.3-q23.1,http://dbpedia.org/resource/Blossite,http://www.wikidata.org/entity/Q4735269,http://dbpedia.org/ontology/PersonFunction,http://www.wikidata.org/entity/Q514
+C1520627,15q15.1-q21.1,http://dbpedia.org/resource/Blossite,http://www.wikidata.org/entity/Q423971,http://dbpedia.org/ontology/PersonFunction,http://www.wikidata.org/entity/Q514
+C1527281,separation anxiety disorder of childhood,http://dbpedia.org/resource/Separation_anxiety_disorder,http://www.wikidata.org/entity/Q2300749,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C1527330,pyridoxine deficiency,http://dbpedia.org/resource/Pyridoxine,http://www.wikidata.org/entity/Q18557945,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C1527645,"6'-n-aminoglycoside acetyltransferase aac(6')-i30, salmonella enterica",http://dbpedia.org/resource/Acetyltransferase,http://www.wikidata.org/entity/Q24221464,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C1537935,mrap gene,http://dbpedia.org/resource/MRAP,http://www.wikidata.org/entity/Q21989779,http://dbpedia.org/ontology/Gene,http://www.wikidata.org/entity/Q863908
+C1544834,chicken ab.ige:acnc:pt:ser:qn,http://dbpedia.org/resource/Chicken,http://www.wikidata.org/entity/Q780,https://dbpedia.org/class/yago/Organism100004475,http://www.wikidata.org/entity/Q3736076
+C1565750,sitagliptin,http://dbpedia.org/resource/Sitagliptin,http://www.wikidata.org/entity/Q419832,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C1706004,anhydrotic ectodermal dysplasias,http://dbpedia.org/resource/Hypohidrosis,http://www.wikidata.org/entity/Q1077955,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C1708521,insulin aspart,http://dbpedia.org/resource/Insulin_aspart,http://www.wikidata.org/entity/Q2754775,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C1735856,migraine with typical aura,http://dbpedia.org/resource/Migraine,http://www.wikidata.org/entity/Q18553762,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C1739768,rivaroxaban,http://dbpedia.org/resource/Rivaroxaban,http://www.wikidata.org/entity/Q420262,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C1826391,ndufa12 gene,http://dbpedia.org/resource/NDUFA12,http://www.wikidata.org/entity/Q21988737,http://dbpedia.org/ontology/Gene,http://www.wikidata.org/entity/Q863908
+C1831808,apixaban,http://dbpedia.org/resource/Apixaban,http://www.wikidata.org/entity/Q414462,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C1873633,lisdexamfetamine,http://dbpedia.org/resource/Lisdexamfetamine,http://www.wikidata.org/entity/Q6558704,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C1971613,encounter for routine and ritual male circumcision,http://dbpedia.org/resource/Encounter_(psychology),http://www.wikidata.org/entity/Q16325367,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C1971624,loss of appetite (finding),http://dbpedia.org/resource/Anorexia_(symptom),http://www.wikidata.org/entity/Q14821398,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C2001271,tapentadol,http://dbpedia.org/resource/Tapentadol,http://www.wikidata.org/entity/Q414463,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C2127212,hip symptoms,http://dbpedia.org/resource/Hip,http://www.wikidata.org/entity/Q1385411,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C2130179,decreased functioning ability,http://dbpedia.org/resource/Blossite,http://www.wikidata.org/entity/Q18556775,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C2242996,has tingling sensation,http://dbpedia.org/resource/Paresthesia,http://www.wikidata.org/entity/Q54881318,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C2348066,dabigatran,http://dbpedia.org/resource/Dabigatran,http://www.wikidata.org/entity/Q419345,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C2363246,other specified congenital malformations of skin,http://dbpedia.org/resource/Congenital_disorder,http://www.wikidata.org/entity/Q2053759,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C2364040,impaired thermoregulation,http://dbpedia.org/resource/Disability,http://www.wikidata.org/entity/Q14888544,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C2364111,ageusia,http://dbpedia.org/resource/Ageusia,http://www.wikidata.org/entity/Q57055,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C2607914,allergic rhinitis (disorder),http://dbpedia.org/resource/Allergic_rhinitis,http://www.wikidata.org/entity/Q272436,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C2712367,other speech disturbances,http://dbpedia.org/resource/Speech_disorder,http://www.wikidata.org/entity/Q17155582,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C2721644,painful eye movement,http://dbpedia.org/resource/Pain,http://www.wikidata.org/entity/Q18554378,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C2827093,butylscopolamine,http://dbpedia.org/resource/Hyoscine_butylbromide,http://www.wikidata.org/entity/Q419361,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C2830325,other abnormalities of gait and mobility,http://dbpedia.org/resource/Congenital_disorder,http://www.wikidata.org/entity/Q303400,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C2835152,fracture of unspecified thoracic vertebra,http://dbpedia.org/resource/Fracture,http://www.wikidata.org/entity/Q56070785,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C2835296,fracture of fourth thoracic vertebra,http://dbpedia.org/resource/Fracture,http://www.wikidata.org/entity/Q29814893,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C2852090,fracture of other and unspecified finger(s),http://dbpedia.org/resource/Bone_fracture,http://www.wikidata.org/entity/Q1402851,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C2852091,fracture of unspecified phalanx of finger,http://dbpedia.org/resource/Bone_fracture,http://www.wikidata.org/entity/Q468140,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C2864054,unspecified fracture of lower leg,http://dbpedia.org/resource/Human_leg,http://www.wikidata.org/entity/Q8265768,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C2874363,personality and behavioral disorders due to known physiological condition,http://dbpedia.org/resource/Personality_disorder,http://www.wikidata.org/entity/Q22294903,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C2874955,pain disorder exclusively related to psychological factors,http://dbpedia.org/resource/Pain_disorder,http://www.wikidata.org/entity/Q3297888,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C2874961,insomnia not due to a substance or known physiological condition,http://dbpedia.org/resource/Insomnia,http://www.wikidata.org/entity/Q1869874,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C2874964,hypersomnia not due to a substance or known physiological condition,http://dbpedia.org/resource/Hypersomnia,http://www.wikidata.org/entity/Q751641,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C2880112,acute gastroenteropathy due to norwalk agent and other small round viruses,http://dbpedia.org/resource/Acute_(medicine),http://www.wikidata.org/entity/Q10591185,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C2880411,other and unspecified corneal deformities,http://dbpedia.org/resource/Cornea,http://www.wikidata.org/entity/Q18553993,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C2881390,other and unspecified disorders of binocular vision,http://dbpedia.org/resource/Eye_movement,,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C2882219,pulmonary embolism without acute cor pulmonale,http://dbpedia.org/resource/Pulmonary_embolism,http://www.wikidata.org/entity/Q18557962,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C2887949,any condition listed in k80.2 with acute cholecystitis,http://dbpedia.org/resource/Disease,http://www.wikidata.org/entity/Q376666,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C2895223,juvenile and adolescent idiopathic scoliosis,http://dbpedia.org/resource/Adolescence,http://www.wikidata.org/entity/Q18966127,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C2909620,conditions in d65-d89,http://dbpedia.org/resource/Atopic_dermatitis,http://www.wikidata.org/entity/Q27476776,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C2910528,encounter for medical observation for suspected diseases and conditions ruled out,http://dbpedia.org/resource/Battle_of_Cresson,http://www.wikidata.org/entity/Q27476776,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C2911308,personal history of in-situ and benign neoplasms and neoplasms of uncertain behavior,http://dbpedia.org/resource/Personal_History,http://www.wikidata.org/entity/Q55789659,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C2911480,"other specified personal risk factors, not elsewhere classified",http://dbpedia.org/resource/Risk_factor,http://www.wikidata.org/entity/Q18554238,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C2921026,other secondary thrombocytopenia,http://dbpedia.org/resource/Immunofluorescence,http://www.wikidata.org/entity/Q18554010,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C2935023,vilanterol,http://dbpedia.org/resource/Vilanterol,http://www.wikidata.org/entity/Q15053666,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C3147110,dscam-as1 gene,http://dbpedia.org/resource/Gene,http://www.wikidata.org/entity/Q24776302,http://dbpedia.org/ontology/Gene,http://www.wikidata.org/entity/Q863908
+C3179547,secukinumab,http://dbpedia.org/resource/Secukinumab,http://www.wikidata.org/entity/Q7444755,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C3203485,orthostatic dysregulation,http://dbpedia.org/resource/Standing,http://www.wikidata.org/entity/Q16939023,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C3252538,r11 peptide,http://dbpedia.org/resource/R11/R34_(New_York_City_Subway_car),http://www.wikidata.org/entity/Q54950401,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C3489393,hiatal hernia,http://dbpedia.org/resource/Hiatus_hernia,http://www.wikidata.org/entity/Q727153,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C3490348,empagliflozin,http://dbpedia.org/resource/Empagliflozin,http://www.wikidata.org/entity/Q5373824,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C3495115,anthoxanthum odoratum pollen,http://dbpedia.org/resource/Anthoxanthum_odoratum,http://www.wikidata.org/entity/Q22298923,https://dbpedia.org/ontology/Species,
+C3536714,renal dysplasia,http://dbpedia.org/resource/Multicystic_dysplastic_kidney,http://www.wikidata.org/entity/Q669435,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C3646024,symptoms and signs concerning food and fluid intake,http://dbpedia.org/resource/Symptom,http://www.wikidata.org/entity/Q213449,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C3658706,pembrolizumab,http://dbpedia.org/resource/Pembrolizumab,http://www.wikidata.org/entity/Q13896859,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C3660996,dupilumab,http://dbpedia.org/resource/Dupilumab,http://www.wikidata.org/entity/Q5315925,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C3805066,pulmonary pain,http://dbpedia.org/resource/Lung,http://www.wikidata.org/entity/Q81938,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C3854019,gentamicin,http://dbpedia.org/resource/Gentamicin,http://www.wikidata.org/entity/Q422482,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C3890205,"polyarticular juvenile idiopathic arthritis, rheumatoid factor negative",http://dbpedia.org/resource/Joint,http://www.wikidata.org/entity/Q861224,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C4033447,sacubitril,http://dbpedia.org/resource/Sacubitril,http://www.wikidata.org/entity/Q17811448,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C4049006,selective immunoglobulin a deficiency,http://dbpedia.org/resource/Selective_immunoglobulin_A_deficiency,http://www.wikidata.org/entity/Q42868039,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C4060541,impaired resilience,http://dbpedia.org/resource/Disability,http://www.wikidata.org/entity/Q29817105,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C4267829,zika virus fever,http://dbpedia.org/resource/Zika_virus,http://www.wikidata.org/entity/Q8071861,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C4268641,other irritable bowel syndrome,http://dbpedia.org/resource/Irritable_bowel_syndrome,http://www.wikidata.org/entity/Q838966,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C4268715,dorsopathies (m40-m54),http://dbpedia.org/resource/Spinal_disease,http://www.wikidata.org/entity/Q54903620,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C4268740,soft tissue disorders (m60-m79),http://dbpedia.org/resource/Soft_tissue_disorder,http://www.wikidata.org/entity/Q1779300,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C4282165,swollen lymph node,http://dbpedia.org/resource/Lymphadenopathy,http://www.wikidata.org/entity/Q170758,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C4310558,pu-h71,http://dbpedia.org/resource/Pu_pu_platter,http://www.wikidata.org/entity/Q27236209,http://dbpedia.org/ontology/ChemicalSubstance,http://www.wikidata.org/entity/Q79529
+C4324354,subfebrile,http://dbpedia.org/resource/Fever,,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C4509118,idiopathic central sleep apnea,http://dbpedia.org/resource/Idiopathy,http://www.wikidata.org/entity/Q3620651,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C4518000,autosomal recessive limb girdle muscular dystrophy type 2t,http://dbpedia.org/resource/Dominance_(genetics),http://www.wikidata.org/entity/Q27677713,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C4551519,abducens nerve palsy,http://dbpedia.org/resource/Abducens_nerve,http://www.wikidata.org/entity/Q317977,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C4553950,"flu like symptoms, ctcae",http://dbpedia.org/resource/Influenza-like_illness,http://www.wikidata.org/entity/Q2840,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C4698344,66:z81:-,http://dbpedia.org/resource/OR1E1,http://www.wikidata.org/entity/Q54604404,https://dbpedia.org/ontology/Species,
+C4721400,heterophoria,http://dbpedia.org/resource/Heterophoria,http://www.wikidata.org/entity/Q3145111,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C4727920,exercise induced palpitation,http://dbpedia.org/resource/Physical_exercise,http://www.wikidata.org/entity/Q3617336,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C5190987,autosomal recessive limb girdle muscular dystrophy type 2u,http://dbpedia.org/resource/Dominance_(genetics),http://www.wikidata.org/entity/Q27677714,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C5203670,covid19 (disease),http://dbpedia.org/resource/Disease,http://www.wikidata.org/entity/Q84263196,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0006267,bronchiectasis,http://dbpedia.org/resource/Bronchiectasis,http://www.wikidata.org/entity/Q32778,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0011849,diabetes mellitus,http://dbpedia.org/resource/Diabetes,http://www.wikidata.org/entity/Q12206,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0011860,"diabetes mellitus, non-insulin-dependent",http://dbpedia.org/resource/Type_2_diabetes,http://www.wikidata.org/entity/Q3025883,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0015970,fever of unknown origin,http://dbpedia.org/resource/Fever_of_unknown_origin,http://www.wikidata.org/entity/Q1405631,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0020433,hyperbilirubinemia,http://dbpedia.org/resource/Hereditary_hyperbilirubinemia,http://www.wikidata.org/entity/Q390475,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0020473,hyperlipidemia,http://dbpedia.org/resource/Hyperlipidemia,http://www.wikidata.org/entity/Q1079120,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0020538,hypertensive disease,http://dbpedia.org/resource/Hypertension,http://www.wikidata.org/entity/Q41861,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0022735,klinefelter syndrome,http://dbpedia.org/resource/Klinefelter_syndrome,http://www.wikidata.org/entity/Q207133,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0023652,lichen sclerosus et atrophicus,http://dbpedia.org/resource/Lichen_sclerosus,http://www.wikidata.org/entity/Q1641400,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0026613,motor skills disorders,http://dbpedia.org/resource/Developmental_coordination_disorder,http://www.wikidata.org/entity/Q1269351,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0029456,osteoporosis,http://dbpedia.org/resource/Osteoporosis,http://www.wikidata.org/entity/Q165328,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0030319,panic disorder,http://dbpedia.org/resource/Panic_disorder,http://www.wikidata.org/entity/Q741713,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0032915,preexcitation syndrome,http://dbpedia.org/resource/Wolff–Parkinson–White_syndrome,http://www.wikidata.org/entity/Q925092,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0037933,spinal diseases,http://dbpedia.org/resource/Spinal_disease,http://www.wikidata.org/entity/Q7577457,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0039240,supraventricular tachycardia,http://dbpedia.org/resource/Supraventricular_tachycardia,http://www.wikidata.org/entity/Q1598909,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0085580,essential hypertension,http://dbpedia.org/resource/Essential_hypertension,http://www.wikidata.org/entity/Q988405,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0085695,chronic gastritis,http://dbpedia.org/resource/Chronic_gastritis,http://www.wikidata.org/entity/Q16958168,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0152110,meralgia paresthetica,http://dbpedia.org/resource/Meralgia_paraesthetica,http://www.wikidata.org/entity/Q991657,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0155583,benign essential hypertension (disorder),http://dbpedia.org/resource/Benign_hypertension,http://www.wikidata.org/entity/Q4887962,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0155626,acute myocardial infarction,http://dbpedia.org/resource/Acute_myocardial_infarction,http://www.wikidata.org/entity/Q18558122,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0267963,exocrine pancreatic insufficiency,http://dbpedia.org/resource/Exocrine_pancreatic_insufficiency,http://www.wikidata.org/entity/Q641605,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0270327,bedwetting,http://dbpedia.org/resource/Nocturnal_enuresis,http://www.wikidata.org/entity/Q318005,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0272242,complement deficiencies,http://dbpedia.org/resource/Complement_deficiency,http://www.wikidata.org/entity/Q5156409,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C0398370,lipedema,http://dbpedia.org/resource/Lipedema,http://www.wikidata.org/entity/Q1827605,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C1299624,postural orthostatic tachycardia syndrome,http://dbpedia.org/resource/Postural_orthostatic_tachycardia_syndrome,http://www.wikidata.org/entity/Q620760,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C1510471,vitamin deficiency,http://dbpedia.org/resource/Vitamin_deficiency,http://www.wikidata.org/entity/Q194435,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136
+C5433293,post-acute covid-19 syndrome,http://dbpedia.org/resource/Long_COVID,http://www.wikidata.org/entity/Q100732653,http://dbpedia.org/ontology/Disease,http://www.wikidata.org/entity/Q12136

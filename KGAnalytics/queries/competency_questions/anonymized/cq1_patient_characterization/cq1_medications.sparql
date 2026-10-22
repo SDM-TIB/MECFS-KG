@@ -1,0 +1,26 @@
+PREFIX lc: <http://long-covid.eu/vocab/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+# CQ1f - Medications recorded for patients.
+#
+# Medication is a reified lc:Indication event, joined via lc:hasPatient (not a
+# two-hop lc:isIndicated chain off Patient -- the same reification-direction pattern
+# as diagnosis). Kept as its own query rather than merged into the CQ1a-d
+# diagnosis-status variants or the CQ1e laboratory-findings query, for the same
+# reason as CQ1e: this competency question deliberately stays a small set of focused,
+# 2-3-entity-type queries rather than one query joining every domain at once. Unlike
+# CQ1e, this join is small and fast enough (0.02-0.06s, with or without ORDER BY) that
+# combining it with another domain would likely be tractable -- kept separate anyway,
+# for consistency with the rest of CQ1 and because medication already has dedicated,
+# deeper treatment in CQ6 (treatment per visit) and CQ7 (drug safety); this query's
+# job is only to answer "what medications, if any, does this patient's record show",
+# at the same lightweight level of detail as CQ1a-e.
+SELECT DISTINCT ?patient ?medicationLabel
+WHERE {
+  ?event a lc:Indication ;
+         lc:hasPatient ?patient ;
+         lc:isIndicated ?medication .
+  ?medication lc:drugLabel ?medicationLabel .
+}
+ORDER BY ?patient

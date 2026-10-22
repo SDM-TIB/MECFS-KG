@@ -1,0 +1,62 @@
+# =====================================================================
+# MECFS-KG — .gitignore
+# =====================================================================
+
+# ---------------------------------------------------------------------
+# 1. KGAnalytics/queries
+#    - numbered folders (001_..., 002_...): keep ONLY query.sparql
+#    - competency_questions: keep ONLY the anonymized/ folder, and in it
+#      only the SPARQL queries + the scripts needed to reproduce CQ3
+# ---------------------------------------------------------------------
+/KGAnalytics/queries/**
+!/KGAnalytics/queries/**/
+!/KGAnalytics/queries/*/query.sparql
+
+/KGAnalytics/queries/competency_questions/*
+!/KGAnalytics/queries/competency_questions/anonymized/
+!/KGAnalytics/queries/competency_questions/anonymized/*/*.sparql
+!/KGAnalytics/queries/competency_questions/anonymized/cq3_symptom_analysis/*.py
+!/KGAnalytics/queries/competency_questions/anonymized/cq3_symptom_analysis/sf36_answer_dict.json
+# To ALSO publish the anonymized result files (csv/json/html/md), uncomment:
+# !/KGAnalytics/queries/competency_questions/anonymized/*/*
+
+# ---------------------------------------------------------------------
+# 2. Patient-level registry data (MECFSR / MLCR) — never commit
+# ---------------------------------------------------------------------
+/data/*
+!/data/consolidated_metadata.xlsx
+/KGCreation/Metadata/onset_triggers_long.csv
+
+# Generated knowledge graph
+/KGCreation/Mappings/output/
+*.nt
+
+
+# ---------------------------------------------------------------------
+# 3. Licensed third-party vocabularies. Redistribution is not allowed under the UMLS licence.
+# ---------------------------------------------------------------------
+# /KGCreation/Metadata/mrconso.csv
+# /KGCreation/Metadata/mrdef.csv
+# /KGCreation/Metadata/mrsty.csv
+
+# ---------------------------------------------------------------------
+# 4. Run artefacts
+# ---------------------------------------------------------------------
+/KGCreation/error.log
+
+# ---------------------------------------------------------------------
+# 5. Editors, Python, Jupyter, OS
+# ---------------------------------------------------------------------
+.idea/
+.vscode/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+~$*
+.~lock.*
+.DS_Store
+Thumbs.db
+desktop.ini

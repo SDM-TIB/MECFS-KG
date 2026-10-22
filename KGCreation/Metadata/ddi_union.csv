@@ -1,0 +1,142 @@
+EffectorDrugID,AffectedDrugID,EffectorDrugLabel,AffectedDrugLabel,Effect,Impact,CUI_AdverseEvent,TreatmentID,Effect_Impact,Deduced
+DB01621,DB01255,Pipotiazine,Lisdexamfetamine,Stimulatory_activities,decrease,C0076925,T01,Stimulatory_activities_decrease,no
+DB01621,DB01409,Pipotiazine,Tiotropium,metabolism,decrease,C0025519,T01,metabolism_decrease,no
+DB01255,DB01409,Lisdexamfetamine,Tiotropium,Tachycardia,increase,C0039231,T01,Tachycardia_increase,no
+DB01118,DB01224,Amiodarone,Quetiapine,Qtc_prolongation,increase,C0855333,T03,Qtc_prolongation_increase,no
+DB00321,DB00331,Amitriptyline,Metformin,Hypoglycemic_activities,decrease,C0020616,T04,Hypoglycemic_activities_decrease,no
+DB00545,DB00321,Pyridostigmine,Amitriptyline,Therapeutic_efficacy,decrease,C2348767,T04,Therapeutic_efficacy_decrease,no
+DB00321,DB01060,Amitriptyline,Amoxicillin,excretion,decrease,C2827741,T04,excretion_decrease,no
+DB00321,DB01060,Amitriptyline,Amoxicillin,serum_concentration,increase,C0017648,T04,serum_concentration_increase,no
+DB00321,DB09123,Amitriptyline,Dienogest,excretion,decrease,C2827741,T04,excretion_decrease,no
+DB00321,DB09123,Amitriptyline,Dienogest,serum_concentration,increase,C0017648,T04,serum_concentration_increase,no
+DB00321,DB00390,Amitriptyline,Digoxin,excretion,decrease,C2827741,T04,excretion_decrease,no
+DB00321,DB00390,Amitriptyline,Digoxin,serum_concentration,increase,C0017648,T04,serum_concentration_increase,no
+DB00321,DB13956,Amitriptyline,Estradiol valerate,metabolism,decrease,C0025519,T04,metabolism_decrease,no
+DB00396,DB00321,Progesterone,Amitriptyline,metabolism,decrease,C0025519,T04,metabolism_decrease,no
+DB13956,DB00331,Estradiol valerate,Metformin,serum_concentration,increase,C0683149,T04,serum_concentration_increase,no
+DB00331,DB01060,Metformin,Amoxicillin,excretion,decrease,C2827741,T04,excretion_decrease,no
+DB00331,DB01060,Metformin,Amoxicillin,serum_concentration,increase,C0017648,T04,serum_concentration_increase,no
+DB00396,DB00331,Progesterone,Metformin,Therapeutic_efficacy,decrease,C2348767,T04,Therapeutic_efficacy_decrease,no
+DB09123,DB00331,Dienogest,Metformin,Therapeutic_efficacy,decrease,C2348767,T04,Therapeutic_efficacy_decrease,no
+DB00331,DB00390,Metformin,Digoxin,serum_concentration,increase,C0683149,T04,serum_concentration_increase,no
+DB00396,DB00390,Progesterone,Digoxin,excretion,decrease,C2827741,T04,excretion_decrease,no
+DB00396,DB00390,Progesterone,Digoxin,serum_concentration,increase,C0017648,T04,serum_concentration_increase,no
+DB01060,DB00390,Amoxicillin,Digoxin,excretion,decrease,C2827741,T04,excretion_decrease,no
+DB01060,DB00390,Amoxicillin,Digoxin,serum_concentration,increase,C0017648,T04,serum_concentration_increase,no
+DB09123,DB00390,Dienogest,Digoxin,excretion,decrease,C2827741,T04,excretion_decrease,no
+DB09123,DB00390,Dienogest,Digoxin,serum_concentration,increase,C0017648,T04,serum_concentration_increase,no
+DB13956,DB00390,Estradiol valerate,Digoxin,excretion,decrease,C2827741,T04,excretion_decrease,no
+DB13956,DB00390,Estradiol valerate,Digoxin,serum_concentration,increase,C0017648,T04,serum_concentration_increase,no
+DB01060,DB00396,Amoxicillin,Progesterone,Therapeutic_efficacy,decrease,C2348767,T04,Therapeutic_efficacy_decrease,no
+DB00396,DB09123,Progesterone,Dienogest,metabolism,increase,C0025519,T04,metabolism_increase,no
+DB00396,DB13956,Progesterone,Estradiol valerate,metabolism,decrease,C0025519,T04,metabolism_decrease,no
+DB01060,DB09123,Amoxicillin,Dienogest,excretion,decrease,C2827741,T04,excretion_decrease,no
+DB01060,DB09123,Amoxicillin,Dienogest,serum_concentration,increase,C0017648,T04,serum_concentration_increase,no
+DB01060,DB13956,Amoxicillin,Estradiol valerate,excretion,decrease,C2827741,T04,excretion_decrease,no
+DB01060,DB13956,Amoxicillin,Estradiol valerate,serum_concentration,increase,C0017648,T04,serum_concentration_increase,no
+DB00396,DB01060,Progesterone,Amoxicillin,serum_concentration,increase,C0017648,T04,serum_concentration_increase,yes
+DB00396,DB01060,Progesterone,Amoxicillin,excretion,decrease,C2827741,T04,excretion_decrease,yes
+DB13956,DB01060,Estradiol valerate,Amoxicillin,serum_concentration,increase,C0017648,T04,serum_concentration_increase,yes
+DB13956,DB01060,Estradiol valerate,Amoxicillin,excretion,decrease,C2827741,T04,excretion_decrease,yes
+DB00396,DB13956,Progesterone,Estradiol valerate,serum_concentration,increase,C0017648,T04,serum_concentration_increase,yes
+DB00396,DB13956,Progesterone,Estradiol valerate,excretion,decrease,C2827741,T04,excretion_decrease,yes
+DB00321,DB13956,Amitriptyline,Estradiol valerate,serum_concentration,increase,C0017648,T04,serum_concentration_increase,yes
+DB00321,DB13956,Amitriptyline,Estradiol valerate,excretion,decrease,C2827741,T04,excretion_decrease,yes
+DB00331,DB13956,Metformin,Estradiol valerate,serum_concentration,increase,C0017648,T04,serum_concentration_increase,yes
+DB00331,DB13956,Metformin,Estradiol valerate,excretion,decrease,C2827741,T04,excretion_decrease,yes
+DB13956,DB09123,Estradiol valerate,Dienogest,serum_concentration,increase,C0017648,T04,serum_concentration_increase,yes
+DB13956,DB09123,Estradiol valerate,Dienogest,excretion,decrease,C2827741,T04,excretion_decrease,yes
+DB00396,DB09123,Progesterone,Dienogest,excretion,decrease,C2827741,T04,excretion_decrease,yes
+DB00396,DB09123,Progesterone,Dienogest,serum_concentration,increase,C0017648,T04,serum_concentration_increase,yes
+DB00331,DB09123,Metformin,Dienogest,serum_concentration,increase,C0017648,T04,serum_concentration_increase,yes
+DB00331,DB09123,Metformin,Dienogest,excretion,decrease,C2827741,T04,excretion_decrease,yes
+DB00331,DB00390,Metformin,Digoxin,excretion,decrease,C2827741,T04,excretion_decrease,yes
+DB00331,DB00390,Metformin,Digoxin,serum_concentration,increase,C0017648,T04,serum_concentration_increase,no
+DB00321,DB00331,Amitriptyline,Metformin,serum_concentration,increase,C0017648,T04,serum_concentration_increase,yes
+DB00396,DB00331,Progesterone,Metformin,serum_concentration,increase,C0017648,T04,serum_concentration_increase,yes
+DB01060,DB00331,Amoxicillin,Metformin,serum_concentration,increase,C0017648,T04,serum_concentration_increase,yes
+DB13956,DB00331,Estradiol valerate,Metformin,serum_concentration,increase,C0017648,T04,serum_concentration_increase,no
+DB01017,DB00193,Minocycline,Tramadol,Central_nervous_system_depressant_(cns_depressant)_activities,increase,C0007681,T06,Central_nervous_system_depressant_(cns_depressant)_activities_increase,no
+DB00193,DB01060,Tramadol,Amoxicillin,excretion,decrease,C2827741,T06,excretion_decrease,no
+DB00193,DB01060,Tramadol,Amoxicillin,serum_concentration,increase,C0017648,T06,serum_concentration_increase,no
+DB00193,DB11614,Tramadol,Rupatadine,metabolism,decrease,C0025519,T06,metabolism_decrease,no
+DB00193,DB00683,Tramadol,Midazolam,metabolism,decrease,C0025519,T06,metabolism_decrease,no
+DB01017,DB00683,Minocycline,Midazolam,Central_nervous_system_depressant_(cns_depressant)_activities,increase,C0007681,T06,Central_nervous_system_depressant_(cns_depressant)_activities_increase,no
+DB00683,DB01060,Midazolam,Amoxicillin,excretion,decrease,C2827741,T06,excretion_decrease,no
+DB00683,DB01060,Midazolam,Amoxicillin,serum_concentration,increase,C0017648,T06,serum_concentration_increase,no
+DB01017,DB01202,Minocycline,Levetiracetam,Central_nervous_system_depressant_(cns_depressant)_activities,increase,C0007681,T06,Central_nervous_system_depressant_(cns_depressant)_activities_increase,no
+DB01017,DB01224,Minocycline,Quetiapine,Central_nervous_system_depressant_(cns_depressant)_activities,increase,C0007681,T06,Central_nervous_system_depressant_(cns_depressant)_activities_increase,no
+DB01017,DB01060,Minocycline,Amoxicillin,Therapeutic_efficacy,decrease,C2348767,T06,Therapeutic_efficacy_decrease,no
+DB01060,DB01224,Amoxicillin,Quetiapine,excretion,decrease,C2827741,T06,excretion_decrease,no
+DB01060,DB01224,Amoxicillin,Quetiapine,serum_concentration,increase,C0017648,T06,serum_concentration_increase,no
+DB01202,DB01224,Levetiracetam,Quetiapine,Central_nervous_system_depressant_(cns_depressant)_activities,increase,C0007681,T06,Central_nervous_system_depressant_(cns_depressant)_activities_increase,no
+DB01224,DB09083,Quetiapine,Ivabradine,Qtc-prolonging_activities,increase,C0032993,T06,Qtc-prolonging_activities_increase,no
+DB00193,DB01202,Tramadol,Levetiracetam,Cns_depression,increase,C0151559,T06,Cns_depression_increase,no
+DB00193,DB01224,Tramadol,Quetiapine,Serotonin_syndrome,increase,C0699828,T06,Serotonin_syndrome_increase,no
+DB01202,DB00683,Levetiracetam,Midazolam,Adverse_effects,increase,C0879626,T06,Adverse_effects_increase,no
+DB00683,DB01224,Midazolam,Quetiapine,Adverse_effects,increase,C0879626,T06,Adverse_effects_increase,no
+DB11614,DB01224,Rupatadine,Quetiapine,Qtc_prolongation,increase,C0855333,T06,Qtc_prolongation_increase,no
+DB11614,DB09083,Rupatadine,Ivabradine,Qtc_prolongation,increase,C0855333,T06,Qtc_prolongation_increase,no
+DB00193,DB01224,Tramadol,Quetiapine,excretion,decrease,C2827741,T06,excretion_decrease,yes
+DB00193,DB01224,Tramadol,Quetiapine,serum_concentration,increase,C0017648,T06,serum_concentration_increase,yes
+DB00683,DB01224,Midazolam,Quetiapine,excretion,decrease,C2827741,T06,excretion_decrease,yes
+DB00683,DB01224,Midazolam,Quetiapine,serum_concentration,increase,C0017648,T06,serum_concentration_increase,yes
+DB00700,DB00953,Eplerenone,Rizatriptan,excretion,increase,C2827741,T07,excretion_increase,no
+DB00700,DB00953,Eplerenone,Rizatriptan,serum_concentration,decrease,C0017648,T07,serum_concentration_decrease,no
+DB00700,DB00953,Eplerenone,Rizatriptan,Efficacy,decrease,C0087113,T07,Efficacy_decrease,no
+DB01018,DB00700,Guanfacine,Eplerenone,excretion,increase,C2827741,T07,excretion_increase,no
+DB01018,DB00700,Guanfacine,Eplerenone,serum_concentration,decrease,C0017648,T07,serum_concentration_decrease,no
+DB01018,DB00700,Guanfacine,Eplerenone,Efficacy,decrease,C0087113,T07,Efficacy_decrease,no
+DB00945,DB00700,Acetylsalicylic acid,Eplerenone,excretion,decrease,C2827741,T07,excretion_decrease,no
+DB00945,DB00700,Acetylsalicylic acid,Eplerenone,serum_concentration,increase,C0017648,T07,serum_concentration_increase,no
+DB00945,DB00953,Acetylsalicylic acid,Rizatriptan,excretion,decrease,C2827741,T07,excretion_decrease,no
+DB00945,DB00953,Acetylsalicylic acid,Rizatriptan,serum_concentration,increase,C0017648,T07,serum_concentration_increase,no
+DB00945,DB01018,Acetylsalicylic acid,Guanfacine,excretion,decrease,C2827741,T07,excretion_decrease,no
+DB00945,DB01018,Acetylsalicylic acid,Guanfacine,serum_concentration,increase,C0017648,T07,serum_concentration_increase,no
+DB00953,DB01018,Rizatriptan,Guanfacine,Adverse_effects,increase,C0879626,T07,Adverse_effects_increase,no
+DB01018,DB00953,Guanfacine,Rizatriptan,excretion,increase,C2827741,T07,excretion_increase,yes
+DB01018,DB00953,Guanfacine,Rizatriptan,serum_concentration,decrease,C0017648,T07,serum_concentration_decrease,yes
+DB00177,DB00973,Valsartan,Ezetimibe,excretion,decrease,C0221102,T08,excretion_decrease,no
+DB00177,DB06605,Valsartan,Apixaban,metabolism,decrease,C0025519,T08,metabolism_decrease,no
+DB00254,DB01022,Doxycycline,Phylloquinone,excretion,decrease,C2827741,T08,excretion_decrease,no
+DB00254,DB01022,Doxycycline,Phylloquinone,serum_concentration,increase,C0017648,T08,serum_concentration_increase,no
+DB00254,DB09292,Doxycycline,Sacubitril,excretion,decrease,C2827741,T08,excretion_decrease,no
+DB00254,DB09292,Doxycycline,Sacubitril,serum_concentration,increase,C0017648,T08,serum_concentration_increase,no
+DB09292,DB00973,Sacubitril,Ezetimibe,excretion,decrease,C0221102,T08,excretion_decrease,no
+DB01022,DB09292,Phylloquinone,Sacubitril,excretion,decrease,C2827741,T08,excretion_decrease,no
+DB01022,DB09292,Phylloquinone,Sacubitril,serum_concentration,increase,C0017648,T08,serum_concentration_increase,no
+DB00254,DB06605,Doxycycline,Apixaban,Bleeding,increase,C0019080,T08,Bleeding_increase,no
+DB00254,DB00973,Doxycycline,Ezetimibe,excretion,decrease,C2827741,T08,excretion_decrease,yes
+DB01022,DB00973,Phylloquinone,Ezetimibe,excretion,decrease,C2827741,T08,excretion_decrease,yes
+DB00177,DB00973,Valsartan,Ezetimibe,excretion,decrease,C2827741,T08,excretion_decrease,no
+DB09292,DB00973,Sacubitril,Ezetimibe,excretion,decrease,C2827741,T08,excretion_decrease,no
+DB00394,DB00897,Beclomethasone dipropionate,Triazolam,metabolism,increase,C0025519,T10,metabolism_increase,no
+DB00394,DB13014,Beclomethasone dipropionate,Hypericin,Adverse_effects,increase,C0879626,T10,Adverse_effects_increase,no
+DB00897,DB13014,Triazolam,Hypericin,Adverse_effects,increase,C0879626,T10,Adverse_effects_increase,no
+DB00184,DB09061,Nicotine,Cannabidiol,metabolism,decrease,C0025519,T11,metabolism_decrease,no
+DB00184,DB09300,Nicotine,Butylscopolamine,Tachycardia,increase,C0039231,T11,Tachycardia_increase,no
+DB09300,DB09061,Butylscopolamine,Cannabidiol,Tachycardia,increase,C0039231,T11,Tachycardia_increase,no
+DB09300,DB09061,Butylscopolamine,Cannabidiol,Drowsiness,increase,C0013144,T11,Drowsiness_increase,no
+DB00741,DB01001,Hydrocortisone,Salbutamol,Hypokalemia,increase,C0020621,T18,Hypokalemia_increase,no
+DB00563,DB00327,Methotrexate,Hydromorphone,excretion,decrease,C2827741,T19,excretion_decrease,no
+DB00563,DB00327,Methotrexate,Hydromorphone,serum_concentration,increase,C0017648,T19,serum_concentration_increase,no
+DB01016,DB00327,Glyburide,Hydromorphone,metabolism,decrease,C0025519,T19,metabolism_decrease,no
+DB00327,DB00531,Hydromorphone,Cyclophosphamide,metabolism,decrease,C0025519,T19,metabolism_decrease,no
+DB00531,DB00563,Cyclophosphamide,Methotrexate,metabolism,increase,C0025519,T19,metabolism_increase,no
+DB01016,DB00531,Glyburide,Cyclophosphamide,metabolism,decrease,C0025519,T19,metabolism_decrease,no
+DB01053,DB00563,Benzylpenicillin,Methotrexate,excretion,decrease,C0221102,T19,excretion_decrease,no
+DB01016,DB00563,Glyburide,Methotrexate,metabolism,decrease,C0025519,T19,metabolism_decrease,no
+DB01053,DB00531,Benzylpenicillin,Cyclophosphamide,metabolism,decrease,C0025519,T19,metabolism_decrease,yes
+DB00563,DB00531,Methotrexate,Cyclophosphamide,metabolism,decrease,C0025519,T19,metabolism_decrease,yes
+DB01053,DB00327,Benzylpenicillin,Hydromorphone,excretion,decrease,C0221102,T19,excretion_decrease,yes
+DB01053,DB00327,Benzylpenicillin,Hydromorphone,serum_concentration,increase,C0017648,T19,serum_concentration_increase,yes
+DB01016,DB00327,Glyburide,Hydromorphone,excretion,decrease,C0221102,T19,excretion_decrease,yes
+DB01016,DB00327,Glyburide,Hydromorphone,serum_concentration,increase,C0017648,T19,serum_concentration_increase,yes
+DB00563,DB00327,Methotrexate,Hydromorphone,excretion,decrease,C0221102,T19,excretion_decrease,no
+DB00472,DB00338,Fluoxetine,Omeprazole,metabolism,decrease,C0025519,T24,metabolism_decrease,no
+DB00927,DB00472,Famotidine,Fluoxetine,Qtc_prolongation,increase,C0855333,T24,Qtc_prolongation_increase,no
+DB01288,DB00704,Fenoterol,Naltrexone,Adverse_effects,increase,C0879626,T25,Adverse_effects_increase,no
+DB00451,DB01306,Levothyroxine,Insulin aspart,Therapeutic_efficacy,decrease,C2348767,T26,Therapeutic_efficacy_decrease,no
+DB01174,DB00704,Phenobarbital,Naltrexone,Adverse_effects,increase,C0879626,T29,Adverse_effects_increase,no
+DB00338,DB06228,Omeprazole,Rivaroxaban,excretion,decrease,C2827741,T30,excretion_decrease,no
+DB00338,DB06228,Omeprazole,Rivaroxaban,serum_concentration,increase,C0017648,T30,serum_concentration_increase,no

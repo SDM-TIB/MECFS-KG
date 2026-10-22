@@ -1,0 +1,36 @@
+PREFIX lc: <http://long-covid.eu/vocab/>
+PREFIX ent: <http://long-covid.eu/entity/>
+
+# SF-36 scores with G93.3 diagnosis status per patient visit
+select ?patient ?questionLabel ?answerLabel ?data ?diagnosisStatus ?ageCategory where { 
+    ?answered_visits a lc:Answered .
+	?answered_visits lc:hasQuestionnaire <http://long-covid.eu/entity/q56_Questionnaire> .
+    
+    ?answered_visits lc:hasQuestion ?question .
+    ?answered_visits lc:hasAnswerCode ?code .
+    ?answered_visits lc:hasPatient ?patient .
+    ?answered_visits lc:hasVisit ?visit .
+
+    FILTER (?question in (ent:SF36scoreD1KoerpFunk_Question, ent:SF36scoreD2KoerpRolle_Question, ent:SF36scoreD3EmoRolle_Question, ent:SF36scoreD4Vital_Question, ent:SF36scoreD5PhysWohl_Question, ent:SF36scoreD6SozFunk_Question,
+            ent:SF36scoreD7KoerpSchmerz_Question, ent:SF36scoreD8AlgGes_Question, ent:SF36scoreD9VeraendGes_Question,
+            ent:SF36scoreD10KoerpSummS_Question, ent:SF36scoreD11PhysSummS_Question))
+
+    ?visit lc:visitDate ?data .
+    
+    ?diagnosed lc:hasVisit ?visit .
+    ?diagnosed lc:isDiagnosed ent:G93.3 .
+    ?diagnosed lc:diagnosisStatus ?diagnosisStatus .
+    
+    ?answer lc:hasAnswerCode ?code .
+    ?answer lc:hasQuestion ?question .
+    ?answer lc:answerLabel ?answerLabel .
+    ?question lc:questionLabel ?questionLabel .
+
+    ?participates lc:hasVisit ?visit .
+    ?participates lc:ageCategoryAtVisit ?ageCategory .
+    
+    FILTER(LANG(?answerLabel)="en")
+    FILTER(LANG(?questionLabel)="en")    
+    
+}
+

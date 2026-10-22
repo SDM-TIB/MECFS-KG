@@ -1,0 +1,37 @@
+PREFIX lc: <http://long-covid.eu/vocab/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX ent: <http://long-covid.eu/entity/>
+
+# CQ3 (SF-36 variant) - Does functional status, as captured by the SF-36 Physical
+# Functioning domain, persist, improve, or worsen between a patient's first and
+# last recorded visit?
+#
+# ent:FBSF36scoreD1KoerpFunk_Question is the RAND/SF-36 Physical Functioning
+# domain score (0-100, HIGHER = better functioning -- the opposite direction from
+# the Bell Disability Scale variant of this competency question, where higher
+# means more severe). Answered once per lc:Visit like the Bell score. Only 16
+# patients have this specific domain scored at 2+ distinct visit dates (visit-level
+# SF-36 completion is much sparser than the Bell score in this registry), so this
+# is intentionally a small, precise companion to the Bell variant rather than a
+# replacement for it.
+#
+# This query deliberately returns every (patient, visitDate, code) triple with a
+# single flat join, rather than computing first/last-visit trend directly in
+# SPARQL: an earlier version that re-joined back to the first/last Answered event
+# per patient (the same shape used successfully for the Bell variant) ran into the
+# documented shared-endpoint fragility of this GraphDB instance (see
+# EXECUTION_SUMMARY.md's "Operational note") and never returned in a reasonable
+# time on this particular question, even though it is structurally identical to a
+# query that works fine for a different one. The flat form below is guaranteed
+# tractable (a single mandatory triple pattern, no subquery, no self-join); the
+# first-vs-last trend is computed in a companion script, compute_sf36_trend.py.
+SELECT ?patient ?visitDate ?code WHERE {
+  ?ev a lc:Answered ;
+      lc:hasPatient ?patient ;
+      lc:hasVisit ?visit ;
+      lc:hasQuestion ent:FBSF36scoreD1KoerpFunk_Question ;
+      lc:hasAnswerCode ?code .
+  ?visit lc:visitDate ?visitDate .
+}

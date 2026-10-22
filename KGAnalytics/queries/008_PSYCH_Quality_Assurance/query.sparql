@@ -1,0 +1,34 @@
+PREFIX lc: <http://long-covid.eu/vocab/>
+PREFIX ent: <http://long-covid.eu/entity/>
+
+# PHQ-9 and PHQ-4 Psychological Assessment Quality Check
+# Questions: Conducted (Yes/No), Date, Total Score (PHQ-9), Total/Depression/Anxiety (PHQ-4)
+SELECT DISTINCT ?patient ?questionLabel ?answerLabel ?answerValue ?visitDate ?ageCategory WHERE {
+    ?answered_visits a lc:Answered .
+    ?answered_visits lc:hasQuestionnaire ent:q33_Questionnaire .
+
+    ?answered_visits lc:hasQuestion ?question .
+    ?answered_visits lc:hasAnswerCode ?answerValue .
+    ?answered_visits lc:hasPatient ?patient .
+    ?answered_visits lc:hasVisit ?visit .
+
+    FILTER (?question in (
+        ent:Psy_PHQ9_Gesamt_Question,
+        ent:Psy_PHQ4_Gesamt_Question,
+        ent:Psy_PHQ4_Dep_Question,
+        ent:Psy_PHQ4_Angst_Question
+    ))
+
+    ?visit lc:visitDate ?visitDate .
+    ?participates lc:hasVisit ?visit .
+    ?participates lc:ageCategoryAtVisit ?ageCategory .
+
+    ?answer lc:hasAnswerCode ?answerValue .
+    ?answer lc:hasQuestion ?question .
+    ?answer lc:answerLabel ?answerLabel .
+    ?question lc:questionLabel ?questionLabel .
+
+    FILTER(LANG(?answerLabel)="en")
+    FILTER(LANG(?questionLabel)="en")
+}
+ORDER BY ?patient ?visitDate ?questionLabel

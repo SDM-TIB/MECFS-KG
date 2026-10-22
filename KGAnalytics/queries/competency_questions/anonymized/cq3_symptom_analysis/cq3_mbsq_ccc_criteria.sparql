@@ -1,0 +1,32 @@
+PREFIX lc: <http://long-covid.eu/vocab/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX ent: <http://long-covid.eu/entity/>
+
+# CQ3 (MBSQ variant) - Does a patient's ME/CFS case-definition status, as derived
+# from the Munich-Berlin Symptom Questionnaire (MBSQ) and expressed via whether the
+# Canadian Consensus Criteria (CCC) are met, change between a patient's first and
+# last recorded visit?
+#
+# Unlike the Bell Disability Scale and SF-36 variants of this competency question,
+# ent:CCCGesamt_Question is not a continuous severity score -- the MBSQ's ~150 raw
+# per-symptom frequency/severity items are combined by the registry's own scoring
+# logic into a boolean "are the CCC met overall" flag (0 = No, 1 = Yes), answered
+# once per lc:Visit. The trend is therefore categorical (criteria newly met / no
+# longer met / unchanged) rather than numeric, but it is a genuine, clinically
+# meaningful longitudinal signal in its own right.
+#
+# As with the SF-36 variant, this query returns every (patient, visitDate, code)
+# triple with a single flat, guaranteed-tractable join rather than computing the
+# first/last-visit trend in SPARQL directly (see cq3_sf36_physical_functioning.sparql's
+# header comment for why); the trend is computed in a companion script,
+# compute_mbsq_trend.py.
+SELECT ?patient ?visitDate ?code WHERE {
+  ?ev a lc:Answered ;
+      lc:hasPatient ?patient ;
+      lc:hasVisit ?visit ;
+      lc:hasQuestion ent:CCCGesamt_Question ;
+      lc:hasAnswerCode ?code .
+  ?visit lc:visitDate ?visitDate .
+}

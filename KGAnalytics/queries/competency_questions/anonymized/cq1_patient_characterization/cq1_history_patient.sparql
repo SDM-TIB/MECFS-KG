@@ -1,0 +1,30 @@
+PREFIX lc: <http://long-covid.eu/vocab/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+# CQ1d - Patients with a diagnosis marked as HISTORY OF ("Zustand nach").
+# Diagnosis is a reified lc:IsDiagnosed event, joined via lc:hasPatient (not a two-hop
+# chain hanging off Patient). gender/ageCategory are near-universal and kept mandatory;
+# the diagnosisStatus join is mandatory (it is the whole point of this variant).
+# onsetDate and hasOnSetSymptom are OPTIONAL so patients are not excluded just because
+# those two (much sparser) attributes happen to be missing.
+SELECT DISTINCT ?patient ?gender ?ageCategory ?diagnosisLabel ?onsetDate ?symptomLabel
+WHERE {
+  ?patient a lc:Patient ;
+           lc:gender ?gender ;
+           lc:ageCategory ?ageCategory .
+
+  ?event a lc:IsDiagnosed ;
+         lc:hasPatient ?patient ;
+         lc:isDiagnosed ?diagnosis ;
+         lc:diagnosisStatus "Zustand nach" .
+  ?diagnosis lc:umlsLabel ?diagnosisLabel .
+
+  OPTIONAL { ?patient lc:onsetDate ?onsetDate }
+  OPTIONAL {
+    ?patient lc:hasOnSetSymptom ?symptom .
+    ?symptom lc:symptomLabel ?symptomLabel .
+    FILTER(LANG(?symptomLabel) = "en")
+  }
+}
+ORDER BY ?patient
