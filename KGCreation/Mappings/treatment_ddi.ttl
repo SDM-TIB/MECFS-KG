@@ -41,7 +41,7 @@
 						rml:referenceFormulation ql:CSV
 						];
 	rr:subjectMap [
-		rr:template "http://long-covid.eu/entity/{TreatmentID}{EffectorDrugID}{AffectedDrugID}{Effect}";
+		rr:template "http://long-covid.eu/entity/{TreatmentID}/{EffectorDrugID}/{AffectedDrugID}/{Effect}/{Impact}/{Deduced}";
 		rr:class lc:TreatmentDDI
 	];
 	rr:predicateObjectMap [
