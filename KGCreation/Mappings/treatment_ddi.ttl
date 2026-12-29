@@ -20,7 +20,7 @@
 	rr:predicateObjectMap [
 		rr:predicate lc:hasDDI;
 		rr:objectMap [
-			rr:template "http://long-covid.eu/entity/{TreatmentID}{EffectorDrugID}{AffectedDrugID}{Effect}"
+			rr:template "http://long-covid.eu/entity/{TreatmentID}/{EffectorDrugID}/{AffectedDrugID}/{Effect}/{Impact}/{Deduced}"
 		]
 	];
 	rr:predicateObjectMap [
